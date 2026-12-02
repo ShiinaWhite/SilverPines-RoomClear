@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net6.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/RoomClear.Core/RoomClear.Core.csproj" />
+    <Compile Include="../../src/SilverPines.RoomClear/TintRenderer.cs" Link="TintRenderer.cs" />
+  </ItemGroup>
+</Project>

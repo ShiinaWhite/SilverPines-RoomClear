@@ -1,0 +1,4113 @@
+{
+  "Version": 1,
+  "GameAssemblyHash": "7110a03694617f57c8dbd0d00e31155ae321f81288893ac887b3b18ccb9dd883",
+  "MetadataHash": "71c78bc13d23168e4131f0788b466438031510f58481910fb119fa67b6068834",
+  "AddressablesHash": "9fbaf39637dc358753289e6f87c890e3fc5d5da3e5d1d28987b394ed29d20f63",
+  "Contracts": [
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_1a_painter.unity.bundle",
+      "Asset": "CAB-69aecbe776a2d8c1e4e113f5c9aa44a2",
+      "Component": 2122,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "66241d4ca9818e72375e1570a11030d4a0c0885ecb3472f46af6642ce3698cdc"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_1a_painter.unity.bundle",
+      "Asset": "CAB-69aecbe776a2d8c1e4e113f5c9aa44a2",
+      "Component": 1874,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "0e089ebcd7f44c03fc461d00f3da17c25627a704ff1cf34c1ffc5e78b6179039"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_1a_painter.unity.bundle",
+      "Asset": "CAB-69aecbe776a2d8c1e4e113f5c9aa44a2",
+      "Component": 1797,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "127cc4ef2528c0b441d4fd2ab9d8138ca87e357614df051b562f96dda5334cf9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_2b.unity.bundle",
+      "Asset": "CAB-8e69e78412979fa62a59cf0ffc914523",
+      "Component": 1413,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "4c487d7d49d68a8f0974d70d5570e66325ac45201a4707fece6660cbe03d3453"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_2b.unity.bundle",
+      "Asset": "CAB-8e69e78412979fa62a59cf0ffc914523",
+      "Component": 1279,
+      "Class": "Interactable",
+      "StructureSHA256": "ceb3ce7eb3f0aebabfb7adb276525f4a39cf05e7ffb41babd399050047dfb809"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_2b.unity.bundle",
+      "Asset": "CAB-8e69e78412979fa62a59cf0ffc914523",
+      "Component": 1233,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "7e8fe13242d4790ae3c01397d76b41bc1ddfaa78ede4b10a834f31091ea51986"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry.unity.bundle",
+      "Asset": "CAB-7bb097c5d75a72154c05f4a7938eec41",
+      "Component": 1089,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "e840dca00148f2f6111c94cab7129a8c4e626fd31e1ad2d08800b37a0ba94079"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry.unity.bundle",
+      "Asset": "CAB-7bb097c5d75a72154c05f4a7938eec41",
+      "Component": 1092,
+      "Class": "Interactable",
+      "StructureSHA256": "c8101a3a9ae6cc229ac801b85172bac51626d337fe750cd8a5fb706998ed2759"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry.unity.bundle",
+      "Asset": "CAB-7bb097c5d75a72154c05f4a7938eec41",
+      "Component": 972,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "d9ff4a376e52a7b100308910f73f42c52f96c423d2a0fd43430f6f1d374d865c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_elevator.unity.bundle",
+      "Asset": "CAB-69131ed7607f6a80f8cdfbc31919f264",
+      "Component": 365,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "45e057f8a01882e168c83a9c9aa89fe6027b458566bc1a075082137135f223e4"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_elevator.unity.bundle",
+      "Asset": "CAB-69131ed7607f6a80f8cdfbc31919f264",
+      "Component": 364,
+      "Class": "Interactable",
+      "StructureSHA256": "b892efcfeb01ac44626a801325884230ad63f1a409df1ad33ae841b1c72e1eff"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_elevator.unity.bundle",
+      "Asset": "CAB-69131ed7607f6a80f8cdfbc31919f264",
+      "Component": 361,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "d45e42a54e86f928aa3250d7915096b807bb72c661575e57fccd0cc2f9fe00fc"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_entrance.unity.bundle",
+      "Asset": "CAB-da8e569fefd8dcaa729b047ed2e17585",
+      "Component": 721,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "5c42575ef064c000771d9cd63784594c655673cd25786b82bb459af3c3bb0b79"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_entrance.unity.bundle",
+      "Asset": "CAB-da8e569fefd8dcaa729b047ed2e17585",
+      "Component": 720,
+      "Class": "Interactable",
+      "StructureSHA256": "94610ffeb12dee611c1c50fefbd120e5659903eec6ee5aeec4e8920de7340c9f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_entrance.unity.bundle",
+      "Asset": "CAB-da8e569fefd8dcaa729b047ed2e17585",
+      "Component": 627,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "893746bbc0bb72980fe6c3f2736e0b400b3875d0a1c064b9a4a8049f95eb7a92"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3896,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "7aa4897793249048b0ab63e7f273e5e2bb024afdbfd127ba19c0ba9dd159332f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3707,
+      "Class": "ItemPickup",
+      "StructureSHA256": "68887af2519c07fe19e6964370ee319b4e797c32434edd2b1b2c0bfd66119677"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3467,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "42d9a7b5ad9c5b1a13cd9c641d14251c21c2d45d47d3b7853baa8fd0a21c5d59"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1891,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "fb58cef17db503cc511e653008238d8643619b5e26cc9d6c1d50126453fa66db"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1802,
+      "Class": "LevelTransitionDoor",
+      "StructureSHA256": "c507300422aca30c5bee3369dc07a876825ed62c8dfb5880fe4265e218cd947c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1727,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "5b95f5726ff32b04fb0608607cf242aab95909c0a70a4c2e97f14b7a32b0d3cf"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_funeral_home_interior.unity.bundle",
+      "Asset": "CAB-a307bb2fa297f9fd0a9bcc2472e8cc7f",
+      "Component": 9218,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "cc8ca47a93eac5189207a8886fdaa1abc30e6ec05ab45b4e16d59fd5b87d774b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_funeral_home_interior.unity.bundle",
+      "Asset": "CAB-a307bb2fa297f9fd0a9bcc2472e8cc7f",
+      "Component": 9108,
+      "Class": "ItemPickup",
+      "StructureSHA256": "4ac1a844b48f7b8bd69a2ad8cc9066b9f1c929dc05511233780c15896e3f240e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_funeral_home_interior.unity.bundle",
+      "Asset": "CAB-a307bb2fa297f9fd0a9bcc2472e8cc7f",
+      "Component": 7787,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "6cd186471c34e3f6eb4cb4120f094b4ab918cbac783bcd6917e62924c5bbabc4"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_station_interior.unity.bundle",
+      "Asset": "CAB-0d7a4f3edf466ff48ba626d714a4c0b7",
+      "Component": 3715,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "f687a841b0798cf14ade9faa8d4e9e26a13b32e90d125684e8598e3b4fcaa8e0"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_station_interior.unity.bundle",
+      "Asset": "CAB-0d7a4f3edf466ff48ba626d714a4c0b7",
+      "Component": 3746,
+      "Class": "Interactable",
+      "StructureSHA256": "ed355d70f8586ed28e5808ed078fdf5fbe4c2fb6ab21b397e694a2096ff945af"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_station_interior.unity.bundle",
+      "Asset": "CAB-0d7a4f3edf466ff48ba626d714a4c0b7",
+      "Component": 3276,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "a0bcf0e98eb2f1521290b3bd76ef11f8dd090e125717ffa904af6a241a76da67"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5746,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "8f74fc77d8eff152bef2771169b9622ca6db39e8f4627b53e1574f5a5b25fa9c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 6031,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "c3df2e7992e17f68fcea7b4f68aaca80da0fc6bb3ae8d5f922b0e71246a3d419"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5717,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "d83b6db43eec695570194392a782d5492a051212153c058303fef7c0d0023864"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5734,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "b462a55cc0ebd3390a287aa83b8bccca8fbff8a3e581402bcf475f0b4de65c12"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5703,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "5bb604c1f9a1ca906504f8632fb5b0a75e201ba967fcf54cf8719256f6322acd"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5747,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "d2bb7490cfa57e17c8af5b29a2c563840c4ce57bcc744b34ad7a971d3f82677a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5704,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "490ab77a3125fa23bd49e8c2a5e7d6b6102ae84c3700ccf3434c5ee6001c4278"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5726,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "f36ebd72f64028471e6f25d6e4d1c664ad1c90c84a2d63e69e46c6c22ad0d954"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5702,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "7f3ef018f8776b567fc2355cdfefa21d270c654f84e7b9fc4a2349feeac798a2"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5925,
+      "Class": "Interactable",
+      "StructureSHA256": "c79af1dde5454a84d4a38f72d4443a9150cdb003085ffa2942ac0685d5894779"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5711,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "e39a1539f6710cad4fe26968f9c79cec80e50adac4ccafa2024d8aeb189727a9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5923,
+      "Class": "Interactable",
+      "StructureSHA256": "146d0ea7e6d22cfa6a469ecadc93a15553110768707ded764341768b32557013"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5714,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "ba54c1392a9cfb9aaf4efe0577789f4665da66bf088fc1c8a3ce174c54668062"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5922,
+      "Class": "Interactable",
+      "StructureSHA256": "f0cf2539516de467e0ba6482ee8fe8cb74d0779f8f748cf20c72c2e146d3b04a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle",
+      "Asset": "CAB-c9fe2a3b37b500c68c6cbe953ffbc5a0",
+      "Component": 5713,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "972a44ae4aea57c274508cb19bbf83d04b2941663ef432c105a4c1fcd3d06b32"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1497,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "391d9fb8f86640236eef094a78916d9b680474aa3ad40ddb382819849c5c6e00"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1485,
+      "Class": "Interactable",
+      "StructureSHA256": "df4c9bc2712c438cffe7e68676085bf6a3f6a6e0de2559405967b2547dfee4c8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1311,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "87d74923b5e6e2e22dfa1c7ee2e96839c1d03b91f261e02365bdc2542cb8fe64"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_exterior.unity.bundle",
+      "Asset": "CAB-1247e9f839e1ecd1e4827f543a5881de",
+      "Component": 11742,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "46d350104ef5efc6e25f2b9f9f30251f1392d35a9c36ca530cca7b78bdc9ccba"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_exterior.unity.bundle",
+      "Asset": "CAB-1247e9f839e1ecd1e4827f543a5881de",
+      "Component": 11103,
+      "Class": "Interactable",
+      "StructureSHA256": "3f9243439dbf468f07e140ed61def45b9ea29493101ec94034e3979e9e13e2dd"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_exterior.unity.bundle",
+      "Asset": "CAB-1247e9f839e1ecd1e4827f543a5881de",
+      "Component": 10620,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "da623b2765847b52acc345e2296e6665cc0a062db69968227decd71250b3d5b0"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_dock.unity.bundle",
+      "Asset": "CAB-85197ddca82b3df808f17f8486037675",
+      "Component": 8853,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "fee014dff71c6caa4292efeaad239a326e2b5b7ac0153d0d01f6458505ff3b9f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_dock.unity.bundle",
+      "Asset": "CAB-85197ddca82b3df808f17f8486037675",
+      "Component": 8881,
+      "Class": "Interactable",
+      "StructureSHA256": "d96e51685b72640534b791067ed867c27ff83f512e779187ea9f6c2f217e70e6"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_dock.unity.bundle",
+      "Asset": "CAB-85197ddca82b3df808f17f8486037675",
+      "Component": 8508,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "07141b011a8fde1d19e06912b230eeb60e87691b3d437e8e9c7f6b777da917d5"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_dock_workshop.unity.bundle",
+      "Asset": "CAB-2bd3cc25079367b724d1cf4ef6d8b91a",
+      "Component": 2276,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "dafcbd49190f6f5fda3504c323f47034bf861ecd04ba9ee72f5eb79b6b14f515"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_dock_workshop.unity.bundle",
+      "Asset": "CAB-2bd3cc25079367b724d1cf4ef6d8b91a",
+      "Component": 2175,
+      "Class": "Interactable",
+      "StructureSHA256": "57135034031af9320641feed26ef5cd768f4cd87d782b050af11e82aeefd7cd0"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_dock_workshop.unity.bundle",
+      "Asset": "CAB-2bd3cc25079367b724d1cf4ef6d8b91a",
+      "Component": 2050,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "8b4130c747c6f8511bd5430febbb86d7f43f7697137b27a99dd14fef1a6e1fa3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley_sewer.unity.bundle",
+      "Asset": "CAB-110c85f31d78e7daded7c13d41bf9d42",
+      "Component": 2463,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "acbc808c00da913e94778969c436bfa558f2fd9c90f35bcb51278401c03297cf"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley_sewer.unity.bundle",
+      "Asset": "CAB-110c85f31d78e7daded7c13d41bf9d42",
+      "Component": 2307,
+      "Class": "Interactable",
+      "StructureSHA256": "d4495001852642f80990175116d875453ca5c00c1101ae7df95549620077aea8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley_sewer.unity.bundle",
+      "Asset": "CAB-110c85f31d78e7daded7c13d41bf9d42",
+      "Component": 2144,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "d192ce2daffc4ac067a88f06703a4c3068bed5b21d172fba92a3463825e44319"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3465,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "ba24d24dbfae33d664067e02e0c895eb4f7227fd5aaafdbb2b218f9a0c175ceb"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3249,
+      "Class": "Interactable",
+      "StructureSHA256": "32bcb6e7af3a6804250314c6a2653175e8e7ccac307486fe17b94dc599cda109"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3116,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "04578c03a087dccd16694993cae5bb558aa2d18b3c6ba2bd6128e2a50b10f3a2"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_mess_hall.unity.bundle",
+      "Asset": "CAB-11306d87fdf2ebc62dfd67d008ac009c",
+      "Component": 2520,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "4480245d0324de33a9467b9d5664cd31b63e34c36d902e992f266aba7c4ffd4c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_mess_hall.unity.bundle",
+      "Asset": "CAB-11306d87fdf2ebc62dfd67d008ac009c",
+      "Component": 2521,
+      "Class": "Interactable",
+      "StructureSHA256": "4d827a83061aa6611a511d901777c6f790cf19f5304e0bc9673958a0f0e3e75c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_mess_hall.unity.bundle",
+      "Asset": "CAB-11306d87fdf2ebc62dfd67d008ac009c",
+      "Component": 2404,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "327ade1b0144c46a88b2f4ae59e1103248a678ff4e3a1bc916bd2f3ddad841f8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_mess_hall_back.unity.bundle",
+      "Asset": "CAB-bd4a0797144035a6aca9b4fa6133ca13",
+      "Component": 1300,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "23e3555b211767256ce938a69fc59398eda616813cee7695b73356622fb65338"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_mess_hall_back.unity.bundle",
+      "Asset": "CAB-bd4a0797144035a6aca9b4fa6133ca13",
+      "Component": 1202,
+      "Class": "Interactable",
+      "StructureSHA256": "af86bfdcba25601a226013fade81a656289cd6f94b80b2c9d244720016693802"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_movie_theatre_back.unity.bundle",
+      "Asset": "CAB-02ef951ad1c90d4f45497d972b737824",
+      "Component": 604,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "451a8722174f76caa17bacaf95abb2d27d7e443c76e286856419f362516acc1b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_rabbit_hole_interior_stage.unity.bundle",
+      "Asset": "CAB-ae6ecc3e30c68d8ca2c1c093554165dd",
+      "Component": 601,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "a6cd913bb63cb08afa5d44beaaef1f854f688f25331c06b1fea37b1e16d7a363"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_ship_exterior.unity.bundle",
+      "Asset": "CAB-d128124d67d8e214eb9cf6dd037a3662",
+      "Component": 5317,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "1b5d4d4a08b757098dd1e816baa42edf5ef90e786a92afe1e4af8f2826a3aa1b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_ship_exterior.unity.bundle",
+      "Asset": "CAB-d128124d67d8e214eb9cf6dd037a3662",
+      "Component": 5112,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "27cfd00f7b6753b53438286165abb4e2fb6980d923aac181929621797ba4fa6d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_ship_exterior.unity.bundle",
+      "Asset": "CAB-d128124d67d8e214eb9cf6dd037a3662",
+      "Component": 4902,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "4f49e9c36ca01bcd989fe878dc1af551cda748536a8ed444ac8dffc9bac4b015"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_silver_road_sewer.unity.bundle",
+      "Asset": "CAB-864c502739ed0b29b488acc4a00790d8",
+      "Component": 1204,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "e50f7ec2ca5a4f425ea90647b3b028a5a240d69d1f33ad7a67d09e109a3fdeee"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_silver_road_sewer.unity.bundle",
+      "Asset": "CAB-864c502739ed0b29b488acc4a00790d8",
+      "Component": 1144,
+      "Class": "Interactable",
+      "StructureSHA256": "e4fdaf2a834eb9193a3c18eaa481171b502502fba16e6755be0616a69f565e80"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_silver_road_sewer.unity.bundle",
+      "Asset": "CAB-864c502739ed0b29b488acc4a00790d8",
+      "Component": 1068,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "566b632ed643f141433d1e6b4ad4893683f9722daa169648c275cfe68de71316"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_sport_store.unity.bundle",
+      "Asset": "CAB-e5f7b4034fc7ce2384b29c9b185b21a0",
+      "Component": 4136,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "2a73fe17f9ab4b6f99acb82cbdff34028e31bfd3cb72093749b2b47847f1f1f9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_sport_store_stair.unity.bundle",
+      "Asset": "CAB-6900f35260e304f0aeb06a7e7e9e28cf",
+      "Component": 1007,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "568dbd5feb7b89aa8cc53cbbb9019feb0c793ca05d9e0ea84c02390d98596936"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_sport_store_stair.unity.bundle",
+      "Asset": "CAB-6900f35260e304f0aeb06a7e7e9e28cf",
+      "Component": 889,
+      "Class": "Interactable",
+      "StructureSHA256": "68194f43b780a98e032bac11b65ce88d39610d6c2c07c387b2b665247c793315"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_sport_store_stair.unity.bundle",
+      "Asset": "CAB-6900f35260e304f0aeb06a7e7e9e28cf",
+      "Component": 856,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "4a3f8ebb626eecf63bbaaf66459a1c529da0685e5fa3fe3d1553799b630a644d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_westbridge.unity.bundle",
+      "Asset": "CAB-7ac67eb01e6ed00fec236d0d5fa40f32",
+      "Component": 9573,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "3177d1bae3015a163fca0411a2ca7357d9a4a785fad8ebde96c913c45bdf0a21"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_westbridge.unity.bundle",
+      "Asset": "CAB-7ac67eb01e6ed00fec236d0d5fa40f32",
+      "Component": 9059,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "6f4bfea4ffe8f96e4e73c57d6882475bf851807680d111c81cd0da7d1e27295e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_westbridge.unity.bundle",
+      "Asset": "CAB-7ac67eb01e6ed00fec236d0d5fa40f32",
+      "Component": 8790,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "c8c4dbe8e45df8306b625146cf665e7420a915a3ce5a01837ae8be7dce04c2cc"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_linus_fight_club.unity.bundle",
+      "Asset": "CAB-ddd41c3616ae2ceec5dbea0dd6bd8a73",
+      "Component": 3578,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "d98666d13b0a8ecca3c74b1f6ad1614f659491f780db8dc3dabccdd125b165f7"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_motel_courtyard.unity.bundle",
+      "Asset": "CAB-e730979ff072dda49df700a2a9ea656f",
+      "Component": 5641,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "d8632e3777369f17299895ad68f6789daae149d1a33aadf513d1de58c87cb31a"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_motel_courtyard.unity.bundle",
+      "Asset": "CAB-e730979ff072dda49df700a2a9ea656f",
+      "Component": 5651,
+      "Class": "Interactable",
+      "StructureSHA256": "f561b04fbbf5164d27251bcb994b6271b930be89595903f02f097ee0e85d8bc1"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_motel_courtyard.unity.bundle",
+      "Asset": "CAB-e730979ff072dda49df700a2a9ea656f",
+      "Component": 5170,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "106e66b717ef6aef431c9afa7f11f8eeff96a2a823c71dce1fb24e21cb76c8a2"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_interiors_motel_interior_shop.unity.bundle",
+      "Asset": "CAB-b40396396b6c49189ab87debc326efb2",
+      "Component": 6371,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "3ac649bd52813fc3fc71abdffb5f80453bbc9da5b0e3d3941bbbc888791f6060"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_interiors_motel_interior_shop.unity.bundle",
+      "Asset": "CAB-b40396396b6c49189ab87debc326efb2",
+      "Component": 6603,
+      "Class": "Interactable",
+      "StructureSHA256": "41eae070705cde9db625fadadb6a0c54a8ae921d4fbd4dfd3873d392d574e3b4"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_interiors_motel_interior_shop.unity.bundle",
+      "Asset": "CAB-b40396396b6c49189ab87debc326efb2",
+      "Component": 6333,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "e9988298a31f7c5bd1e0d2b39adbf313f38e3a67e6f6ec00dbd5ae6759942193"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_interiors_motel_interior_shop.unity.bundle",
+      "Asset": "CAB-b40396396b6c49189ab87debc326efb2",
+      "Component": 6372,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "e2b45795ac0168993bed177cfb81698bf92feb95646abc5f5877813f26de5a65"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_interiors_motel_interior_shop.unity.bundle",
+      "Asset": "CAB-b40396396b6c49189ab87debc326efb2",
+      "Component": 7366,
+      "Class": "LevelTransitionDoor",
+      "StructureSHA256": "97fbd1ab77c63134babfb9099f52f08d50b44c898ef36b9701433d702080f764"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_interiors_motel_interior_shop.unity.bundle",
+      "Asset": "CAB-b40396396b6c49189ab87debc326efb2",
+      "Component": 6055,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "8f24a762f0ac39ae31e09e2840221e0598aefdf18d2d9c0dd5741d63bd1a328f"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_motel_pool.unity.bundle",
+      "Asset": "CAB-9bdbaee373d174b37009156265889ebd",
+      "Component": 1973,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "3678e02cbe2de7664f030a7abb1506e28400dd4f7511a8787023d41675d4c85c"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_motel_pool.unity.bundle",
+      "Asset": "CAB-9bdbaee373d174b37009156265889ebd",
+      "Component": 1972,
+      "Class": "Interactable",
+      "StructureSHA256": "bb3540c96d3e30c5fe7b4308a922fb92e98da7c8f39c10045fcceb1e6ba47130"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_motel_pool.unity.bundle",
+      "Asset": "CAB-9bdbaee373d174b37009156265889ebd",
+      "Component": 1932,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "805da2567b7a08aecfacf2f5bb354f3242d9ec9e3124dc26dc4aa46b40bc090b"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_diner_shed.unity.bundle",
+      "Asset": "CAB-e2499e85060b03607d7fc57f5555f482",
+      "Component": 1012,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "8f177e0a1c236dc3e8b5979f1247d1a7144c018672760de8ced472d221af0120"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_motel_road.unity.bundle",
+      "Asset": "CAB-650cafaffc19336e3f6169867dea3b78",
+      "Component": 9702,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "1dccb9aa50f00f6b4c95ed217571e83d96b31257ea47cefc11abcfcf3bf4d759"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_motel_road.unity.bundle",
+      "Asset": "CAB-650cafaffc19336e3f6169867dea3b78",
+      "Component": 10021,
+      "Class": "Interactable",
+      "StructureSHA256": "0b8e0a2f42918463fbcceff41a38e3a0f575e7c18a9ffd4f05bd47507dca745b"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_motel_road.unity.bundle",
+      "Asset": "CAB-650cafaffc19336e3f6169867dea3b78",
+      "Component": 9342,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "9b68decc71d4cdcf346a27d77f4f40744d153c8487ae6075c7004a3d37fadc1b"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_shore_beach.unity.bundle",
+      "Asset": "CAB-611ea1dffe8c8da96af2ebcfde36b752",
+      "Component": 2387,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "8fe9ab3884bb9672b49be214cc5426551f197111d736adf7b7f789b7147e00e6"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_shore_beach.unity.bundle",
+      "Asset": "CAB-611ea1dffe8c8da96af2ebcfde36b752",
+      "Component": 2485,
+      "Class": "Interactable",
+      "StructureSHA256": "3f2f54036432fdee63627bda5c125ecd8ddbb5c1f876cfb061fdcea69bc9825f"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_shore_beach.unity.bundle",
+      "Asset": "CAB-611ea1dffe8c8da96af2ebcfde36b752",
+      "Component": 2363,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "1474ce67e8d8231cb491c07c3b7e9036cd505de56d8394457d53c5110f01e762"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_shore_beach.unity.bundle",
+      "Asset": "CAB-611ea1dffe8c8da96af2ebcfde36b752",
+      "Component": 2359,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "d997b9e866929d118ec506584aa3ad85be5240425856e665f5a5c812d7163165"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_shore_beach.unity.bundle",
+      "Asset": "CAB-611ea1dffe8c8da96af2ebcfde36b752",
+      "Component": 2373,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "6a54336a63ea425a5b289418c1bccd93951a3c9c85e7eac8fb622a7a939dd2e0"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_shore_beach.unity.bundle",
+      "Asset": "CAB-611ea1dffe8c8da96af2ebcfde36b752",
+      "Component": 2383,
+      "Class": "Interactable",
+      "StructureSHA256": "5ac94548df11b9cfd5b14eb9f34da1061c110ee3e4af56f316b91d417a280010"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_shore_beach.unity.bundle",
+      "Asset": "CAB-611ea1dffe8c8da96af2ebcfde36b752",
+      "Component": 2418,
+      "Class": "Interactable",
+      "StructureSHA256": "9ad0e2953bfca327babd6de7a1f5837b4fb9993957c21fbbb7f84dd8014bea67"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_shore_beach.unity.bundle",
+      "Asset": "CAB-611ea1dffe8c8da96af2ebcfde36b752",
+      "Component": 2525,
+      "Class": "Interactable",
+      "StructureSHA256": "54a88fc394b7ad8d4445ee6c08a70775cbfcc77713d8921f7e683e0921014472"
+    },
+    {
+      "Bundle": "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_shore_beach.unity.bundle",
+      "Asset": "CAB-611ea1dffe8c8da96af2ebcfde36b752",
+      "Component": 2369,
+      "Class": "PlayMakerFSM",
+      "StructureSHA256": "8f067f5265e3a3235fda66ddceebc9a20d36bdaa70b3abc39d60d8357f673be6"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3498,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "d52e3ba455b5aa586976464acdd2d1024799a4bf086b21439de6a78bf94d4de0"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3450,
+      "Class": "Interactable",
+      "StructureSHA256": "37e8f32cc27621752cd2c77732b7429fc5b82eb79a51fad1989729c53b03bfda"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3298,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "1ca25881d75dfe0d4eb2a6d7298f71a9b679b24b9b69ef0358b4365058396fb2"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_statue.unity.bundle",
+      "Asset": "CAB-c91c267b1c8f5acf12553a2f4ec3e3a9",
+      "Component": 8183,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "e79b231f20f63cdeccd433c4b4bc66d87679d15964a4b7ccf31115df395e7b05"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_statue.unity.bundle",
+      "Asset": "CAB-c91c267b1c8f5acf12553a2f4ec3e3a9",
+      "Component": 8631,
+      "Class": "Interactable",
+      "StructureSHA256": "7cb827e2c4bba5c69c33d2c39497e2883df39e6a9f26133abd8303096df85e1c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_statue.unity.bundle",
+      "Asset": "CAB-c91c267b1c8f5acf12553a2f4ec3e3a9",
+      "Component": 8110,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "231556c71ff2979a3bf9d7fa66f4ab0a096c90f6b5db8d5b496df22ab9cc766b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_townhall.unity.bundle",
+      "Asset": "CAB-c09c2d26c7a7a240ffc9075e7454e162",
+      "Component": 9267,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "ed6db8a90db42627e13943e6965f7f0916ad812dc6e18cbb1b7bcf1481fedb52"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_townhall.unity.bundle",
+      "Asset": "CAB-c09c2d26c7a7a240ffc9075e7454e162",
+      "Component": 9269,
+      "Class": "Interactable",
+      "StructureSHA256": "cb29d4469762df6bd0709e868d248064dd36653fff370cc903ebbeaf117be081"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_townhall.unity.bundle",
+      "Asset": "CAB-c09c2d26c7a7a240ffc9075e7454e162",
+      "Component": 8779,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "74941c14081114b867a3ce05ec24356658c96c3cb26ee94b820faca61ca4353d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_basement_corridor.unity.bundle",
+      "Asset": "CAB-fcb18c391d4d1e990ed455a93f4d6523",
+      "Component": 1608,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "34e4c971381ba1aa6a9379f192538652b8861b8baf37912214c4e9a7b9702dae"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_basement_corridor.unity.bundle",
+      "Asset": "CAB-fcb18c391d4d1e990ed455a93f4d6523",
+      "Component": 1617,
+      "Class": "Interactable",
+      "StructureSHA256": "eb1f43798db98feeb6d2990feb02775808061a45a82dc36867ffb6735e70c564"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_basement_corridor.unity.bundle",
+      "Asset": "CAB-fcb18c391d4d1e990ed455a93f4d6523",
+      "Component": 1554,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "a0107439784e63e939cb0c85665f81eae49be64db4ff9c72885f708cf1005698"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_level3_office.unity.bundle",
+      "Asset": "CAB-db5011cd7f67eef75add7e6f677ca819",
+      "Component": 1362,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "495aebebc9f2ece9d7fc634cc1fc4a1cd9c59cfedeff99580090b09bdd1077a3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_level3_office.unity.bundle",
+      "Asset": "CAB-db5011cd7f67eef75add7e6f677ca819",
+      "Component": 1224,
+      "Class": "Interactable",
+      "StructureSHA256": "2e86332174a23b73dd5314c86ea22e4a4551e91febc8722e5f88f93e93990997"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle",
+      "Asset": "CAB-e13e7450f5556085493cb755c71ebb5e",
+      "Component": 1983,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "f36c35187d897d2be6b2b7d3ea6c29cd54780821e4d346b07e64cd529a59000e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle",
+      "Asset": "CAB-e13e7450f5556085493cb755c71ebb5e",
+      "Component": 2039,
+      "Class": "Interactable",
+      "StructureSHA256": "0c3efd337cfb2130c8225e73ed8b71ca31dd9413be5c6b259cca68e99c95ad81"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle",
+      "Asset": "CAB-e13e7450f5556085493cb755c71ebb5e",
+      "Component": 1861,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "88e8d0e0cabad7c86a07fe6aee9119b1cdb9f3e482406918278e7805bb2fd8b5"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_peak_peak_cabin_exterior.unity.bundle",
+      "Asset": "CAB-3933cc6d6f40a2010609bc6df7ebe9e0",
+      "Component": 3395,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "87bb8abbb6d15402cb4512a0fe584c75411fc661bb90b5e8cfab0ba54bf49ebb"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_peak_peak_cabin_exterior.unity.bundle",
+      "Asset": "CAB-3933cc6d6f40a2010609bc6df7ebe9e0",
+      "Component": 3380,
+      "Class": "Interactable",
+      "StructureSHA256": "695e09defe6a14dec63a1c836671a826f3c0c12502b558bb881ac27f5187223a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_peak_peak_cabin_exterior.unity.bundle",
+      "Asset": "CAB-3933cc6d6f40a2010609bc6df7ebe9e0",
+      "Component": 3244,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "5bccbc0c064e04a6165b961ca74d19e32bd6b7188a7a2eef4de4495e2075dba3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_peak_peak_tunnel_entrance.unity.bundle",
+      "Asset": "CAB-c72f0471253054c12507b5d4cd5a5d1e",
+      "Component": 1873,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "79353c8856fd9dcc9d1cf567a10d76f4f6a98d8e24e79f58655c42c6ca655433"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_peak_peak_tunnel_entrance.unity.bundle",
+      "Asset": "CAB-c72f0471253054c12507b5d4cd5a5d1e",
+      "Component": 1802,
+      "Class": "NewSideDoor",
+      "StructureSHA256": "fc38bff94b3fcb70ada0ddf53064810acca7729929685f9f7fce80be3234776d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_peak_peak_tunnel_entrance.unity.bundle",
+      "Asset": "CAB-c72f0471253054c12507b5d4cd5a5d1e",
+      "Component": 1541,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "e3d118f719d77385c231b0cfd6679fcc8c3a7a73e20beab7ce8941ad2241e00c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_dirt_road_warehouse.unity.bundle",
+      "Asset": "CAB-7d71ecdc51f58e7f20659a3f1684ac71",
+      "Component": 1129,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "7196f57261845ce7301b320c94c796178e0d1e0bf6ea717468c93cce20c5f6a4"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_dirt_road_warehouse.unity.bundle",
+      "Asset": "CAB-7d71ecdc51f58e7f20659a3f1684ac71",
+      "Component": 1033,
+      "Class": "Interactable",
+      "StructureSHA256": "8d1db2c25583cc66ccf048d0df21f46daac97e251a5181a3d9c2c8a73d6fbcf6"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_dirt_road_warehouse.unity.bundle",
+      "Asset": "CAB-7d71ecdc51f58e7f20659a3f1684ac71",
+      "Component": 981,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "227be73317f0b4c0c9c84fca0c3f84c9ae34a4b11a8f46a47dcfe1fb5e4c1f7d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_gasstation_back.unity.bundle",
+      "Asset": "CAB-78e7aebb66a212084aff025d531907f3",
+      "Component": 1182,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "4d0d503f64655e7ddc4df45029a53eca81dab5dd2a3a8771015d5330a1f05fac"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_gasstation_exterior_backlot.unity.bundle",
+      "Asset": "CAB-69f6da954968840f5a3cc66434ed69ab",
+      "Component": 1261,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "4224faa97a529904602bc484055f0dca95c87634fc2820f5a213c3a410747a9c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_gasstation_exterior_backlot.unity.bundle",
+      "Asset": "CAB-69f6da954968840f5a3cc66434ed69ab",
+      "Component": 1252,
+      "Class": "Interactable",
+      "StructureSHA256": "4edc3b9fce9c8ac6176b2206e27fe6df0286a909dcf42216439acb5396862809"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_gasstation_exterior_backlot.unity.bundle",
+      "Asset": "CAB-69f6da954968840f5a3cc66434ed69ab",
+      "Component": 1205,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "8805cde71e3dd9398a94749ab0ca8b53eac43b980fa492ea5d1db1523f4dae2f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_gasstation_shed.unity.bundle",
+      "Asset": "CAB-a0ebef43ef2420388e5eebc296c5c7bb",
+      "Component": 523,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "09b58109082586e6d9f9b1344e178e8d2112b6abd153d00d5c6cb1741fe81adb"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_tunnel.unity.bundle",
+      "Asset": "CAB-e4f82f8bb63cb56c28abafcc93a778b5",
+      "Component": 1635,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "5fcca50363c6f4e06fd8a75c3ae3a5b5c9ac52dc1f8d970c5db8fa1e5f6433fb"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_tunnel.unity.bundle",
+      "Asset": "CAB-e4f82f8bb63cb56c28abafcc93a778b5",
+      "Component": 1714,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "b714b98cbdc6e88be5cf21a5b0a44edf583d8badf4d5e3e71dfada04a4acfca3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_tunnel.unity.bundle",
+      "Asset": "CAB-e4f82f8bb63cb56c28abafcc93a778b5",
+      "Component": 1729,
+      "Class": "Interactable",
+      "StructureSHA256": "f8f5fafd3dba83ef59198567d5206defb187c0de11f8dd443a0299569767c87f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_tunnel.unity.bundle",
+      "Asset": "CAB-e4f82f8bb63cb56c28abafcc93a778b5",
+      "Component": 1539,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "b99288510c81c8799c3ef8c90f8e7e209922fcd810d32341186e77ab412cff51"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_backlot.unity.bundle",
+      "Asset": "CAB-bef2a5a0a9b42f94c213525d1bd83888",
+      "Component": 6534,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "120085724a590112c7704975370320a97ea8702062054160792019e165272b10"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_basement_holding.unity.bundle",
+      "Asset": "CAB-7edc58503222ce8a317bf87a7d3e55c2",
+      "Component": 1222,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "3218c689bb5a606c61c77d509f8ae7c67879c44ea10d2c68ebbf07e0190c60ed"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_basement_holding.unity.bundle",
+      "Asset": "CAB-7edc58503222ce8a317bf87a7d3e55c2",
+      "Component": 1220,
+      "Class": "Interactable",
+      "StructureSHA256": "81675bbb30e402286d3457e6c55d129018ee48d6c5d05ec5961896adffbd8e03"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_basement_holding.unity.bundle",
+      "Asset": "CAB-7edc58503222ce8a317bf87a7d3e55c2",
+      "Component": 1178,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "bd3a8751dd6f73a74187513832b38ffa6500856c3a1e6fc76cebe93e5dc3649b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_briefing.unity.bundle",
+      "Asset": "CAB-7fd897852130ea2ec313f55b50773c95",
+      "Component": 977,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "858aab3757a9aa4f3a3804322c477782176c303589c204a620f1822a6cf71e18"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_briefing.unity.bundle",
+      "Asset": "CAB-7fd897852130ea2ec313f55b50773c95",
+      "Component": 976,
+      "Class": "Interactable",
+      "StructureSHA256": "77d1327526ea93e761714769748b58b2a1c6c8a4496ae59d067c3c9b417ba1a5"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_briefing.unity.bundle",
+      "Asset": "CAB-7fd897852130ea2ec313f55b50773c95",
+      "Component": 939,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "36e35bff0b83cccb198ca4edc6f5073e3547afad052f31d11e46462b26080e80"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cell.unity.bundle",
+      "Asset": "CAB-afc5ddee6977e4d9afca7280f2606b17",
+      "Component": 385,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "ed90c650ab054a45d01c4f17e8013c59eee37ca512de8cd30fe40ffc1e813808"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cell.unity.bundle",
+      "Asset": "CAB-afc5ddee6977e4d9afca7280f2606b17",
+      "Component": 491,
+      "Class": "Interactable",
+      "StructureSHA256": "93b3fe893e6d0cc2010f0026ab5961a94c090baa4b34a2d1a721829dd8737f39"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cell.unity.bundle",
+      "Asset": "CAB-afc5ddee6977e4d9afca7280f2606b17",
+      "Component": 376,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "cc40030706c7d9c56887bbb23251da6540da4bffb010e5e6e07551db3055e2ff"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cold_storage.unity.bundle",
+      "Asset": "CAB-16047cb5e46a3fc6eebe613e7daf91e8",
+      "Component": 1019,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "9fd66ba028304eb8beb2ff3205fe93e5d68b6710b8aaefcf8101639189b88935"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cold_storage.unity.bundle",
+      "Asset": "CAB-16047cb5e46a3fc6eebe613e7daf91e8",
+      "Component": 1050,
+      "Class": "Interactable",
+      "StructureSHA256": "0b595cee5e5a770e721cba6345d786a63748d80715edd1d031d64c96d300f904"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cold_storage.unity.bundle",
+      "Asset": "CAB-16047cb5e46a3fc6eebe613e7daf91e8",
+      "Component": 1191,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "c5cdf10c3827de16d3befabdf4de094af7b3ce95e2958a7b287c2f75376c3f6d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cold_storage.unity.bundle",
+      "Asset": "CAB-16047cb5e46a3fc6eebe613e7daf91e8",
+      "Component": 1127,
+      "Class": "Interactable",
+      "StructureSHA256": "be0a83e6203f60e879199a36f9db2299af3dd262f5aa997a13009b92b65c7493"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cold_storage.unity.bundle",
+      "Asset": "CAB-16047cb5e46a3fc6eebe613e7daf91e8",
+      "Component": 1000,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "fe9a843e36453e5c63cb736110282a760fb8ca2e84bb7a3fb191705cf188195c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_office.unity.bundle",
+      "Asset": "CAB-da51c9f3d65accefc204216e8f510c28",
+      "Component": 1638,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "7714c44ec6b8158b58239294c79d4c1519a6a70279e2a8e881e34bb03405f185"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_office.unity.bundle",
+      "Asset": "CAB-da51c9f3d65accefc204216e8f510c28",
+      "Component": 1745,
+      "Class": "Interactable",
+      "StructureSHA256": "5500be3fe760ef4654d2e9e4944bd0abf1ebdd475c63a603f4b76e51f5568971"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_office.unity.bundle",
+      "Asset": "CAB-da51c9f3d65accefc204216e8f510c28",
+      "Component": 1596,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "384ca17dce099c70222f03127fb21a4845731b10d3366143a269778b3468ab69"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_studio_studio_bleachers.unity.bundle",
+      "Asset": "CAB-3e50963b455a19f60e7b070b76dbc234",
+      "Component": 3913,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "11987e8f63e87f55bb6422950edb4f2c37b1d7fffdfe38892d88a77db8668e8b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_studio_studio_bleachers.unity.bundle",
+      "Asset": "CAB-3e50963b455a19f60e7b070b76dbc234",
+      "Component": 3508,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "f270a085cc851b6633631192c05dc0fba7162fbfe6f95222a56c43e79adbc62b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_studio_studio_editing_bay.unity.bundle",
+      "Asset": "CAB-60fad8e78fd9a78d641321b0f76dc2ef",
+      "Component": 1681,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "bbb0c76bc130d12e259bc7a98dd53f3ec05e4c01cca5af03a9910f4ab473a21a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_studio_studio_editing_bay.unity.bundle",
+      "Asset": "CAB-60fad8e78fd9a78d641321b0f76dc2ef",
+      "Component": 1598,
+      "Class": "NewSideDoor",
+      "StructureSHA256": "69916466e09dc21cefcf2277e8afb8dc54522ac57c54ea819670574e39b846c8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_studio_studio_editing_bay.unity.bundle",
+      "Asset": "CAB-60fad8e78fd9a78d641321b0f76dc2ef",
+      "Component": 1312,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "7ffc25b42d864f0017ec190ad3e30dbcbff6cf066116d7d94d5ab3c10846177f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_studio_studio_editing_bay.unity.bundle",
+      "Asset": "CAB-60fad8e78fd9a78d641321b0f76dc2ef",
+      "Component": 1675,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "61f2077bd0efd06d20f60258f9c7e0ce79b19a935c0d1df4633d4e135222b7af"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_studio_studio_recording_booth.unity.bundle",
+      "Asset": "CAB-cf1ba4b18a32a8cc9cd45e4b74f8c133",
+      "Component": 859,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "7cd32c685f7bf0505fc18f91501e63c054d6ddc244724c8e7fcc3aa917b75258"
+    }
+  ],
+  "Objectives": [
+    {
+      "Id": "poi:Apartment_1C_Painter:2122",
+      "Scene": "Apartment_1C_Painter",
+      "Component": 2122,
+      "IconGUID": "ae958182-2931-44e3-9712-d37192b7d47e",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "ae958182-2931-44e3-9712-d37192b7d47e"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "becf0811-5b62-4ace-a96e-1db70ce9df14:PersistentSceneTriggerEvents",
+        "Type": "PersistentSceneTriggerEvents/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Apartment_1C_Painter_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Apartment_1C_Painter_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Apartment_1C_Painter_Path"
+      ],
+      "AreaRefs": [
+        "MA_Apartment_1C_Painter_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Apartment_1C_Painter_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_1a_painter.unity.bundle": "9bb69c64f61a380ed54cf26c2a594b6c4502cc124a07b124cdc39f6037dec3df",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "2a74dd87064b9a4a218ac5e8710bf6c97e766c090f7545a64c046bfdc03e3a8b",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Apartment_2B:1413",
+      "Scene": "Apartment_2B",
+      "Component": 1413,
+      "IconGUID": "ecc90aa8-faae-4ff8-8865-2fa866012661",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Native",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "ecc90aa8-faae-4ff8-8865-2fa866012661"
+      },
+      "Completion": {
+        "Kind": "IconCleared",
+        "Key": "ecc90aa8-faae-4ff8-8865-2fa866012661"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Apartment_2B_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Apartment_2B_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Apartment_2B_Path"
+      ],
+      "AreaRefs": [
+        "MA_Apartment_2B_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Apartment_2B_Path"
+      ],
+      "SourceRefs": [
+        "Apartment_2B/229/Item/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_2b.unity.bundle": "7f3306b93d29c7b13a460ab8b74062626d537f3e6652d0e072ba30e5744cb09f",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "331d9af00e8f3f84cfbb08098ea108132d8fd0bd7edd4bfd7c03f92c002afa20",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Apartment_Basement_Laundry:1089",
+      "Scene": "Apartment_Basement_Laundry",
+      "Component": 1089,
+      "IconGUID": "869e21f9-5170-45c7-a041-4ac03737d946",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "869e21f9-5170-45c7-a041-4ac03737d946"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "9bc6c72d-dd0f-4b31-88e9-404dca9511a7:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Apartment_Basement_Laundry_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Apartment_Basement_Laundry_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Apartment_Basement_Laundry_Path"
+      ],
+      "AreaRefs": [
+        "MA_Apartment_Basement_Laundry_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Apartment_Basement_Laundry_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry.unity.bundle": "dbf932a61b9e79a1e2ba1d5f1e35c905a43e469ee6624de92847e47a78e5a788",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "5cd3e931ac9429a77d0dd4a26940b1285701d84600dc8af57eae05b5e5071049",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Apartment_Elevator:365",
+      "Scene": "Apartment_Elevator",
+      "Component": 365,
+      "IconGUID": "1854107b-37fd-41ac-86a8-b924f56df348",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "1854107b-37fd-41ac-86a8-b924f56df348"
+      },
+      "Completion": {
+        "Kind": "All",
+        "Terms": [
+          {
+            "Kind": "Variable",
+            "Key": "PV_Apartment_Elevator_Button_inserted"
+          },
+          {
+            "Kind": "IconCleared",
+            "Key": "1854107b-37fd-41ac-86a8-b924f56df348"
+          }
+        ]
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Apartment_Elevator_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Apartment_Elevator_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Apartment_Elevator_Path"
+      ],
+      "AreaRefs": [
+        "MA_Apartment_Elevator_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Apartment_Elevator_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_elevator.unity.bundle": "4b48d41712d9a5c554d54343963670935f4283fccc37b92025ea6caef686544a",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "1b874c933e2440568d1885dd3ddfb58da6ee380b9ec3b23ebe67ced0db2691df",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Apartment_Entrance:721",
+      "Scene": "Apartment_Entrance",
+      "Component": 721,
+      "IconGUID": "479b1091-785f-4bed-8fdc-15d90b67415b",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "479b1091-785f-4bed-8fdc-15d90b67415b"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "709feb88-47a1-46a1-ab29-d2924779cf16:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Apartment_Entrance_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Apartment_Entrance_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Apartment_Entrance_Path"
+      ],
+      "AreaRefs": [
+        "MA_Apartment_Entrance_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Apartment_Entrance_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_entrance.unity.bundle": "83f2ec5592201562c161ff83aa14eb695307d501bccdd7ee9196994942dc11eb",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "6b57b10818580dc2a653a00cb73cc6ea4d7bbe186cabff1bd3ece7ab8b926a28",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Church_Cemetary:3896",
+      "Scene": "Church_Cemetary",
+      "Component": 3896,
+      "IconGUID": "44f3115f-1faf-41e6-8555-be8b7fd910b0",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "44f3115f-1faf-41e6-8555-be8b7fd910b0"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "8504b0f6-1787-4a06-b925-117a4b09ac74:ItemPickup",
+        "Type": "ItemPickup/PersistentData",
+        "Field": "Number",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": false
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Church_Cemetary_Part_1_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Church_Cemetary_Part_1_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Church_Cemetary_Part_1_Path"
+      ],
+      "AreaRefs": [
+        "MA_Church_Cemetary_Part_1_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Church_Cemetary_Part_1_Path"
+      ],
+      "SourceRefs": [
+        "Church_Cemetary/720/Item/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle": "4ffa87c51c8b71a64028b9c5e91cca40b4b194b4b4c8a650433b457723732c29",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "7eb87532279b7aa3de50863a255e3d9395dcfb99e270925d991aa77469419e41",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Church_Chapel_Exterior:1891",
+      "Scene": "Church_Chapel_Exterior",
+      "Component": 1891,
+      "IconGUID": "c6e4f771-ebe2-4799-b028-c06e53a61bb6",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "c6e4f771-ebe2-4799-b028-c06e53a61bb6"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "1c913164-78e7-4f6c-9ab7-9787905ce5e3:LevelTransitionDoor",
+        "Type": "LevelTransitionDoor/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": false
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Church_Chapel_Exterior_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Church_Chapel_Exterior_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Church_Chapel_Exterior_Path"
+      ],
+      "AreaRefs": [
+        "MA_Church_Chapel_Exterior_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Church_Chapel_Exterior_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [
+        "native:1c913164-78e7-4f6c-9ab7-9787905ce5e3:LevelTransitionDoor"
+      ],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle": "525705ac557ed5d74bc41a4f2db97689a5842bb088f7b6f30f926191d47bd6c4",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "78991c9bd72c0466f9a6755f0669de535d3a223dcc935564ff53abce9bef8488",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Church_Funeral_Home_Interior:9218",
+      "Scene": "Church_Funeral_Home_Interior",
+      "Component": 9218,
+      "IconGUID": "08b195df-f904-4743-a27e-b071cd279ab0",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "08b195df-f904-4743-a27e-b071cd279ab0"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "49af882f-761c-4d60-ae1b-bace5e06eb52:ItemPickup",
+        "Type": "ItemPickup/PersistentData",
+        "Field": "Number",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": false
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Church_Funeral_Home_Interior_SubMap_4_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Church_Funeral_Home_Interior_SubMap_5_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Church_Funeral_Home_Interior_SubMap_5_Path"
+      ],
+      "AreaRefs": [
+        "MA_Church_Funeral_Home_Interior_SubMap_4_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Church_Funeral_Home_Interior_SubMap_4_Path",
+        "MA_Church_Funeral_Home_Interior_SubMap_5_Path"
+      ],
+      "SourceRefs": [
+        "Church_Funeral_Home_Interior/2097/Item/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_church_church_funeral_home_interior.unity.bundle": "547694717d43ec5c77c41c91b9afba8855bfad9826224a74200218e6e366ee5c",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "e3916f5fbc8a0b1f686d8e3c04e195abdd93c5d5e237093dae4e2ba80590cffd",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Cable_Station_Interior:3715",
+      "Scene": "Downtown_Cable_Station_Interior",
+      "Component": 3715,
+      "IconGUID": "56bb18db-eca1-467c-a3a9-60a1c21f121a",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "56bb18db-eca1-467c-a3a9-60a1c21f121a"
+      },
+      "Completion": {
+        "Kind": "Variable",
+        "Key": "PV_Completed_CableCar_Bells"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Cable_Station_Interior_SubMap_3_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Cable_Station_Interior_SubMap_3_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Cable_Station_Interior_SubMap_3_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Cable_Station_Interior_SubMap_3_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Cable_Station_Interior_SubMap_3_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_station_interior.unity.bundle": "141ff856b6654993dcbe6d05ef85c98b5a268cfd27ca7272e30907b2b475523f",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "a511f69ef7cbd259f3e1f97cf6d8dd587a86e2204379494e37946abb0074b5cc",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Caravan_Exterior:5746",
+      "Scene": "Downtown_Caravan_Exterior",
+      "Component": 5746,
+      "IconGUID": "98714023-bb20-40cf-bf76-0e723228ac0e",
+      "SharedIcon": true,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "Any",
+        "Terms": [
+          {
+            "Kind": "Record",
+            "Key": "726c3a81-5d88-4de4-a805-957ef58dbc14:PersistentSceneTriggerEvents",
+            "Type": "PersistentSceneTriggerEvents/PersistentData",
+            "Field": "Value",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          },
+          {
+            "Kind": "Record",
+            "Key": "236909c8-9ec3-419b-adba-ec050aaa67eb:PersistentSceneTriggerEvents",
+            "Type": "PersistentSceneTriggerEvents/PersistentData",
+            "Field": "Value",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          },
+          {
+            "Kind": "Record",
+            "Key": "8cae1049-1aac-48a3-bf31-f4eb6d86edd2:PersistentSceneTriggerEvents",
+            "Type": "PersistentSceneTriggerEvents/PersistentData",
+            "Field": "Value",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          },
+          {
+            "Kind": "Record",
+            "Key": "Downtown_Caravan_Exterior:7e4768c0-7566-4abc-9604-160b780d9cdb:InteractableCommand:0",
+            "Type": "InteractableDialogueCommand/PersistentData",
+            "Field": "Number",
+            "Operator": "Greater",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          },
+          {
+            "Kind": "Record",
+            "Key": "Downtown_Caravan_Exterior:08672a83-7b6e-4449-970c-247767c4c31e:InteractableCommand:0",
+            "Type": "InteractableDialogueCommand/PersistentData",
+            "Field": "Number",
+            "Operator": "Greater",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          },
+          {
+            "Kind": "Record",
+            "Key": "Downtown_Caravan_Exterior:96ce6967-a0b4-48bf-89cf-d3acd8fa72d4:InteractableCommand:0",
+            "Type": "InteractableDialogueCommand/PersistentData",
+            "Field": "Number",
+            "Operator": "Greater",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          }
+        ]
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "cf15ba6e-c435-4b63-bf66-7d59232429d9:PersistentSceneTriggerEvents",
+        "Type": "PersistentSceneTriggerEvents/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Caravan_Exterior_SubMap_4_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Caravan_Exterior_SubMap_4_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Caravan_Exterior_SubMap_3_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Caravan_Exterior_SubMap_4_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Caravan_Exterior_SubMap_3_Path",
+        "MA_Downtown_Caravan_Exterior_SubMap_4_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_caravan_exterior.unity.bundle": "128309e473195cf6fc7882ad67f689d79c0b1ac2faa1e7cf27bebf02a97702e9",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "61540430e070703a47588a695d8383f63ea0d9484a5ddae02dfde6236b7d6973",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Clinic_Basement:1497",
+      "Scene": "Downtown_Clinic_Basement",
+      "Component": 1497,
+      "IconGUID": "fe5d7f04-23cd-4fd4-a341-72fab6730ecc",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "fe5d7f04-23cd-4fd4-a341-72fab6730ecc"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "fd2ed8a9-8680-4034-995f-2f2fcbdae5e4:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Clinic_Basement_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Clinic_Basement_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Clinic_Basement_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Clinic_Basement_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Clinic_Basement_Path"
+      ],
+      "SourceRefs": [
+        "Downtown_Clinic_Basement/369/Item/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle": "d56bfdaa431fc53a3d9fb51135864858f1e25bbb9b713356f77633eb8bbf2325",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "51916a15e11be1cb9af11408f109fe7afe48a23d904c79a87a7caf413d212570",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Clinic_Exterior:11742",
+      "Scene": "Downtown_Clinic_Exterior",
+      "Component": 11742,
+      "IconGUID": "580912c7-0e94-454d-99dc-59cd45a82895",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "580912c7-0e94-454d-99dc-59cd45a82895"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "c2598235-a2fc-4f4d-917f-5aecb609dcba:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Clinic_Exterior_SubMap_1_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Clinic_Exterior_SubMap_1_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Clinic_Exterior_SubMap_1_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Clinic_Exterior_SubMap_1_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Clinic_Exterior_SubMap_1_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_exterior.unity.bundle": "e17c07d312f249599d54a5b6376baa7aa7fa9b5d0859e73dcef8f1ca62e4dc39",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "9ba35465fca0fc88b12a35d853dc4be1aa8ce241a33c850b81558f0590f3f8d1",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Dock:8853",
+      "Scene": "Downtown_Dock",
+      "Component": 8853,
+      "IconGUID": "a63226fd-7d3b-4652-8018-22caafba7bcf",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "a63226fd-7d3b-4652-8018-22caafba7bcf"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "1581c31c-9266-4b19-9224-adbbfa8308a5:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Dock_Part_2_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Dock_Part_2_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Dock_Part_2_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Dock_Part_2_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Dock_Part_2_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_dock.unity.bundle": "ebc826e3163ba8733331bd3e7e3ee78ea09469d9e9b9d79c1a742e09b2a53256",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "ef45e3eda11150be6f4e92178366a92acde173af1ebc1a67ccb9e654549d68df",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Dock_Workshop:2276",
+      "Scene": "Downtown_Dock_Workshop",
+      "Component": 2276,
+      "IconGUID": "1a301f89-b323-42c8-9815-7b0161e7426c",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "1a301f89-b323-42c8-9815-7b0161e7426c"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "e8eb3671-af4f-4661-bf00-c54251d6b96b:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Dock_Workshop_Part_1_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Dock_Workshop_Part_1_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Dock_Workshop_Part_1_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Dock_Workshop_Part_1_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Dock_Workshop_Part_1_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_dock_workshop.unity.bundle": "5fc4e31281db914eb6d72c1a0798e2012bb4b0ef3ea0dfe32f569ca81621dbec",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "4a71cf663262401186904706d6ec7c2193e5a5cc91868f722a034aa73ca39983",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Market_St_Alley_Sewer:2463",
+      "Scene": "Downtown_Market_St_Alley_Sewer",
+      "Component": 2463,
+      "IconGUID": "d3d940f8-b87a-43fd-a010-62f9585cef65",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "d3d940f8-b87a-43fd-a010-62f9585cef65"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "23bb8917-853d-4ba3-a76e-08338f9e2004:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Market_St_Alley_Sewer_Part_2_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Market_St_Alley_Sewer_Part_2_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Market_St_Alley_Sewer_Part_2_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Market_St_Alley_Sewer_Part_2_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Market_St_Alley_Sewer_Part_2_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley_sewer.unity.bundle": "f81798098418759e91ec0668eb91d0a92903663836d0f7d44b9b5f58eaa4b377",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "cb409b25d5633e95a7ee9d7a7b106c8ad9a5df1e5354c2ddb02cf657719f3c2f",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Market_St_Sewer:3465",
+      "Scene": "Downtown_Market_St_Sewer",
+      "Component": 3465,
+      "IconGUID": "873169b7-4431-4852-b419-ae7737ec03ea",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "873169b7-4431-4852-b419-ae7737ec03ea"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "915d6d91-dd9e-4f29-97ba-53264dbccd04:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Market_St_Sewer_Part_1_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Market_St_Sewer_Part_1_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Market_St_Sewer_Part_1_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Market_St_Sewer_Part_1_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Market_St_Sewer_Part_1_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle": "830f50e7f8ca9fe4ffc20719e79994fbf88191f39ecb1a138fe7d314af999cb5",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "c8ae4a3f2f8c0ec031eeceb763172e1421fd0a30fc16db0368068695736cfcfc",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Mess_Hall:2520",
+      "Scene": "Downtown_Mess_Hall",
+      "Component": 2520,
+      "IconGUID": "23fe0ffb-739c-4ff7-af2e-b89c2e1d6b6e",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "23fe0ffb-739c-4ff7-af2e-b89c2e1d6b6e"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "a0001a7a-b0b6-409e-b1a3-bc02498b341a:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Mess_Hall_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Mess_Hall_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Mess_Hall_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Mess_Hall_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Mess_Hall_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_mess_hall.unity.bundle": "b7f9f665b85a2ff3ab02b9c8663739943d7a3a8d5c7ea99e5045005e0cdb9066",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "f2f5b2592ff3eb1cc9a898c371127a9b8d5b6e43490866e507b8ad9cb9e03de0",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Mess_Hall_Back:1300",
+      "Scene": "Downtown_Mess_Hall_Back",
+      "Component": 1300,
+      "IconGUID": "f1a328c3-0526-4d90-b8ab-0e64e5a898bb",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Native",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "f1a328c3-0526-4d90-b8ab-0e64e5a898bb"
+      },
+      "Completion": {
+        "Kind": "IconCleared",
+        "Key": "f1a328c3-0526-4d90-b8ab-0e64e5a898bb"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Mess_Hall_Back_Part_1_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Mess_Hall_Back_Part_1_Path"
+      ],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [
+        "MA_Downtown_Mess_Hall_Back_Part_1_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Mess_Hall_Back_Part_1_Path"
+      ],
+      "SourceRefs": [
+        "Downtown_Mess_Hall_Back/167/Container/1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_mess_hall_back.unity.bundle": "9440ed37d8fa429ff9f9735f45c9f966ef03126c09b9982c5a6e96a26c4461e3",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "2bc2a22d28b74d7c213c861ba44a4dba95f19b1e0d55cbb63795a9b6765e768a",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership",
+        "Native ItemPickup or InteractableLootContainerCommand clears same-host AppearsOnMap after pickup/depletion"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Movie_Theatre_Back:604",
+      "Scene": "Downtown_Movie_Theatre_Back",
+      "Component": 604,
+      "IconGUID": "f2a6c610-61a9-474e-a0ed-1e736f04bb81",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Excluded",
+      "ExclusionReason": "EquipmentConditionNotFiniteObjective",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "f2a6c610-61a9-474e-a0ed-1e736f04bb81"
+      },
+      "Completion": null,
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Movie_Theatre_Back_Path"
+      ],
+      "OperationAreaRefs": [],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Movie_Theatre_Back_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_movie_theatre_back.unity.bundle": "33105cee9234472fc646bebf688f37cb405dbdc730df0da41417258734058c34",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "6cbed28bfd78ebcce00cfa1933f20d3df820b47919d99a557cdf63f4bbb7f960",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Rabbit_Hole_Interior_Stage:601",
+      "Scene": "Downtown_Rabbit_Hole_Interior_Stage",
+      "Component": 601,
+      "IconGUID": "018867e7-4b1b-4615-ad45-5225eb394044",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Excluded",
+      "ExclusionReason": "PlaceholderWithoutOperation",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "018867e7-4b1b-4615-ad45-5225eb394044"
+      },
+      "Completion": null,
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [],
+      "OperationAreaRefs": [],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [],
+      "RefreshAreaRefs": [],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_rabbit_hole_interior_stage.unity.bundle": "2fe2611e80b5b46446d7384762ccd670a575e23653efe5e0ae023e0e65625748",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "63eebf4f1ab7962aec6124ecb8218104b4f36de67f4171d560d94a52d1c2aea6",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Ship_Exterior:5317",
+      "Scene": "Downtown_Ship_Exterior",
+      "Component": 5317,
+      "IconGUID": "11c4479d-4d20-4cfe-b3c7-a4daf7fdba8f",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "11c4479d-4d20-4cfe-b3c7-a4daf7fdba8f"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "49d6e220-6f25-4086-8419-60f33f123a07:PersistentSceneTriggerEvents",
+        "Type": "PersistentSceneTriggerEvents/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Ship_Exterior_Part_3_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Ship_Exterior_Part_3_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Ship_Exterior_Part_3_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Ship_Exterior_Part_3_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Ship_Exterior_Part_3_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_ship_exterior.unity.bundle": "8bac32f83cf3745e266f08dd81e723b4f1a189d211c47331ae8b3b556a2c86ca",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "4163d383f905fc66e5dc76e784713270455d7ec27e40ff3b99444b708a2298ec",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Silver_Road_Sewer:1204",
+      "Scene": "Downtown_Silver_Road_Sewer",
+      "Component": 1204,
+      "IconGUID": "2fd8cd6f-0f36-42fc-a142-998f8cb6fd62",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "2fd8cd6f-0f36-42fc-a142-998f8cb6fd62"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "1ea8208f-d2b0-4012-bd95-6b08297cfc56:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Silver_Road_Sewer_Part_3_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Silver_Road_Sewer_Part_3_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Silver_Road_Sewer_Part_3_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Silver_Road_Sewer_Part_3_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Silver_Road_Sewer_Part_3_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_silver_road_sewer.unity.bundle": "b6509a019013739d7beb4a27fe3b55a52af491e9fff6aad354681638a9c491e1",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "da3ea53ba5b0691e69726c197dd8972399f7e0c2698b4e1c500b22af5b97421c",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Sport_Store:4136",
+      "Scene": "Downtown_Sport_Store",
+      "Component": 4136,
+      "IconGUID": "0cd21f4f-0f28-4d25-a683-93561b913fce",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Excluded",
+      "ExclusionReason": "EquipmentConditionNotFiniteObjective",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "0cd21f4f-0f28-4d25-a683-93561b913fce"
+      },
+      "Completion": null,
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Sport_Store_SubMap_1_Path"
+      ],
+      "OperationAreaRefs": [],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Sport_Store_SubMap_1_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_sport_store.unity.bundle": "910306e4ce38dd7662d48bb13e7e2d36fa03d5926e38ed7769f5952ea3688ce2",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "e5b82803ce8ce0a821bf487d3a16739a0a290ad872d8ee9670e7c9b37a7d69f8",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_Sport_Store_Stair:1007",
+      "Scene": "Downtown_Sport_Store_Stair",
+      "Component": 1007,
+      "IconGUID": "c38abfb3-b3f4-4c28-9507-d22b900f6f40",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "c38abfb3-b3f4-4c28-9507-d22b900f6f40"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "56947d76-7df1-48e3-bc04-30be573300e8:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_Sport_Store_Stair_SubMap_3_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_Sport_Store_Stair_SubMap_3_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_Sport_Store_Stair_SubMap_3_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_Sport_Store_Stair_SubMap_3_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_Sport_Store_Stair_SubMap_3_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_sport_store_stair.unity.bundle": "6b392d07fdafce44a3f34d36aad8f630507344c6331229cac22466c12ccba707",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "30acedac341f3dc6f2e5e9f2d21c01c816ad75cf4804a3bddb402cc652edead2",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Downtown_WestBridge:9573",
+      "Scene": "Downtown_WestBridge",
+      "Component": 9573,
+      "IconGUID": "a9bafc0b-f539-47e7-a035-fb1c02b72a5b",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "a9bafc0b-f539-47e7-a035-fb1c02b72a5b"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "cf6ecaa8-994e-437e-96a7-d6881c16d7f5:PersistentSceneTriggerEvents",
+        "Type": "PersistentSceneTriggerEvents/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Downtown_WestBridge_SubMap_3_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Downtown_WestBridge_SubMap_1_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Downtown_WestBridge_SubMap_1_Path"
+      ],
+      "AreaRefs": [
+        "MA_Downtown_WestBridge_SubMap_3_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Downtown_WestBridge_SubMap_1_Path",
+        "MA_Downtown_WestBridge_SubMap_3_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [
+        "native:cf6ecaa8-994e-437e-96a7-d6881c16d7f5:PersistentSceneTriggerEvents"
+      ],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_westbridge.unity.bundle": "f897d49079a4d148d75613114e49256cc8d82f9834a6fd96f3d6ffa25c9ff6a6",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "60e86d31bda0c50460e6cf82d9c824861173a2ca760b355aad0b131132c3dd0c",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Linus_Fight_Club:3578",
+      "Scene": "Linus_Fight_Club",
+      "Component": 3578,
+      "IconGUID": "b167d95b-d05e-4e36-bab3-1d7d6ddb29ac",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Excluded",
+      "ExclusionReason": "NoBakedNativeAttentionPoint",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "b167d95b-d05e-4e36-bab3-1d7d6ddb29ac"
+      },
+      "Completion": null,
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [],
+      "OperationAreaRefs": [
+        "MA_Linus_Fight_Club_Part_2_Path"
+      ],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [],
+      "RefreshAreaRefs": [
+        "MA_Linus_Fight_Club_Part_2_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_linus_fight_club.unity.bundle": "aa79ff1fd539b37fa91598a377bc7c47793a5fc7f70d5fbc43825be6a7bd7476",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "366d32ae3f34385d3d734dce4231fdddce6e4424ababaefe0a3a301c08142d2c",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Motel_Courtyard:5641",
+      "Scene": "Motel_Courtyard",
+      "Component": 5641,
+      "IconGUID": "c6828db3-8698-454f-9684-ff596fdfeb8c",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "c6828db3-8698-454f-9684-ff596fdfeb8c"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "f68d5f81-bc79-4aaa-9e2f-caa4e9dd8854:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Motel_Courtyard_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Motel_Courtyard_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Motel_Courtyard_Path"
+      ],
+      "AreaRefs": [
+        "MA_Motel_Courtyard_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Motel_Courtyard_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_motel_courtyard.unity.bundle": "f741d721d6427516c8ee5f6986560d52f436dc39cecd8f07bea68808597ac120",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "c8309ef36e7e3a5efe3fcb3febf6a5dabfeb1d92ede48767b38136a727822e34",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Motel_Interior_Shop:6371",
+      "Scene": "Motel_Interior_Shop",
+      "Component": 6371,
+      "IconGUID": "4cc9300d-22d2-48d9-b8bb-d0a2d29584b2",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "4cc9300d-22d2-48d9-b8bb-d0a2d29584b2"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "2b428508-05c6-4319-b7b0-36008da896f6:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Motel_Interior_Shop_SubMap_1_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Motel_Interior_Shop_SubMap_1_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Motel_Interior_Shop_SubMap_1_Path"
+      ],
+      "AreaRefs": [
+        "MA_Motel_Interior_Shop_SubMap_1_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Motel_Interior_Shop_SubMap_1_Path"
+      ],
+      "SourceRefs": [
+        "Motel_Interior_Shop/1207/Container/2"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_interiors_motel_interior_shop.unity.bundle": "1436d8940290dbe7c46af4823007ff2500f30f46a86447f313fc3056bdda63c8",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "e6d89333aacd83d0d056567196f54d30ea67963f91f2df97c58be37ea02a6a57",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Motel_Interior_Shop:6372",
+      "Scene": "Motel_Interior_Shop",
+      "Component": 6372,
+      "IconGUID": "3d1e2d33-3d53-4c35-b7a3-8e198a20fdd6",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "3d1e2d33-3d53-4c35-b7a3-8e198a20fdd6"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "b836d3c7-3c2e-45bc-9339-846d5d76f1c8:LevelTransitionDoor",
+        "Type": "LevelTransitionDoor/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": false
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Motel_Interior_Shop_SubMap_3_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Motel_Interior_Shop_SubMap_3_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Motel_Interior_Shop_SubMap_3_Path"
+      ],
+      "AreaRefs": [
+        "MA_Motel_Interior_Shop_SubMap_3_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Motel_Interior_Shop_SubMap_3_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_interiors_motel_interior_shop.unity.bundle": "1436d8940290dbe7c46af4823007ff2500f30f46a86447f313fc3056bdda63c8",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "7d2841dff4188e0d38a61ea3af9cbc9c590140b7129491e6f1a82d78a278f857",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Motel_Pool:1973",
+      "Scene": "Motel_Pool",
+      "Component": 1973,
+      "IconGUID": "37821d15-2dd2-49d5-9016-841cfb6d41c4",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "37821d15-2dd2-49d5-9016-841cfb6d41c4"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "1629c7d3-214f-444f-a0ab-78e7e778420d:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Motel_Pool_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Motel_Pool_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Motel_Pool_Path"
+      ],
+      "AreaRefs": [
+        "MA_Motel_Pool_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Motel_Pool_Path"
+      ],
+      "SourceRefs": [
+        "Motel_Pool/213/Item/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels-firstchapter_scenes_assets_scenes_levels_motel_motel_pool.unity.bundle": "19874189ee88acb7d812bb0a391613145382d1630f5b184553b85c1b7857cc34",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "0e377d0f01161ae3a9be11a7ca1643b9ea6900bfdb823e47fffb8ee4070c04de",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Outskirts_Diner_Shed:1012",
+      "Scene": "Outskirts_Diner_Shed",
+      "Component": 1012,
+      "IconGUID": "fd26afc3-4359-4df4-99b5-84dc7ca22658",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Excluded",
+      "ExclusionReason": "EquipmentConditionNotFiniteObjective",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "fd26afc3-4359-4df4-99b5-84dc7ca22658"
+      },
+      "Completion": null,
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Outskirts_Diner_Shed_Path"
+      ],
+      "OperationAreaRefs": [],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [],
+      "RefreshAreaRefs": [
+        "MA_Outskirts_Diner_Shed_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_diner_shed.unity.bundle": "b54b8b4262bd5750f189141e6294acbcabe0645ebc3189c5516e9346d0e51718",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "7317e024fc8bc1b5a0219bae869df6c000abbe98a7163be1993a2dfba5bfd544",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Outskirts_Motel_Road:9702",
+      "Scene": "Outskirts_Motel_Road",
+      "Component": 9702,
+      "IconGUID": "06ba67fa-b4a4-4595-9fe2-7bca126c3c4b",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "06ba67fa-b4a4-4595-9fe2-7bca126c3c4b"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "21396e17-84b2-4b0d-bbb2-1d6312609315:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Outskirts_Motel_Road_Part_4_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Outskirts_Motel_Road_Part_4_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Outskirts_Motel_Road_Part_4_Path"
+      ],
+      "AreaRefs": [
+        "MA_Outskirts_Motel_Road_Part_4_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Outskirts_Motel_Road_Part_4_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_motel_road.unity.bundle": "5b3c714910483519f15f63aa8f67a9a9c3a8e784b3f813ddc0102c583319a308",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "c73d485ddb96934b5ccf0abd0bf6563eb6f17af4c4de324d6b7cbc444531228d",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Outskirts_Shore_Beach:2387",
+      "Scene": "Outskirts_Shore_Beach",
+      "Component": 2387,
+      "IconGUID": "98714023-bb20-40cf-bf76-0e723228ac0e",
+      "SharedIcon": true,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "Any",
+        "Terms": [
+          {
+            "Kind": "Record",
+            "Key": "1ad0f245-be6e-467c-be27-1f6fb5590c89:PersistentSceneTriggerEvents",
+            "Type": "PersistentSceneTriggerEvents/PersistentData",
+            "Field": "Value",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          },
+          {
+            "Kind": "Record",
+            "Key": "Outskirts_Shore_Beach:78496ceb-9e93-49a8-82ef-4168194c0c35:InteractableCommand:0",
+            "Type": "InteractableDialogueCommand/PersistentData",
+            "Field": "Number",
+            "Operator": "Greater",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          },
+          {
+            "Kind": "Record",
+            "Key": "Outskirts_Shore_Beach:8668b5e1-87d6-42a1-a0a1-8f104b28c504:InteractableCommand:0",
+            "Type": "InteractableDialogueCommand/PersistentData",
+            "Field": "Number",
+            "Operator": "Greater",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          },
+          {
+            "Kind": "Record",
+            "Key": "Outskirts_Shore_Beach:be841254-7aa0-4b49-8221-0776c78efa87:InteractableCommand:0",
+            "Type": "InteractableDialogueCommand/PersistentData",
+            "Field": "Number",
+            "Operator": "Greater",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          },
+          {
+            "Kind": "Record",
+            "Key": "Outskirts_Shore_Beach:10d5825b-7c95-48e0-9652-79d01cf98fb0:InteractableCommand:0",
+            "Type": "InteractableDialogueCommand/PersistentData",
+            "Field": "Number",
+            "Operator": "Greater",
+            "Number": 0,
+            "MissingIsFalse": true,
+            "AllowInitialized": true
+          }
+        ]
+      },
+      "Completion": {
+        "Kind": "Variable",
+        "Key": "PV_Outskirts_Shore_Beach_Furnace_Activated"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Outskirts_Shore_Beach_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Outskirts_Shore_Beach_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Outskirts_Shore_Beach_Path"
+      ],
+      "AreaRefs": [
+        "MA_Outskirts_Shore_Beach_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Outskirts_Shore_Beach_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels-firstchapter_scenes_assets_scenes_levels_outskirts_outskirts_shore_beach.unity.bundle": "864ecf1cd5f4292bf2462e9967cd1d1444da3620542906a6059cc6a8de5b4664",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "25ff941630adf53cfa0cb725f4094a7f8e9860fdf0347ba9b1d338913a02d583",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ],
+      "CompletionWitness": {
+        "Kind": "Record",
+        "Key": "Outskirts_Shore_Beach:10d5825b-7c95-48e0-9652-79d01cf98fb0:InteractableCommand:0",
+        "Type": "InteractableDialogueCommand/PersistentData",
+        "Field": "Number",
+        "Operator": "AtLeast",
+        "Number": 1,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      }
+    },
+    {
+      "Id": "poi:Park_Exterior_Garden:3498",
+      "Scene": "Park_Exterior_Garden",
+      "Component": 3498,
+      "IconGUID": "5f708805-b1c2-4abe-9a85-d3f262832baa",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "5f708805-b1c2-4abe-9a85-d3f262832baa"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "ee1f5af8-a44a-4935-82fb-5a437207c955:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Park_Exterior_Garden_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Park_Exterior_Garden_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Park_Exterior_Garden_Path"
+      ],
+      "AreaRefs": [
+        "MA_Park_Exterior_Garden_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Park_Exterior_Garden_Path"
+      ],
+      "SourceRefs": [
+        "Park_Exterior_Garden/738/Item/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle": "00cb5daa01d3293c03058aaf5f7c5118da90691eb476a49e709e42a872527f28",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "b956068508cc4bbf111f94f05c9100d56bd78b88a813f353e0aa6f0b9749c3f8",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Park_Exterior_Statue:8183",
+      "Scene": "Park_Exterior_Statue",
+      "Component": 8183,
+      "IconGUID": "628b3daf-42c6-4415-b1b4-5fd6b730fe74",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Native",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "628b3daf-42c6-4415-b1b4-5fd6b730fe74"
+      },
+      "Completion": {
+        "Kind": "IconCleared",
+        "Key": "628b3daf-42c6-4415-b1b4-5fd6b730fe74"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Park_Exterior_Statue_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Park_Exterior_Statue_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Park_Exterior_Statue_Path"
+      ],
+      "AreaRefs": [
+        "MA_Park_Exterior_Statue_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Park_Exterior_Statue_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_statue.unity.bundle": "5edd243850f1f12345450261f7bfa5a8053847597615f8b22a63a4344a46d063",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "7cf74477f43dd2a4ee513b42f8f9b81ddf7f11a5953f5b4470e2d292e794a4d6",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Park_Exterior_Townhall:9267",
+      "Scene": "Park_Exterior_Townhall",
+      "Component": 9267,
+      "IconGUID": "78cbeeed-6d76-43b9-a796-670d472508e1",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "78cbeeed-6d76-43b9-a796-670d472508e1"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "eecdb42b-b84c-475d-9326-cb087f4d400a:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Park_Exterior_Townhall_SubMap_4_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Park_Exterior_Townhall_SubMap_4_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Park_Exterior_Townhall_SubMap_4_Path"
+      ],
+      "AreaRefs": [
+        "MA_Park_Exterior_Townhall_SubMap_4_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Park_Exterior_Townhall_SubMap_4_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_townhall.unity.bundle": "728edbdaefa7c1235255677bddbaaea60a680e26601816a117468faba2b2b7fc",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "db7be743f7a414adef243ab487726579bd65a015cf68598a66fe609765dbe17c",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Park_Townhall_Basement_Corridor:1608",
+      "Scene": "Park_Townhall_Basement_Corridor",
+      "Component": 1608,
+      "IconGUID": "b33d9855-9c5d-4147-b16a-a51074af7021",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Native",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "b33d9855-9c5d-4147-b16a-a51074af7021"
+      },
+      "Completion": {
+        "Kind": "IconCleared",
+        "Key": "b33d9855-9c5d-4147-b16a-a51074af7021"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Park_Townhall_Basement_Corridor_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Park_Townhall_Basement_Corridor_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Park_Townhall_Basement_Corridor_Path"
+      ],
+      "AreaRefs": [
+        "MA_Park_Townhall_Basement_Corridor_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Park_Townhall_Basement_Corridor_Path"
+      ],
+      "SourceRefs": [
+        "Park_Townhall_Basement_Corridor/173/Item/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_basement_corridor.unity.bundle": "20533f5961aaef8c149b3927746080a39ed00fc4195c5cd472f3c4fcbc35e2cc",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "a01520eb94127b114c02f9d284e71b8e6e7a7e063638d814091874275a416a2e",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Park_Townhall_Level3_Office:1362",
+      "Scene": "Park_Townhall_Level3_Office",
+      "Component": 1362,
+      "IconGUID": "40451441-48fa-41e0-9c72-1ea52c427641",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Native",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "40451441-48fa-41e0-9c72-1ea52c427641"
+      },
+      "Completion": {
+        "Kind": "IconCleared",
+        "Key": "40451441-48fa-41e0-9c72-1ea52c427641"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Park_Townhall_Level3_Office_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Park_Townhall_Level3_Office_Path"
+      ],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [
+        "MA_Park_Townhall_Level3_Office_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Park_Townhall_Level3_Office_Path"
+      ],
+      "SourceRefs": [
+        "Park_Townhall_Level3_Office/154/Container/1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_level3_office.unity.bundle": "a107cd0d80f458eff8ce6c88a450b78ba43c0715844de719b4dd09f48219ec2c",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "fd0a7df5e24750802825fdeadbbc02f5a025bb6a69911bbfa3bc95adb0684982",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership",
+        "Native ItemPickup or InteractableLootContainerCommand clears same-host AppearsOnMap after pickup/depletion"
+      ]
+    },
+    {
+      "Id": "poi:Park_Upper_Sewer:1983",
+      "Scene": "Park_Upper_Sewer",
+      "Component": 1983,
+      "IconGUID": "1b3b0fcc-c945-49d9-9369-707d07ba76c7",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "1b3b0fcc-c945-49d9-9369-707d07ba76c7"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "fafd9c2c-ce1b-4dd7-a65f-da40096bad9a:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Park_Upper_Sewer_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Park_Upper_Sewer_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Park_Upper_Sewer_Path"
+      ],
+      "AreaRefs": [
+        "MA_Park_Upper_Sewer_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Park_Upper_Sewer_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle": "b59ef0f2e1439aac2d04f5cdbf468900a44079fde92b721002b9b99735cc14af",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "63f3e2e1c643795c18965897629c2b5f3fb5f504d5d17a3f97c33d3fafcb995a",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Peak_Cabin_Exterior:3395",
+      "Scene": "Peak_Cabin_Exterior",
+      "Component": 3395,
+      "IconGUID": "f16a6c67-4c48-4fba-901a-560b03a9514c",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "f16a6c67-4c48-4fba-901a-560b03a9514c"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "48a6244c-2456-4d1f-97c7-fc3cf3e970af:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Peak_Cabin_Exterior_Part_1_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Peak_Cabin_Exterior_Part_1_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Peak_Cabin_Exterior_Part_1_Path"
+      ],
+      "AreaRefs": [
+        "MA_Peak_Cabin_Exterior_Part_1_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Peak_Cabin_Exterior_Part_1_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_peak_peak_cabin_exterior.unity.bundle": "561ffb261b86a106e1751fb1437517963d48ecc31dad999231c0bd9457a60fd7",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "f4fbad94435f5b01e29c98dec5e118dc3f6692479ec61b5fbec7b91220f633a0",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Peak_Tunnel_Entrance:1873",
+      "Scene": "Peak_Tunnel_Entrance",
+      "Component": 1873,
+      "IconGUID": "8c3fbd9b-ed55-4da4-be97-37c610a9d2b7",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "8c3fbd9b-ed55-4da4-be97-37c610a9d2b7"
+      },
+      "Completion": {
+        "Kind": "Any",
+        "Terms": [
+          {
+            "Kind": "Record",
+            "Key": "5c7dcc8b-f44c-4dff-986e-1c2954179961:NewSideDoor",
+            "Type": "NewSideDoor/PersistentData",
+            "Field": "Value",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": false,
+            "AllowInitialized": false
+          },
+          {
+            "Kind": "Record",
+            "Key": "5c7dcc8b-f44c-4dff-986e-1c2954179961:NewSideDoor",
+            "Type": "NewSideDoor/PersistentData",
+            "Field": "Secondary",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": false,
+            "AllowInitialized": false
+          }
+        ]
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Peak_Tunnel_Entrance_Part_3_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Peak_Tunnel_Entrance_Part_3_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Peak_Tunnel_Entrance_Part_3_Path"
+      ],
+      "AreaRefs": [
+        "MA_Peak_Tunnel_Entrance_Part_3_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Peak_Tunnel_Entrance_Part_3_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_peak_peak_tunnel_entrance.unity.bundle": "666482acc128ebc76450f0ac57cf20dae9b0e26362f407a2979690ce25a0a4ae",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "615ccf3d6911574e42c1203bc3d819754d51f9346a6ff351b49d2e25ce743c56",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Riverside_Dirt_Road_Warehouse:1129",
+      "Scene": "Riverside_Dirt_Road_Warehouse",
+      "Component": 1129,
+      "IconGUID": "2923c118-3c7f-4ac7-94ec-3237e0d13318",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "2923c118-3c7f-4ac7-94ec-3237e0d13318"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "48f2a25f-4f5c-4e97-bbc6-53be629e49e6:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Riverside_Dirt_Road_Warehouse_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Riverside_Dirt_Road_Warehouse_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Riverside_Dirt_Road_Warehouse_Path"
+      ],
+      "AreaRefs": [
+        "MA_Riverside_Dirt_Road_Warehouse_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Riverside_Dirt_Road_Warehouse_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_dirt_road_warehouse.unity.bundle": "2d25468e94b6bd0d244d48eb305dd411c343b3ca7bc65c6d9250ac4acf66f377",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "69073c681c74a87b1e78a22fd9697cec1d0f69031d7f5356fd924b2f9e1363c3",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Riverside_Gasstation_Back:1182",
+      "Scene": "Riverside_Gasstation_Back",
+      "Component": 1182,
+      "IconGUID": "4fb3540a-765d-4e7e-b37c-bcda7e14c791",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Excluded",
+      "ExclusionReason": "EnvironmentalExaminationNotObjective",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "4fb3540a-765d-4e7e-b37c-bcda7e14c791"
+      },
+      "Completion": null,
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [],
+      "OperationAreaRefs": [
+        "MA_Riverside_Gasstation_Back_Path"
+      ],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [],
+      "RefreshAreaRefs": [
+        "MA_Riverside_Gasstation_Back_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_gasstation_back.unity.bundle": "cba7c4ff05ed27e04c6825d18db3b7e9865f36deb659907e819e55dab70fa042",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "2e299df13c2c6ab611817ba62cf88d4c33d3398d5ace515b3bd5e944b0ddcf0c",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Riverside_Gasstation_Exterior_Backlot:1261",
+      "Scene": "Riverside_Gasstation_Exterior_Backlot",
+      "Component": 1261,
+      "IconGUID": "eeb168b1-22f1-41b4-b784-8d4c48366808",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "eeb168b1-22f1-41b4-b784-8d4c48366808"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "883902dd-0827-431f-aee6-7434a79cfd98:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Riverside_Gasstation_Exterior_Backlot_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Riverside_Gasstation_Exterior_Backlot_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Riverside_Gasstation_Exterior_Backlot_Path"
+      ],
+      "AreaRefs": [
+        "MA_Riverside_Gasstation_Exterior_Backlot_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Riverside_Gasstation_Exterior_Backlot_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_gasstation_exterior_backlot.unity.bundle": "188a1a05e31a6c5eec3d187787d80747f3e1c669ce3672337e846d1d8a91319f",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "759c63dcd9e4685ec9748283125838b84792e2a825ed4fe3ba4027ea3f45fa18",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Riverside_Gasstation_Shed:523",
+      "Scene": "Riverside_Gasstation_Shed",
+      "Component": 523,
+      "IconGUID": "ba005f38-dd99-4a28-9b40-207c517f1106",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Excluded",
+      "ExclusionReason": "EquipmentConditionNotFiniteObjective",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "ba005f38-dd99-4a28-9b40-207c517f1106"
+      },
+      "Completion": null,
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Riverside_Gasstation_Shed_Path"
+      ],
+      "OperationAreaRefs": [],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [],
+      "RefreshAreaRefs": [
+        "MA_Riverside_Gasstation_Shed_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_gasstation_shed.unity.bundle": "9074633cec00b7c01773c3bfddb1aa85c1a16a2b6feeba879e2a8dc0364cb952",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "0ebcf9e8eb2c31a115521aad65e7e39bd85aafbb0e595b4c38b130fc8a13d2a9",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Riverside_Tunnel:1635",
+      "Scene": "Riverside_Tunnel",
+      "Component": 1635,
+      "IconGUID": "b398b64b-aa22-432e-98b0-5d956a658ba5",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Excluded",
+      "ExclusionReason": "EquipmentConditionNotFiniteObjective",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "b398b64b-aa22-432e-98b0-5d956a658ba5"
+      },
+      "Completion": null,
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Riverside_Tunnel_Part_1_Path"
+      ],
+      "OperationAreaRefs": [],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [],
+      "RefreshAreaRefs": [
+        "MA_Riverside_Tunnel_Part_1_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_tunnel.unity.bundle": "8753dce7caee5f28d65746836992cca449363b96dc14731616f895729722619e",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "e0f3d742c7010618876adb6abff60a66104af6c6db3549ac89b0b2ce6fd9e209",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Riverside_Tunnel:1714",
+      "Scene": "Riverside_Tunnel",
+      "Component": 1714,
+      "IconGUID": "b8c075bd-29a5-40bd-a0f3-b075d358198c",
+      "SharedIcon": true,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "Record",
+        "Key": "f1cf184f-8abd-4d6b-bb24-10ab14c10cfb:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Number",
+        "Operator": "Greater",
+        "Number": 0,
+        "MissingIsFalse": true,
+        "AllowInitialized": true
+      },
+      "Completion": {
+        "Kind": "Variable",
+        "Key": "PV_Riverside_Sheriff_Open"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Riverside_Tunnel_Part_3_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Riverside_Tunnel_Part_3_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Riverside_Tunnel_Part_3_Path"
+      ],
+      "AreaRefs": [
+        "MA_Riverside_Tunnel_Part_3_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Riverside_Tunnel_Part_3_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_riverside_riverside_tunnel.unity.bundle": "8753dce7caee5f28d65746836992cca449363b96dc14731616f895729722619e",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "b88c4a76538a2b79663c3fe1c67e0062b2a3e336f3d51961cfc1855e008e0d69",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Sheriff_Backlot:6534",
+      "Scene": "Sheriff_Backlot",
+      "Component": 6534,
+      "IconGUID": "b8c075bd-29a5-40bd-a0f3-b075d358198c",
+      "SharedIcon": true,
+      "EvidenceVersion": 1,
+      "Strategy": "Excluded",
+      "ExclusionReason": "SolutionDisplayNotIndependentPuzzle",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "b8c075bd-29a5-40bd-a0f3-b075d358198c"
+      },
+      "Completion": null,
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Sheriff_Backlot_Part_2_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Sheriff_Backlot_Part_2_Path"
+      ],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [],
+      "RefreshAreaRefs": [
+        "MA_Sheriff_Backlot_Part_2_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_backlot.unity.bundle": "a3ad7a18d633605b6277313b2a884b290855e61e801d2aaa92b03c61d2073952",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "3454b29330e64444b480e9070ec4479709764e062d4ec7a83e22f1191d27229d",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Sheriff_Basement_Holding:1222",
+      "Scene": "Sheriff_Basement_Holding",
+      "Component": 1222,
+      "IconGUID": "59458104-4512-4a9b-aa93-a84510323326",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "59458104-4512-4a9b-aa93-a84510323326"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "26b69618-f57c-411c-ba86-c5ec5b98cfdc:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Sheriff_Basement_Holding_Part_1_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Sheriff_Basement_Holding_Part_1_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Sheriff_Basement_Holding_Part_1_Path"
+      ],
+      "AreaRefs": [
+        "MA_Sheriff_Basement_Holding_Part_1_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Sheriff_Basement_Holding_Part_1_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_basement_holding.unity.bundle": "7e2d22f9e9baf9756a66e2d5299abc92ca5f1f7dd2ca8bb515ff8363951125ec",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "987a1b7883f6767c4e38fa23d3ee6e239956b3f12a404a956e4f09255123e4ea",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Sheriff_Briefing:977",
+      "Scene": "Sheriff_Briefing",
+      "Component": 977,
+      "IconGUID": "b6746ab2-9969-42d7-bab1-8d2cd08d57c7",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Native",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "b6746ab2-9969-42d7-bab1-8d2cd08d57c7"
+      },
+      "Completion": {
+        "Kind": "IconCleared",
+        "Key": "b6746ab2-9969-42d7-bab1-8d2cd08d57c7"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Sheriff_Briefing_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Sheriff_Briefing_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Sheriff_Briefing_Path"
+      ],
+      "AreaRefs": [
+        "MA_Sheriff_Briefing_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Sheriff_Briefing_Path"
+      ],
+      "SourceRefs": [
+        "Sheriff_Briefing/128/Lore/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_briefing.unity.bundle": "f6b0c38929541ecceb27785f1b31ac404fad2402ae9311f0dd582dbcf369d3b0",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "3ee606690ad25a8615ab12cd62d1905f802d68475edac022405645364a609e6b",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Sheriff_Cell:385",
+      "Scene": "Sheriff_Cell",
+      "Component": 385,
+      "IconGUID": "00bd7daa-7925-4e26-a0c6-6ce8252fe658",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "00bd7daa-7925-4e26-a0c6-6ce8252fe658"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "cd4d5eb0-8174-4283-8038-b76dbb771072:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Sheriff_Cell_Part_1_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Sheriff_Cell_Part_1_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Sheriff_Cell_Part_1_Path"
+      ],
+      "AreaRefs": [
+        "MA_Sheriff_Cell_Part_1_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Sheriff_Cell_Part_1_Path"
+      ],
+      "SourceRefs": [
+        "Sheriff_Cell/118/Item/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cell.unity.bundle": "1e3217af7872f9ee8883431e3c1f628dc76fba5b6dc7c7ab0de13cc490326a08",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "17928adfbf29fb72d17e2a632ea6f932fefe7a27e975cc20b224e69177259d81",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Sheriff_Cold_Storage:1019",
+      "Scene": "Sheriff_Cold_Storage",
+      "Component": 1019,
+      "IconGUID": "408228c7-d633-44ef-936d-4cc68f50832d",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Native",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "408228c7-d633-44ef-936d-4cc68f50832d"
+      },
+      "Completion": {
+        "Kind": "IconCleared",
+        "Key": "408228c7-d633-44ef-936d-4cc68f50832d"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Sheriff_Cold_Storage_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Sheriff_Cold_Storage_Path"
+      ],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [
+        "MA_Sheriff_Cold_Storage_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Sheriff_Cold_Storage_Path"
+      ],
+      "SourceRefs": [
+        "Sheriff_Cold_Storage/151/Item/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cold_storage.unity.bundle": "0439dac45253c8f75f44e73e66f720875f787f765948a7e501db9fb3e33c8633",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "1e8343710ffc9aaa6022f753c0525f1299ffeb617224fdcee4aae89036729f74",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership",
+        "Native ItemPickup or InteractableLootContainerCommand clears same-host AppearsOnMap after pickup/depletion"
+      ]
+    },
+    {
+      "Id": "poi:Sheriff_Cold_Storage:1191",
+      "Scene": "Sheriff_Cold_Storage",
+      "Component": 1191,
+      "IconGUID": "b023bc21-3840-4830-9be8-2259fb75fd26",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "b023bc21-3840-4830-9be8-2259fb75fd26"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "56efdb28-8266-4ef0-996a-be45b3d19dff:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Sheriff_Cold_Storage_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Sheriff_Cold_Storage_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Sheriff_Cold_Storage_Path"
+      ],
+      "AreaRefs": [
+        "MA_Sheriff_Cold_Storage_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Sheriff_Cold_Storage_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_cold_storage.unity.bundle": "0439dac45253c8f75f44e73e66f720875f787f765948a7e501db9fb3e33c8633",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "ffd6fd96d199a089a9d67f9d4daeaef15bc562684e2867178a0c23b2f9b6a28e",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Sheriff_Office:1638",
+      "Scene": "Sheriff_Office",
+      "Component": 1638,
+      "IconGUID": "37deb45d-c33d-4cae-b01b-4322da8b6f31",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "37deb45d-c33d-4cae-b01b-4322da8b6f31"
+      },
+      "Completion": {
+        "Kind": "Record",
+        "Key": "1f2c5d84-5915-43da-9d56-58fb6509503a:Interactable",
+        "Type": "Interactable/PersistentData",
+        "Field": "Value",
+        "Operator": "Equal",
+        "Number": 0,
+        "MissingIsFalse": false,
+        "AllowInitialized": true
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Sheriff_Office_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Sheriff_Office_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Sheriff_Office_Path"
+      ],
+      "AreaRefs": [
+        "MA_Sheriff_Office_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Sheriff_Office_Path"
+      ],
+      "SourceRefs": [
+        "Sheriff_Office/441/Item/-1"
+      ],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_sheriff_sheriff_office.unity.bundle": "d5060dc93e74475d4560ed37f804ec0d6ee23f63cdf3b8076b0086caa5312d56",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "6600eafd900d2e6cc90ac799ab1b25fe9d415910debb4e956eca161a040bd20d",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Studio_Bleachers:3913",
+      "Scene": "Studio_Bleachers",
+      "Component": 3913,
+      "IconGUID": "995e4d5f-b8ec-4fb0-9636-fb04af8dfd11",
+      "SharedIcon": false,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "995e4d5f-b8ec-4fb0-9636-fb04af8dfd11"
+      },
+      "Completion": {
+        "Kind": "Variable",
+        "Key": "PV_Studio_Light_State"
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Studio_Bleachers_Part_3_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Studio_Bleachers_Part_3_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Studio_Bleachers_Part_3_Path"
+      ],
+      "AreaRefs": [
+        "MA_Studio_Bleachers_Part_3_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Studio_Bleachers_Part_3_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_studio_studio_bleachers.unity.bundle": "e6878e3ce0f1246cb21128f20e958a20a8fcc240f7278c5ff713e02f62ca5c9a",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "7a473221d5a6d72b7c37cb0de211d6f2ec36c136c8fe48b673854cd8e0fea60b",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Studio_Editing_Bay:1681",
+      "Scene": "Studio_Editing_Bay",
+      "Component": 1681,
+      "IconGUID": "b0833c7b-9e57-4235-8a7e-62b06c1f74ea",
+      "SharedIcon": true,
+      "EvidenceVersion": 1,
+      "Strategy": "Independent",
+      "ExclusionReason": "",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "aa22de8c-1e9d-471c-8b46-fce7e2e6e998"
+      },
+      "Completion": {
+        "Kind": "Any",
+        "Terms": [
+          {
+            "Kind": "Record",
+            "Key": "8e6b3ad3-65db-425c-bd5f-caeb8e256775:NewSideDoor",
+            "Type": "NewSideDoor/PersistentData",
+            "Field": "Value",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": false,
+            "AllowInitialized": false
+          },
+          {
+            "Kind": "Record",
+            "Key": "8e6b3ad3-65db-425c-bd5f-caeb8e256775:NewSideDoor",
+            "Type": "NewSideDoor/PersistentData",
+            "Field": "Secondary",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": false,
+            "AllowInitialized": false
+          }
+        ]
+      },
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Studio_Editing_Bay_Part_2_Path"
+      ],
+      "OperationAreaRefs": [
+        "MA_Studio_Editing_Bay_Part_2_Path"
+      ],
+      "StateCarrierAreaRefs": [
+        "MA_Studio_Editing_Bay_Part_2_Path"
+      ],
+      "AreaRefs": [
+        "MA_Studio_Editing_Bay_Part_2_Path"
+      ],
+      "RefreshAreaRefs": [
+        "MA_Studio_Editing_Bay_Part_2_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [
+        "native:8e6b3ad3-65db-425c-bd5f-caeb8e256775:NewSideDoor"
+      ],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_studio_studio_editing_bay.unity.bundle": "8e9e6a77b91e445995e54b05d34fedc18220d37a7533c13552acf2a79e5ded8d",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "d43dc0c594d4d10b710c84181aa00ef5954682481153d8abe7a9c5dad4e3470d",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    },
+    {
+      "Id": "poi:Studio_Recording_Booth:859",
+      "Scene": "Studio_Recording_Booth",
+      "Component": 859,
+      "IconGUID": "b0833c7b-9e57-4235-8a7e-62b06c1f74ea",
+      "SharedIcon": true,
+      "EvidenceVersion": 1,
+      "Strategy": "Excluded",
+      "ExclusionReason": "LocationLabelNotIndependentObjective",
+      "Discovery": {
+        "Kind": "IconDiscovered",
+        "Key": "b0833c7b-9e57-4235-8a7e-62b06c1f74ea"
+      },
+      "Completion": null,
+      "Applicability": [],
+      "Retirement": null,
+      "NativeMapAreaRefs": [
+        "MA_Studio_Recording_Booth_Part_2_Path"
+      ],
+      "OperationAreaRefs": [],
+      "StateCarrierAreaRefs": [],
+      "AreaRefs": [],
+      "RefreshAreaRefs": [
+        "MA_Studio_Recording_Booth_Part_2_Path"
+      ],
+      "SourceRefs": [],
+      "UnlockRefs": [],
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_studio_studio_recording_booth.unity.bundle": "a547ba0a75d65767d24899eb0d89596e5763aa9c8bc83d31e64c019aed3b0ba9",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "StructureSignature": "bb61b787070b74fbd7fadd780a5f3dd9d420a79f5db4f06286419a56626f75f3",
+      "Evidence": [
+        "Native component, scoped state and terminal event audited; native POI ownership"
+      ]
+    }
+  ]
+}

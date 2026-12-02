@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework><AssemblyName>SilverPines.RoomClear</AssemblyName>
+    <RootNamespace>RoomClear</RootNamespace><Version>2.0.0</Version><LangVersion>10</LangVersion>
+    <Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DebugType>embedded</DebugType><Deterministic>true</Deterministic><EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <GameDir Condition="'$(GameDir)' == ''">$(SILVER_PINES_GAME_DIR)</GameDir>
+    <Bep>$(GameDir)\BepInEx</Bep>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\RoomClear.Core\*.cs" Exclude="..\RoomClear.Core\Evaluator130.cs;..\RoomClear.Core\GateRules130.cs" Link="Core\%(Filename)%(Extension)" />
+    <Reference Include="$(Bep)\core\BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(Bep)\core\BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(Bep)\core\BepInEx.Unity.Common.dll" Private="false" />
+    <Reference Include="$(Bep)\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(Bep)\core\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(Bep)\core\Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="$(Bep)\interop\*.dll" Private="false" />
+    <EmbeddedResource Include="..\..\artifacts\catalog.json.gz" LogicalName="RoomClear.catalog.json.gz" />
+  </ItemGroup>
+</Project>

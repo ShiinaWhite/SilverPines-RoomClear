@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/__pycache__/
+artifacts/research-1.6.0/
+artifacts/release-2.0.0/
+artifacts/*.dll
+dist/
+*.pdb
+*.log
+Local.props
