@@ -5,7 +5,7 @@ static class State191Tests
     public static void Run(string root,Action<object?,object?,string> equal)
     {
         void E(object? a,object? b,string label)=>equal(a,b,"1.9.1 "+label);
-        string scratch=Path.Combine(root,"artifacts/release-2.0.0/resource-tests");Directory.CreateDirectory(scratch);
+        string scratch=Path.Combine(root,"artifacts/release-2.0.1/resource-tests");Directory.CreateDirectory(scratch);
         string file=Path.Combine(scratch,"resource.bin");File.WriteAllText(file,"unchanged resource");
         string hash=Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(file)));
         var d=new ResourceDescriptor("resource",file,hash);

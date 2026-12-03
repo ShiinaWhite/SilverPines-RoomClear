@@ -6,7 +6,9 @@
 
 灵感来自《生化危机2 重制版》的地图房间变色机制。**SilverPines-RoomClear** 会为已探索的地图区域叠加柔和底色，让你一眼看清哪里已经搜完、哪里还有遗漏——同时不标位置、不剧透谜题，尽量保留原版探索乐趣。
 
-> **版本：** [v2.0.0](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/tag/v2.0.0) · [下载安装包](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.0/SilverPines-RoomClear-2.0.0.zip) · [源码包](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.0/SilverPines-RoomClear-2.0.0-source.zip) · [GitHub 仓库](https://github.com/ShiinaWhite/SilverPines-RoomClear) · [安装说明](docs/INSTALL.md)
+> **版本：** [v2.0.1](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/tag/v2.0.1) · [下载安装包](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.1/SilverPines-RoomClear-2.0.1.zip) · [源码包](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.1/SilverPines-RoomClear-2.0.1-source.zip) · [SHA256 清单](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.1/manifest.json) · [GitHub 仓库](https://github.com/ShiinaWhite/SilverPines-RoomClear) · [安装说明](docs/INSTALL.md)
+
+**2.0.1 更新：** 修复三处探索状态判定，原有功能、配置及性能优化保持不变；已通过玩家最终实机验收。
 
 ---
 
@@ -60,7 +62,7 @@
 
 1. 退出《银松镇》。
 2. 安装 **BepInEx 6（Unity IL2CPP x64）** 至游戏根目录，先启动一次游戏再退出以完成初始化。
-3. 将 [SilverPines-RoomClear-2.0.0.zip](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.0/SilverPines-RoomClear-2.0.0.zip) 解压至游戏根目录，保留包内 `BepInEx/` 目录结构。DLL 应位于：
+3. 将 [SilverPines-RoomClear-2.0.1.zip](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.1/SilverPines-RoomClear-2.0.1.zip) 解压至游戏根目录，保留包内 `BepInEx/` 目录结构。DLL 应位于：
    ```text
    <游戏根目录>/BepInEx/plugins/SilverPines.RoomClear/SilverPines.RoomClear.dll
    ```

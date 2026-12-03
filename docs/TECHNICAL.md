@@ -32,3 +32,8 @@ Format9新增ObjectiveSpec和AreaObjectiveRefs。目标身份独立于原生图�
 ## 2.0.0 release metadata
 
 Based on player-accepted 1.9.2. Only assembly/plugin version and BepInEx display-name metadata changed in production code. Catalog Format9 JSON/GZ, rules, defaults and all 45 hooks remain unchanged. See [data and license scope](DISTRIBUTION.md).
+
+
+## 2.0.1 exploration-state fixes
+
+Three resource-bound Catalog evidence corrections passed final player validation. Core evaluation, runtime state adapters, rendering, configuration and performance optimizations are unchanged. No additional runtime scanning, timers or resource verification files were introduced.

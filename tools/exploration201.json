@@ -1,0 +1,541 @@
+{
+  "Version": 1,
+  "GameAssemblyHash": "7110a03694617f57c8dbd0d00e31155ae321f81288893ac887b3b18ccb9dd883",
+  "MetadataHash": "71c78bc13d23168e4131f0788b466438031510f58481910fb119fa67b6068834",
+  "AddressablesHash": "9fbaf39637dc358753289e6f87c890e3fc5d5da3e5d1d28987b394ed29d20f63",
+  "Files": {
+    "Script_monoscripts.bundle": "775408c09d0a15da465e88ed6ac133a6fb8358194cf6bdc9a13c4aa738e489db",
+    "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle": "3382e33174148d7c50034227262ea68e2a85bf9fe363fa7a4c6fd904dc8c91cd",
+    "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle": "00cb5daa01d3293c03058aaf5f7c5118da90691eb476a49e709e42a872527f28",
+    "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle": "e392d4c34ea07140c558f5283c3573c124d8c142e07e2d955e7460109c812447",
+    "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
+    "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e"
+  },
+  "Contracts": [
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 358,
+      "Class": "GameObject",
+      "StructureSHA256": "6046f989d3fc8f3f476f82e7bb3aacd76e6e3cf9f0368a20d501a755c09f32e3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 382,
+      "Class": "GameObject",
+      "StructureSHA256": "1cf38ebdc8025ec4906ef2e77a5f250212c24c57a2244be1ba5a9cc5b00c7c8a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 403,
+      "Class": "GameObject",
+      "StructureSHA256": "55d7c8a6e883c39490df933d183a0982965b08efe345a3a31f312450e211c297"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 452,
+      "Class": "GameObject",
+      "StructureSHA256": "988cdf6f3c8195aaa27d91d3e7020294ccadb1a9123db81adb10161273392fe5"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 1016,
+      "Class": "GameObject",
+      "StructureSHA256": "721358aef4eefa75c7635e431953b5872c737b851f233d65996f725594ffc53e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 1073,
+      "Class": "GameObject",
+      "StructureSHA256": "86a4ccb7b947fb4c6e7de9da19478fb07ee9e410fc120deb8a10337a318aa3db"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 1097,
+      "Class": "Transform",
+      "StructureSHA256": "1e3d619e52f3f5de41a9fd601f333bafabb20c9a50c6d25dcb072640e85a85cb"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 1121,
+      "Class": "Transform",
+      "StructureSHA256": "5c638c34c5232d79f1232b8665063691bf75e18973ac0508e5b47c68717aade9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 1142,
+      "Class": "Transform",
+      "StructureSHA256": "9cf1f6cca5b1ba45b6fce23e89233eaf1df751be956f1b4a9c466b7ed346b78e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 1225,
+      "Class": "Transform",
+      "StructureSHA256": "9608aacf3b0b3694cab278913d14cdf5f4c6372e3d71c9fb91c6343d3f988e37"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 1590,
+      "Class": "Transform",
+      "StructureSHA256": "d2cf8906b47d332c1526b9a86e7a28b3866391effad3f9f6fc4c240e14572570"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 1709,
+      "Class": "Transform",
+      "StructureSHA256": "66fc1e9d00619a1be8aa5ff122b4cc146ac276837122a384a376efa8c4ab54ef"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 2662,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "a0bf2c808aa13262fc4f6d7929ac07afe5e795f525cbad845d1debedeb3ee9e6"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 3214,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "ebe285e7317bc4501995b0282389589e6cd315f054a48e5f66fc355cf906caa1"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 3218,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "e2ea90a1eb6f5808c0b0092a27b1cc3a266f66b49d2224cdef0dd20e5111801a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 3242,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "00514820aff5f39e41463b0aa5822e8aa0b067a7fbb43781290f15509566225c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 3278,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "ba0938a2ff874366344772bdd37d24f39ad1bc375e6fe9d821ba900d2327e3c9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 3375,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "f852456d42cf3318fbca55b3856a98256fb2905035ceaf6df78eacc8f73d8d2b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 3424,
+      "Class": "Interactable",
+      "StructureSHA256": "4c28616097aa029bed81a1d565b23cae3820d1625767269f1e14c073867d20fe"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "Component": 3469,
+      "Class": "DifficultyToggle",
+      "StructureSHA256": "190af4eaaef437f6cedfdb6fc3c20f8b1086e7f31d7cbf5fdd4b5d3b523c6ba9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 353,
+      "Class": "GameObject",
+      "StructureSHA256": "d729d19422a4ac92912c1199c45819062c1f639a59b589ab3a4dcd4a6436b1f5"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 408,
+      "Class": "GameObject",
+      "StructureSHA256": "b674eb20551bb5bfaa2269bf3239871eb511ead323cec129bf5b3d6e29cc24c0"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 624,
+      "Class": "GameObject",
+      "StructureSHA256": "6fa56f8b48e2ca21a6e706a681bf477f37834ee954cc75bf6dc58390e256993b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 733,
+      "Class": "GameObject",
+      "StructureSHA256": "f93b8826f3d2b83d10334b2d33e6993bdd4d183b8df54349136366683afc2290"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 738,
+      "Class": "GameObject",
+      "StructureSHA256": "6c0e902720e29920a4c48189ab9b6022ac383225c4aa1ab72f3f6714da0f2352"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 798,
+      "Class": "GameObject",
+      "StructureSHA256": "5e70043ba0d18cb94ea8c21cb34e1b91270481efdff75a4f962d0290cc5517d5"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 1139,
+      "Class": "GameObject",
+      "StructureSHA256": "582c233b667b5d8bc9195a21a6a97123cbffc77414caa87e0bc1ee3b4f9bb435"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 1143,
+      "Class": "Transform",
+      "StructureSHA256": "c21464136ca5f7143816b9e594354f48050d65a65fbbaebccbda2eceea18f272"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 1198,
+      "Class": "Transform",
+      "StructureSHA256": "7bcbe4c07bd8f952652a14f8952e773fbb237e777a8b175dc3ab07da179849b9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 1379,
+      "Class": "Transform",
+      "StructureSHA256": "593fa8b5de5216a243e3c1e02e89105e700725d8f0f64d9a6d08d4cee513e5be"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 1497,
+      "Class": "Transform",
+      "StructureSHA256": "8dabb28bc7132e519486e0439d8b38017960377f8cb592b341c61df1e4a4807b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 1509,
+      "Class": "Transform",
+      "StructureSHA256": "ee7765dad6c68c9d8d08c90188df0a912e2d9ae52afc7099e862e2a527415ed3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 1571,
+      "Class": "Transform",
+      "StructureSHA256": "5fb3ea4e2867512f2d02f3c7957f4ab1ba789eac4b001773ddb4b500ad7cff90"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 1653,
+      "Class": "Transform",
+      "StructureSHA256": "441a3af8edc1731a7c3a2307eb66f6404af5e72337fc512c3d36e6050e772600"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 2740,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "bd031d9aa29e1adae3256d4c1a2d3ef737270fa24c3d02fb121bbf469a5bc5e8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 2741,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "a232061b8e93bad95073c7ea36a9453c70e13e228f43506ca2cc2a94cbd29554"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3292,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "a0d32b2f452728a826c7ebcefe4458bc85721ce8b7f3c31aacfc4df680c5ba57"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3298,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "1ca25881d75dfe0d4eb2a6d7298f71a9b679b24b9b69ef0358b4365058396fb2"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3299,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "94b68c6fcf408ab411dd0086a56edaabc7ea3465be69ab36ce40081e2af1d332"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3450,
+      "Class": "Interactable",
+      "StructureSHA256": "37e8f32cc27621752cd2c77732b7429fc5b82eb79a51fad1989729c53b03bfda"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3472,
+      "Class": "ItemPickup",
+      "StructureSHA256": "896fc1e3f3b5f25070c8e5797b97e76ecc2e51ab8a769dc2cb9987e671a7860e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3498,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "d52e3ba455b5aa586976464acdd2d1024799a4bf086b21439de6a78bf94d4de0"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3592,
+      "Class": "Interactable",
+      "StructureSHA256": "6bad2dfc45a3eb0111081416c185631cac9644d14f97ae3cbb6c3551a374ffd0"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3613,
+      "Class": "PlaymakerFSMPersistent",
+      "StructureSHA256": "a3eb8840bd4c1c943f439b01098f35b871a6a1e91881b92931a6c6c990435bc2"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3647,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "ee2a5ab5c5f1e290bbfddf079a88060d8970048d545e5aa77d479c2173c77006"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3669,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "0fe3c8cf58c57a69e7353b7fa8d4c2f8b20af3df8a2d1e5795e87766c94da5cd"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3673,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "b60a075e7a65aa1023d29711677b47234743dd16ef3fa6d0cfcbc7f1c2236cc9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "Component": 3693,
+      "Class": "PlayMakerFSM",
+      "StructureSHA256": "1f6c6a8551ae4b7f093a48a76bab166b7db88e0e4fe8dfa7654ad4b082d35e5f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 251,
+      "Class": "GameObject",
+      "StructureSHA256": "722db0bcaa024260af742720656e0934e408c85027c2a1f00765162f9ad968eb"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 252,
+      "Class": "GameObject",
+      "StructureSHA256": "922547de31b2735e4accdcfcf517a204b4fbe1b4a8753a2094974acdd4519e20"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 696,
+      "Class": "GameObject",
+      "StructureSHA256": "6f45383c85b87869d9afbed813523805203c2194502bbe5fde38ff9ec070c4e7"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 789,
+      "Class": "Transform",
+      "StructureSHA256": "2f007d1efbac81c2f4f927eb64d64ad7dc7ed9167aace978542cdb4b83110fb3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 790,
+      "Class": "Transform",
+      "StructureSHA256": "57a625e675f877683bf5ba426491a0d9fd3f3760a7bb4a64621bd052c560ea67"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 1187,
+      "Class": "Transform",
+      "StructureSHA256": "b3c6fb0746784c17280d7abc37c69c5fb36653b1218c855ffed1d66c1c5cc97f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 1745,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "d5e194cd0b9514f2fed1841f207f7a504e451deb0a7e482326bd2074f57d3cc7"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 2148,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "1429920623752761dc5f1f1e445697cb3a9a5b80dcd2953a73de7393791a4d48"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 2218,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "d5b9c88e19aac1c1bb787e44f087f5bcae0f2b75ed42f37683dcf2db31d4d83a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 2315,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "c5672f9f07eefa93f11dde0d1be0928a5dd5fbcbad706a447ab06350f72e3800"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 2358,
+      "Class": "Interactable",
+      "StructureSHA256": "28a434559a28d318a8be89a99ec83cbdb33742e1efb548f93df5c1ba1a37de26"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "Component": 2390,
+      "Class": "PlayMakerFSM",
+      "StructureSHA256": "3e5f1aac8ee069c8db7a3d25e32bed855ebbccf5e640746246f3cfdc0c3a5199"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": -1823585717686453838,
+      "Class": "PathMapAreaMetadata",
+      "StructureSHA256": "9c29240fe91f7f531c72efcafa32ffa7ec718a64f7a4cd08b60ec824e2ff115b"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": -1277583652241522772,
+      "Class": "PathMapAreaMetadata",
+      "StructureSHA256": "3312a1d651736a629b8f9627a6496020b4cc8ebe872bd3baa08be819bdc02c54"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": 3836081964043408309,
+      "Class": "LevelMetadata",
+      "StructureSHA256": "0d9dfbfe10c4ea731a5ba17314f33962c459659dbafc52a2221e717e5d2bff8f"
+    }
+  ],
+  "Cases": [
+    {
+      "Kind": "DeferredObjective",
+      "Id": "poi:Park_Exterior_Garden:3498",
+      "Scene": "Park_Exterior_Garden",
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle",
+      "Asset": "CAB-fc58954dd989441d01d532b5d4aba0bc",
+      "ExpectedBeforeSHA256": "8904de9148cf93855407ea194393d3d407806f17cef0bcd0567921b97dbc3e65",
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_park_park_exterior_garden.unity.bundle": "00cb5daa01d3293c03058aaf5f7c5118da90691eb476a49e709e42a872527f28",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "Producer": 3673,
+      "ProducerGO": 624,
+      "RewardGO": 738,
+      "RewardInteraction": 3450,
+      "Pickup": 3472,
+      "InactiveParent": 1139,
+      "ProducerKey": "9011bcb5-7c9d-4b82-b090-e61803e89fe8:PersistentSceneTriggerEvents",
+      "EvidenceSuffix": "RESEARCH ONLY: production flag false proves unfinished prerequisite before inactive reward record exists; true still requires original independently persistent pickup endpoint"
+    },
+    {
+      "Kind": "AuditedNativeFallback",
+      "Id": "Park_Townhall_Assembly_Hall/696/Container/0",
+      "Scene": "Park_Townhall_Assembly_Hall",
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle",
+      "Asset": "CAB-4333d2a084ddf5cd0eef0873e5e9da40",
+      "ExpectedBeforeSHA256": "83cc2dea1f763e96967572232fe92a5de13d299d771141c467f8ab550ff9eab6",
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_park_park_townhall_assembly_hall.unity.bundle": "e392d4c34ea07140c558f5283c3573c124d8c142e07e2d955e7460109c812447",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "Host": 696,
+      "Interaction": 2358,
+      "Collider": 1745,
+      "AreaRefs": [
+        "MA_Park_Townhall_Assembly_Hall_SubMap_1_Path"
+      ],
+      "EvidenceSuffix": "RESEARCH ONLY: native LevelMetadata first-match/nearest lookup plus verified scene host and unique left-side geometry; no global NearestFallback promotion",
+      "GeometryBindings": [
+        {
+          "Bundle": "scriptableobjects-static_assets_all.bundle",
+          "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+          "Component": 3836081964043408309,
+          "Class": "LevelMetadata",
+          "StructureSHA256": "0d9dfbfe10c4ea731a5ba17314f33962c459659dbafc52a2221e717e5d2bff8f"
+        },
+        {
+          "Bundle": "scriptableobjects-static_assets_all.bundle",
+          "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+          "Component": -1277583652241522772,
+          "Class": "PathMapAreaMetadata",
+          "StructureSHA256": "3312a1d651736a629b8f9627a6496020b4cc8ebe872bd3baa08be819bdc02c54"
+        },
+        {
+          "Bundle": "scriptableobjects-static_assets_all.bundle",
+          "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+          "Component": -1823585717686453838,
+          "Class": "PathMapAreaMetadata",
+          "StructureSHA256": "9c29240fe91f7f531c72efcafa32ffa7ec718a64f7a4cd08b60ec824e2ff115b"
+        }
+      ]
+    },
+    {
+      "Kind": "FalseApplicability",
+      "Id": "Downtown_Cable_Car_Station_Exterior/1016/Container/0",
+      "Scene": "Downtown_Cable_Car_Station_Exterior",
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle",
+      "Asset": "CAB-3534c494524bcd74a6d742f3eeec4d8f",
+      "ExpectedBeforeSHA256": "cbd079f410aac1279bae1d499e2f7abbad72e9c1cfd8ed1f90401ea2cf7963df",
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle": "3382e33174148d7c50034227262ea68e2a85bf9fe363fa7a4c6fd904dc8c91cd",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "Host": 1016,
+      "Controller": 3242,
+      "ControllerGO": 382,
+      "Variable": "PV_StormVOTriggered",
+      "EvidenceSuffix": "RESEARCH ONLY: enabled baked-active self listener with total false SetActive(false), no alternate ancestor/reward writers; false story flag is sufficient exclusion. Keep LifecycleCertain=false: true flag alone does not prove active listener history"
+    }
+  ]
+}

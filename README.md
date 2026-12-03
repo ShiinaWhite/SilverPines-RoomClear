@@ -6,7 +6,9 @@ English | [简体中文](README.zh-CN.md)
 
 Inspired by *Resident Evil 2 Remake*, **SilverPines-RoomClear** tints explored map areas red or blue so you can see at a glance whether an area is cleared or still has something left to find—without pointing out hidden items, spoiling puzzles, or getting in the way of exploring on your own.
 
-> **Version:** [v2.0.0](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/tag/v2.0.0) · [Download](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.0/SilverPines-RoomClear-2.0.0.zip) · [Source archive](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.0/SilverPines-RoomClear-2.0.0-source.zip) · [Repository](https://github.com/ShiinaWhite/SilverPines-RoomClear) · [Installation](docs/INSTALL.md)
+> **Version:** [v2.0.1](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/tag/v2.0.1) · [Download](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.1/SilverPines-RoomClear-2.0.1.zip) · [Source archive](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.1/SilverPines-RoomClear-2.0.1-source.zip) · [SHA256 manifest](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.1/manifest.json) · [Repository](https://github.com/ShiinaWhite/SilverPines-RoomClear) · [Installation](docs/INSTALL.md)
+
+**New in 2.0.1:** Three exploration-state fixes; existing features, configuration and performance optimizations are unchanged. Final in-game player validation has passed.
 
 ---
 
@@ -60,7 +62,7 @@ Compatibility with future game updates is not guaranteed. Provided the plugin ca
 
 1. Close *Silver Pines*.
 2. Install **BepInEx 6 (Unity IL2CPP, x64)** into your game folder, then launch the game once and exit so BepInEx finishes setup.
-3. Extract [SilverPines-RoomClear-2.0.0.zip](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.0/SilverPines-RoomClear-2.0.0.zip) into your game folder, preserving its `BepInEx/` directory structure. The included DLL belongs at:
+3. Extract [SilverPines-RoomClear-2.0.1.zip](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.1/SilverPines-RoomClear-2.0.1.zip) into your game folder, preserving its `BepInEx/` directory structure. The included DLL belongs at:
    ```text
    <Silver Pines Folder>/BepInEx/plugins/SilverPines.RoomClear/SilverPines.RoomClear.dll
    ```
