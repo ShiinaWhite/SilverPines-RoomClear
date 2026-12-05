@@ -120,4 +120,5 @@ GlobalReferences.Instance.MapDynamicData.m_mapAreaVisitedData["a"].m_hasVisited=
 Plugin.ResourceOK=p=>!p.EndsWith("objective");runtime=new();E(RoomStatus.Original,R(),"1.9 objective fingerprint mismatch");Plugin.IncludeSpecialExplorationObjectives.Value=false;runtime.ObjectiveConfigurationChanged();E(RoomStatus.Complete,R(),"1.9 OFF bypasses objective fingerprint mismatch");Plugin.ResourceOK=_=>true;
 
 Performance191Tests.Run((pass,label)=>E(true,pass,label));
+DynamicEntryTests.Run((pass,label)=>E(true,pass,label));
 Console.WriteLine($"PASS {count} checks linking production RuntimeState.cs; managed native substitutes only.");

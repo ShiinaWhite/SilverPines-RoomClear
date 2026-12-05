@@ -2,7 +2,7 @@
 import pathlib,sys,re,json,argparse,subprocess,hashlib,os
 root=pathlib.Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('--game',default=os.environ.get('SILVER_PINES_GAME_DIR'));args=p.parse_args()
-out=root/'artifacts/release-2.0.1';out.mkdir(exist_ok=True,parents=True);hooks=[]
+out=root/'artifacts/release-2.0.2';out.mkdir(exist_ok=True,parents=True);hooks=[]
 for line in (root/'src/SilverPines.RoomClear/Hooks.cs').read_text(encoding='utf8').splitlines():
  m=re.search(r'Post\(h,typeof\(([^)]+)\),"([^"]+)",(.+?),nameof',line)
  if not m:continue

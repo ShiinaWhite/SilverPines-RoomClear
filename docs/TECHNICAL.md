@@ -37,3 +37,8 @@ Based on player-accepted 1.9.2. Only assembly/plugin version and BepInEx display
 ## 2.0.1 exploration-state fixes
 
 Three resource-bound Catalog evidence corrections passed final player validation. Core evaluation, runtime state adapters, rendering, configuration and performance optimizations are unchanged. No additional runtime scanning, timers or resource verification files were introduced.
+
+
+## 2.0.2 exploration-state fixes
+
+Five resource-bound fixes passed final player validation. The clinic's independent key-door obligation includes loaded-entry and same-load timing protection. Three obligation types, all four configuration combinations, 45 existing hook targets and the existing bounded resource-verification and cache architecture are preserved. No new polling loop or timer was added. TintRenderer is unchanged; the bus station small room received supplemental investigation only, with no evaluation or rendering change.

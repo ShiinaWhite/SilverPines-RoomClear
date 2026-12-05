@@ -1,6 +1,12 @@
 namespace RoomClear;
 
 public enum UnlockStatus { Unknown, Locked, Unlocked, Dormant, Excluded }
+public enum PermissionEntryStatus { NotLoaded, Unknown, Active, Inactive }
+public sealed class DynamicPermissionEntry
+{
+    public string Scene { get; set; } = "";
+    public string Key { get; set; } = "";
+}
 // Type is the native persistent-data class, never an interaction/animation completion bit.
 public readonly record struct PermissionState(string Type, bool? Unlocked=null, bool? Destroyed=null, bool? Flag=null, int? Health=null);
 public sealed class UnlockStateRef
@@ -35,6 +41,7 @@ public sealed class UnlockSpec
     public List<string> RefreshAreaRefs { get; set; } = new();
     public string OperationEvidence { get; set; } = "";
     public List<GateSpec> ApplicabilityGates { get; set; } = new();
+    public DynamicPermissionEntry? DynamicEntry { get; set; }
     public List<UnlockStateRef> States { get; set; } = new();
     public Dictionary<string,string> ResourceFiles { get; set; } = new();
 }
@@ -45,6 +52,23 @@ public static class UnlockRules
         if(spec.EvidenceVersion!=1 || spec.EvidenceReferences.Count==0) return UnlockStatus.Unknown;
         if(spec.Excluded) return UnlockStatus.Excluded;
         if(!spec.EntryVerified || !spec.OwnershipReliable || !spec.LifecycleCertain) return UnlockStatus.Unknown;
+        if(spec.DynamicEntry!=null)
+        {
+            var entry=world.ReadPermissionEntry(spec.Id);
+            if(entry!=PermissionEntryStatus.NotLoaded)
+            {
+                var current=spec.States.Select(s=>State(s,world)).ToArray();
+                if(current.Length>0 && current.All(s=>s==UnlockStatus.Unlocked))return UnlockStatus.Unlocked;
+                // A live enabled entry is stronger evidence than the one-shot
+                // listener's saved integer. An inactive entry only excludes the
+                // obligation when the audited inactive branch also agrees.
+                if(entry==PermissionEntryStatus.Active)
+                    return current.Contains(UnlockStatus.Locked)?UnlockStatus.Locked:UnlockStatus.Unknown;
+                if(entry==PermissionEntryStatus.Inactive && spec.ApplicabilityGates.Any(g=>g.ScopeComplete && GateRules.Value(g,world) is bool v && v!=g.Expected))
+                    return UnlockStatus.Dormant;
+                return UnlockStatus.Unknown;
+            }
+        }
         bool unknown=false;
         foreach(var gate in spec.ApplicabilityGates)
         {
@@ -118,6 +142,10 @@ public static class PermissionCatalog
         if(ids.Count!=catalog.Unlocks.Count || ids.Contains("")) return false;
         foreach(var u in catalog.Unlocks)
         {
+            if(u.DynamicEntry is { } entry && (entry.Scene.Length==0 || entry.Key.Length==0 ||
+                u.States.Count!=1 || u.States[0].Kind!="SideDoor" || u.States[0].Scene!=entry.Scene ||
+                !u.States[0].Keys.Contains(entry.Key) || u.ApplicabilityGates.Count!=1 ||
+                u.ApplicabilityGates[0].Kind!="IntegerActivation" || !u.ApplicabilityGates[0].ScopeComplete))return false;
             if(u.EvidenceVersion!=1 || !u.EntryVerified || !u.LifecycleCertain || u.EvidenceReferences.Count==0 || u.States.Count==0 || u.ResourceFiles.Count==0) return false;
             if(u.OperationEvidence is not ("ConfirmedNormalOperation" or "RetainedAuditedReferences")) return false;
             if(u.RefreshAreaRefs.Distinct().Count()!=u.RefreshAreaRefs.Count || u.RefreshAreaRefs.Any(a=>!areas.Contains(a)) || u.AreaRefs.Any(a=>!u.RefreshAreaRefs.Contains(a))) return false;

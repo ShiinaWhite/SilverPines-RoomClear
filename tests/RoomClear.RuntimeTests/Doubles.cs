@@ -3,16 +3,18 @@
 namespace Il2CppInterop.Runtime { }
 namespace UnityEngine {
  public static class Time {public static float unscaledTime;}
- public class GameObject {public bool activeInHierarchy=true;public SceneManagement.Scene scene=new();public T? GetComponent<T>() where T:class=>null;public IEnumerable<T> GetComponentsInChildren<T>(bool all)=>Array.Empty<T>();}
+ public class BoxCollider2D {public bool enabled=true;}
+ public class GameObject {public Dictionary<Type,object> Components=new();public List<GameObject> Children=new();public bool activeInHierarchy=true;public SceneManagement.Scene scene=new();public T? GetComponent<T>() where T:class=>Components.TryGetValue(typeof(T),out var v)?v as T:null;public IEnumerable<T> GetComponentsInChildren<T>(bool all)=>Components.Values.OfType<T>().Concat(Children.SelectMany(c=>c.GetComponentsInChildren<T>(all)));}
 }
 namespace UnityEngine.SceneManagement {
- public class Scene {public string name="scene";public bool isLoaded=true;public bool IsValid()=>true;public IEnumerable<UnityEngine.GameObject> GetRootGameObjects()=>Array.Empty<UnityEngine.GameObject>();}
- public static class SceneManager {public static Scene GetActiveScene()=>new();}
+ public class Scene {public string name="scene";public bool isLoaded=true;public bool valid=true;public List<UnityEngine.GameObject> Roots=new();public bool IsValid()=>valid;public IEnumerable<UnityEngine.GameObject> GetRootGameObjects()=>Roots;}
+ public static class SceneManager {public static Scene Active=new();public static Dictionary<string,Scene> Scenes=new();public static Scene GetActiveScene()=>Active;public static Scene GetSceneByName(string name)=>Scenes.TryGetValue(name,out var s)?s:new(){valid=false,isLoaded=false};}
 }
 public class NativeData {public T? TryCast<T>() where T:class=>this as T;}
 public class PersistentDataObject {static int serial;public IntPtr Pointer=new(++serial);public string GUID="";public NativeData? Data;}
 public class LevelTransitionDoor {public class PersistentData:NativeData {public bool m_unlocked;}}
-public class NewSideDoor {public class PersistentData:NativeData {public bool m_unlocked,m_hasBeenDestroyed;public int m_doorState;}}
+public class PersistentDataIdentifier {public string m_guid="";}
+public class NewSideDoor {public bool enabled=true;public UnityEngine.GameObject gameObject=new();public T? GetComponent<T>() where T:class=>gameObject.GetComponent<T>();public class PersistentData:NativeData {public bool m_unlocked,m_hasBeenDestroyed;public int m_doorState;}}
 public class PersistentSceneTriggerEvents {public class PersistentData:NativeData {public bool m_flagSet;}}
 public class SimpleHealth {public class PersistentData:NativeData {public int m_storedHealth;}}
 public class DifficultyToggle {public class PersistentData:NativeData {public bool m_shouldBeDestroyed;}}

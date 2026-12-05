@@ -32,6 +32,10 @@ internal sealed class RuntimeState : IWorldState
     private float nextSnapshotAttempt;
     private readonly Dictionary<string,List<SourceSpec>> byKey=new(StringComparer.Ordinal);
     private readonly HashSet<string> liveScenes=new(StringComparer.Ordinal);
+    private readonly Dictionary<string,NewSideDoor> permissionEntries=new(StringComparer.Ordinal);
+    private readonly Dictionary<string,string> permissionEntryScenes=new(StringComparer.Ordinal);
+    private readonly HashSet<string> dynamicEntryScenes=new(StringComparer.Ordinal);
+    private IntPtr permissionEntriesPointer;
     private IntPtr dataPointer;
     private IntPtr entriesPointer;
     private int entryCount;
@@ -49,6 +53,8 @@ internal sealed class RuntimeState : IWorldState
         dependencies=new DependencyIndex(Plugin.Catalog);
         unlockEvidence=u=>FilesVerified(u.ResourceFiles.Keys);
         objectiveEvidence=o=>FilesVerified(o.ResourceFiles.Keys);
+        foreach(var spec in Plugin.Unlocks.Values)if(spec.DynamicEntry is { } entry)
+        {permissionEntryScenes[entry.Key]=entry.Scene;dynamicEntryScenes.Add(entry.Scene);}
         foreach(var source in Plugin.Sources.Values.Where(s=>s.Kind=="Item" && s.Obligation?.RewardLifetime=="Finite" && s.Obligation?.Acquisition!="AuditedNoEntry" && !s.InspectionProxy && s.AcquisitionVerified))
         foreach(string key in source.Keys)
         {
@@ -101,8 +107,9 @@ internal sealed class RuntimeState : IWorldState
     {
         ObjectivesChanged(); permissionRecheck=true; permissionRecheckAt=Time.unscaledTime+0.35f;
     }
-    internal void Reset()
+    internal void Reset(bool preservePermissionEntries=false)
     {
+        if(!preservePermissionEntries){permissionEntries.Clear();permissionEntriesPointer=IntPtr.Zero;}
         objectiveValues.Clear();objectiveConflicts.Clear();objectiveVariableConflicts.Clear();objectiveRechecks=0;objectiveRecheckAt=0;
         completions.Clear();completionConflicts.Clear();coffeeRechecks=0;coffeeRecheckAt=0;
         entries.Clear(); values.Clear(); permissions.Clear(); permissionConflicts.Clear(); variables.Clear(); integers.Clear(); results.Clear(); live.Clear();
@@ -174,7 +181,7 @@ internal sealed class RuntimeState : IWorldState
             // a binding already completed by this flush. Otherwise the next idle
             // tick immediately performs a redundant second snapshot.
             var flags=DifficultyFlags;var unlocks=GameUnlocks;bool binding=needsBinding;
-            Reset();dataPointer=data.Pointer;DifficultyFlags=flags;GameUnlocks=unlocks;needsBinding=binding;
+            Reset(true);dataPointer=data.Pointer;DifficultyFlags=flags;GameUnlocks=unlocks;needsBinding=binding;
         }
         mapData=refs.MapDynamicData;
         entries.Clear(); values.Clear(); permissions.Clear(); permissionConflicts.Clear(); variables.Clear(); integers.Clear(); results.Clear();
@@ -299,6 +306,36 @@ internal sealed class RuntimeState : IWorldState
         PermissionState? value=permissionConflicts.Contains(key)?new("ConflictingNativeEntries"):entries.TryGetValue(key,out var entry)?DecodePermission(entry):null;
         permissions[key]=value;return value;
     }
+    public PermissionEntryStatus ReadPermissionEntry(string id)
+    {
+        if(!Plugin.Unlocks.TryGetValue(id,out var spec) || spec.DynamicEntry is not { } entry)return PermissionEntryStatus.Unknown;
+        try
+        {
+            var scene=SceneManager.GetSceneByName(entry.Scene);
+            if(!scene.IsValid() || !scene.isLoaded)return PermissionEntryStatus.NotLoaded;
+            var current=GlobalReferences.Instance?.DataStore?.Data;
+            if(current==null || current.Pointer!=permissionEntriesPointer || !permissionEntries.TryGetValue(entry.Key,out var door) || door==null)
+                return PermissionEntryStatus.Unknown;
+            var identity=door.GetComponent<PersistentDataIdentifier>();
+            var collider=door.GetComponent<BoxCollider2D>();
+            if(identity==null || identity.m_guid+":NewSideDoor"!=entry.Key || collider==null || door.gameObject.scene.name!=entry.Scene)
+                return PermissionEntryStatus.Unknown;
+            return door.enabled && door.gameObject.activeInHierarchy && collider.enabled?PermissionEntryStatus.Active:PermissionEntryStatus.Inactive;
+        }
+        catch(Exception ex){Plugin.Warn("permission-entry",ex);return PermissionEntryStatus.Unknown;}
+    }
+    internal void ObservePermissionEntry(NewSideDoor door)
+    {
+        if(door==null)return;
+        var identity=door.GetComponent<PersistentDataIdentifier>();
+        var current=GlobalReferences.Instance?.DataStore?.Data;
+        if(identity==null || current==null)return;
+        string key=identity.m_guid+":NewSideDoor";
+        if(!permissionEntryScenes.TryGetValue(key,out var scene) || scene!=door.gameObject.scene.name)return;
+        if(permissionEntriesPointer!=current.Pointer){permissionEntries.Clear();permissionEntriesPointer=current.Pointer;}
+        permissionEntries[key]=door;
+        StateKeyChanged(key);
+    }
     public NativeCompletionState? ReadCompletion(string key)
     {
         if(completions.TryGetValue(key,out var cached)) return cached;
@@ -393,8 +430,13 @@ internal sealed class RuntimeState : IWorldState
         if(!active.IsValid() || !active.isLoaded) return;
         string scene=active.name;
         live.RemoveWhere(id=>Plugin.Sources.TryGetValue(id,out var source) && source.Scene==scene);
-        if(!liveScenes.Contains(scene)) return;
+        bool bindPermissions=dynamicEntryScenes.Contains(scene);
+        if(!liveScenes.Contains(scene) && !bindPermissions) return;
         foreach(var root in active.GetRootGameObjects())
+        {
+        // Reuse the existing load/event/map-presentation traversal, only in a
+        // registered dynamic-entry scene. There is no added Update polling.
+        if(bindPermissions)foreach(var door in root.GetComponentsInChildren<NewSideDoor>(true))ObservePermissionEntry(door);
         foreach(var item in root.GetComponentsInChildren<ItemPickup>(true))
         {
             if(item==null || !item.enabled || !item.gameObject.activeInHierarchy || !item.PickupAllowed || item.ItemAmount<=0) continue;
@@ -403,6 +445,7 @@ internal sealed class RuntimeState : IWorldState
             if(entry==null) continue;
             if(byKey.TryGetValue(entry.GUID,out var specs))
                 foreach(var s in specs) if(s.Scene==scene && (!s.UnwiredVisual || item.GetComponent<Interactable>()!=null)) live.Add(s.Id);
+        }
         }
         Invalidate();
     }

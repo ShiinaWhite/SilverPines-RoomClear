@@ -15,7 +15,7 @@ namespace RoomClear;
 [BepInPlugin(Id, "SilverPines RoomClear", Version)]
 public sealed class Plugin : BasePlugin
 {
-    public const string Id = "silverpines.roomclear", Version = "2.0.1";
+    public const string Id = "silverpines.roomclear", Version = "2.0.2";
     internal static Plugin? Instance;
     internal static ManualLogSource Logger = null!;
     internal static ConfigEntry<bool> Enabled = null!, DebugLog = null!, IncludePermanentAccessUnlocks = null!, IncludeSpecialExplorationObjectives = null!;

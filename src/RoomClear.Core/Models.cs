@@ -136,6 +136,10 @@ public sealed class LootCandidate
 public readonly record struct EntryState(int? Remaining = null, bool? Generated = null, bool? PickedUp = null, bool? Flag = null, bool Initialized = false, int? Health = null);
 public interface IWorldState
 {
+    // Offline/unloaded scenes use the audited reload policy. A loaded scene must
+    // report its actual entry, including an unknown binding, instead of guessing
+    // from a progression variable whose listener may have already run once.
+    PermissionEntryStatus ReadPermissionEntry(string id) => PermissionEntryStatus.NotLoaded;
     NativeObjectiveState? ReadObjective(string key) => null;
     bool? ObjectiveVariable(string key) => Variable(key);
     NativeCompletionState? ReadCompletion(string key) => null;

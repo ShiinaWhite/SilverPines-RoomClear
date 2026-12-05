@@ -1,5 +1,25 @@
 # Changelog
 
+## 2.0.2
+
+- Fixed the clinic basement area's tinting issue.
+- Fixed the clinic interior turning blue while a permanent-access mechanism remained locked.
+- Fixed the tinting issue in the area to the right of the lighthouse.
+- Fixed exploration-state evaluation for the cemetery well and church grounds.
+- Preserved existing features, configuration and performance optimizations.
+
+Final in-game player validation has passed. The bus station small room received supplemental investigation only; its evaluation and rendering logic were not changed and it is not listed as a fixed bug.
+
+## 2.0.2 — 简体中文
+
+- 修复诊所地下区域的染色异常。
+- 修复诊所室内尚有未解锁通行机关时提前变蓝的问题。
+- 修复灯塔右侧区域的染色异常。
+- 修复墓地水井及教堂场地的探索状态判定。
+- 保留既有功能、配置及性能优化。
+
+本版已通过玩家最终实机验收。公交车站小房间仅完成补充调查，未修改判定或渲染逻辑，不列为已修复Bug。
+
 ## 2.0.1
 
 - Fixed areas associated with the concrete mixer sometimes losing their tint while unfinished.

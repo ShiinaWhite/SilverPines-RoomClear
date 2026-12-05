@@ -60,8 +60,8 @@ internal static class Hooks
         Post(h,typeof(LevelTransitionDoor),"UnlockDoor",Type.EmptyTypes,nameof(PermissionChanged));
         Post(h,typeof(LevelTransitionDoor),"FinishedInteract",Type.EmptyTypes,nameof(PermissionChanged));
         Post(h,typeof(LevelTransitionDoor),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(PermissionChanged));
-        Post(h,typeof(NewSideDoor),"UnlockDoor",new[]{typeof(bool)},nameof(PermissionChanged));
-        Post(h,typeof(NewSideDoor),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(PermissionChanged));
+        Post(h,typeof(NewSideDoor),"UnlockDoor",new[]{typeof(bool)},nameof(SideDoorChanged));
+        Post(h,typeof(NewSideDoor),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(SideDoorChanged));
         Post(h,typeof(DynamicallySpawnedObject),"SpawnAsNewPersistentObject",new[]{typeof(UnityEngine.AddressableAssets.AssetReference),typeof(bool)},nameof(Changed));
         // No generic setters, short getters or compiler-generated MoveNext detours.
     }
@@ -73,6 +73,7 @@ internal static class Hooks
     private static void SceneReady() { Guard(()=>Plugin.State?.ConditionsChanged()); }
     private static void ConditionsChanged() { Guard(()=>Plugin.State?.ConditionsChanged()); }
     private static void PermissionChanged() { Guard(()=>Plugin.State?.PermissionChanged()); }
+    private static void SideDoorChanged(NewSideDoor __instance) { Guard(()=>{Plugin.State?.ObservePermissionEntry(__instance);Plugin.State?.PermissionChanged();}); }
     private static void CoffeeRewardChanged() { Guard(()=>Plugin.State?.CoffeeRewardChanged()); }
     private static void MapPresented() { Guard(()=>{Plugin.State?.RequestBinding(); Plugin.Dirty(); TintRenderer.MarkAllDirty();}); }
     private static void Guard(Action action)

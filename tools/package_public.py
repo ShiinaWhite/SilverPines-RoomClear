@@ -1,7 +1,7 @@
 """Package only the explicit source inventory; create local release archives, never upload."""
 import json,pathlib,zipfile,hashlib,datetime
 root=pathlib.Path(__file__).resolve().parents[1]
-version='2.0.1'
+version='2.0.2'
 paths=json.loads((root/'release-files.json').read_text(encoding='utf8'))
 for name in paths:
  p=pathlib.PurePosixPath(name)

@@ -1,0 +1,1171 @@
+{
+  "Version": 1,
+  "GameAssemblyHash": "7110a03694617f57c8dbd0d00e31155ae321f81288893ac887b3b18ccb9dd883",
+  "MetadataHash": "71c78bc13d23168e4131f0788b466438031510f58481910fb119fa67b6068834",
+  "AddressablesHash": "9fbaf39637dc358753289e6f87c890e3fc5d5da3e5d1d28987b394ed29d20f63",
+  "Files": {
+    "Script_monoscripts.bundle": "775408c09d0a15da465e88ed6ac133a6fb8358194cf6bdc9a13c4aa738e489db",
+    "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle": "4ffa87c51c8b71a64028b9c5e91cca40b4b194b4b4c8a650433b457723732c29",
+    "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle": "525705ac557ed5d74bc41a4f2db97689a5842bb088f7b6f30f926191d47bd6c4",
+    "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle": "7e479d363fe19f1efae64337877386fa3ba8e1e58173e8a26304d4f7eced6ace",
+    "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle": "d56bfdaa431fc53a3d9fb51135864858f1e25bbb9b713356f77633eb8bbf2325",
+    "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle": "edbc1328016ca117f684fe12511b887392efc21683e444210e76475b0224d16d",
+    "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
+    "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e"
+  },
+  "Contracts": [
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 344,
+      "Class": "GameObject",
+      "StructureSHA256": "0a9a9053a7c06ee0f1aa367e10a78ca4043811a5e0086f26d86786fdd6601125"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 392,
+      "Class": "GameObject",
+      "StructureSHA256": "95f6bc211a695ec0cbaaffd858a4564a888aad4936c7aa75b63844ae13b97bbf"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 534,
+      "Class": "GameObject",
+      "StructureSHA256": "15b91709eafd26407371c7c58eeead4995c7fe3adc1adbd3542200b8f0dfb0e3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 554,
+      "Class": "GameObject",
+      "StructureSHA256": "45f07f2c99cd0fd0bfa79bdc28237e24235ef7bacb544b64db1ea126ed28ca0e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 571,
+      "Class": "GameObject",
+      "StructureSHA256": "00ed118be18cd7c5b497574350f8d81e7a5a370df089197e224849a9c416eca1"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 669,
+      "Class": "GameObject",
+      "StructureSHA256": "89c58b221cf5cc377aa52f2e16521c3acfda6e2f3ed5a85f035cc5dab740fd90"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 720,
+      "Class": "GameObject",
+      "StructureSHA256": "718af7ffb6c25da6e634da4cf3f6f954e09de4ece2f7f58b31d84e62ffac26c5"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 797,
+      "Class": "GameObject",
+      "StructureSHA256": "c9435251b384e48d9d7b5187ee365af7ffe7c17dc1b871d944530609f3f395fe"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1014,
+      "Class": "GameObject",
+      "StructureSHA256": "f79b25b3c8f5a20ecc85a878a5baba4bdf5355a7ec6b20c29c464412ce66129b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1067,
+      "Class": "GameObject",
+      "StructureSHA256": "55c7c8269ef54251956e690bd5bdf0c18a2b6b17cfe601a3bb1ad963b5765812"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1183,
+      "Class": "Transform",
+      "StructureSHA256": "2c17db6799d45b1b49150d60bd4a594e5bed90e3397186c04ac6ad5382583119"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1261,
+      "Class": "Transform",
+      "StructureSHA256": "1e912339e021f80e6e711003031642601c8e45104238f80a8d351efc78308524"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1282,
+      "Class": "Transform",
+      "StructureSHA256": "cd41a6528f131a648368cd669e3a012fca8275f80eef8d1f979118c31b552350"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1288,
+      "Class": "Transform",
+      "StructureSHA256": "3bead8b182eebd4e8a5ba213546a30d13fe4b5ebdc86e10338c03637b214800e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1377,
+      "Class": "Transform",
+      "StructureSHA256": "e6b24a90fb818c256bc7ea95489d3045a373be451115fd6854ffa8e93da3d3c7"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1427,
+      "Class": "Transform",
+      "StructureSHA256": "3fd6548fad9e25833d1e0944bddea4fbb9e0ab4b2532e087729defbda35f82e2"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1444,
+      "Class": "Transform",
+      "StructureSHA256": "2d4445f512790fec2799f14f91dae168f69e45c4b97d1c85f1dc49cca35cdd89"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1504,
+      "Class": "Transform",
+      "StructureSHA256": "a20572b4a5aed38419d59f80827cd585090e5aa6dcd5368033f01df11bf1d6c3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1687,
+      "Class": "Transform",
+      "StructureSHA256": "2c40fac68abfcd4e6d78655515c28862cd5fe832c1b24a43a873b18653f7d6ff"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 1881,
+      "Class": "Transform",
+      "StructureSHA256": "0e82c95080157ef520b99504977745b07354a7f40f181ba46ee4732289e1dfea"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 2929,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "cc15d1bf53d1e5926d7ab6c0c42abfc33bfabfdae6c95b6d274c16ea487e0983"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 2932,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "af4aa2f347a4c16112bc41915435c5d721e3c45eccfae030349f8a31d3a538ae"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 2951,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "f1d4e87f4a0abc4ab9fb25ce10001f5d36861e9e2398d504553638194f767668"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 2962,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "b368f75bbdd2a1fb832680bf5e8c50cddafe5ff0a19c87b35fbc9d2a1f71908a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3267,
+      "Class": "CapsuleCollider2D",
+      "StructureSHA256": "ba7ac1a523abebb72ab4010727e84a4e6c8d1ae383c9a76ef469fa24a76c277b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3298,
+      "Class": "Animator",
+      "StructureSHA256": "b4f2fe30f8625e6ba0a6092e6a5fa43e78ff8650b5db5662a62b4938500964d4"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3464,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "8d47f0536ea2756d86813f792b2af6fb3698e62f968a43cac50eaaaa83c351ae"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3467,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "42d9a7b5ad9c5b1a13cd9c641d14251c21c2d45d47d3b7853baa8fd0a21c5d59"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3469,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "f9f40a1d4fbdc0667dd51ec78c609b080ad00f6bc6ccb45ef16e6585ad9be730"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3474,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "ccf61989301c525ec1beae9528a78e8082a4581eb2f3e191bd5bdec96980c479"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3489,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "10d05e020a62655b537a008856871a49ab4ddc35fefabcf6b81c8324f2535e4e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3505,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "9f4b2c4f9537e5fbea32da45bb46815b68f9798cb9981f322354895cd8d5f908"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3506,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "86d277b03013c21eed225b8f1567962a7caad19b300eb44c61dd772593c299c5"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3526,
+      "Class": "AudioTrigger",
+      "StructureSHA256": "83461b6f105f4163de61a91681b3fa7ee7e1d8691342f50f7c0b7bb9afdb7724"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3534,
+      "Class": "SpriteAnim",
+      "StructureSHA256": "f4963eaa7a05b0443ad6a11d829ea4e7fd087c687a3296782b122f77b74c5f5d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3611,
+      "Class": "PlayMakerFSM",
+      "StructureSHA256": "ffd988833a46f5ec912abdf96fdb798df4e04f9a6a6dbcf9dfc41f265ea0adda"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3622,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "8c581c7f008212d0cb79eeecc49b3ae3d492321bf8cfa3c4c8d5a5be91290557"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3662,
+      "Class": "StompableTag",
+      "StructureSHA256": "0edd4ae8977ab76646b5134e7909b28dec12393ab104f377c6e2a00b3316377d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3664,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "d14e0bc4d3d9044c9d292edc9a205c17f912d3b81afca64ec8c45d56805645dd"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3689,
+      "Class": "Interactable",
+      "StructureSHA256": "654a13ca456edaa840b63e34d7c975bdb71716390021c58649066e52a73cf200"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3691,
+      "Class": "DigSpot",
+      "StructureSHA256": "307bc9e3eb87ec4b3ba3e118ecdda2a6a48c4942ea09dae877b88e3a48111b49"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3696,
+      "Class": "GenericAnimatedButtonSequence",
+      "StructureSHA256": "7d094d2ec825a382be54f649ae845da7a83b4e39f233cf5696fad81d2430925b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3705,
+      "Class": "PlayMakerFSM",
+      "StructureSHA256": "38ecf3fd860a134ad17b6438a61809ea9ca4e5ee417df6cdc44d9e767572b9e1"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3707,
+      "Class": "ItemPickup",
+      "StructureSHA256": "68887af2519c07fe19e6964370ee319b4e797c32434edd2b1b2c0bfd66119677"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3742,
+      "Class": "Interactable",
+      "StructureSHA256": "597de29b1bd3f0eedbbe6e1e1592ec43654f1aa261f7e47eea2738eef5fb73f2"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3752,
+      "Class": "PlayMakerFSM",
+      "StructureSHA256": "8a897de3c4f5bf358525dc7a9c3826ae57305ab1b66a7ad9b6506f32c9e89ffb"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3757,
+      "Class": "AudioTrigger",
+      "StructureSHA256": "a6c6b9846815d2f62c2e3f25cad378b37274edc970ac180dfc68bcd8b3011d7d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3777,
+      "Class": "Interactable",
+      "StructureSHA256": "09ae4ee18ac62d1c2cc979dd56c05f8a48a9fcc06c0d9ac6154e63f8ea06228e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3849,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "6b54c7b58764b4a0c6bf70e3ef5366ea86a95d842a0c4532f6f1684c83df4eae"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3896,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "7aa4897793249048b0ab63e7f273e5e2bb024afdbfd127ba19c0ba9dd159332f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3923,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "f086ae6585095438cc8f64d0b300bb53c2a440d33ed8b50776cf9542a3f617a8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3966,
+      "Class": "Interactable",
+      "StructureSHA256": "d19d7cedf0f6646edf234dda7c01194a1408ac0fbd956ede6c987d1a2e2a9738"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3983,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "b052c57c3b123bcf261588795077a2596efb29c75f4f982ef38f3db978d6c425"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3985,
+      "Class": "AudioTrigger",
+      "StructureSHA256": "9cc1ee05ba9f54f2b49b8e40b75da2cae769e7db3d5037572ea3595513356cf9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 3991,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "fdfb009ebf6c97638b6e3ba20690a44c414f5b3181cadb095c64e391482c20a7"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "Component": 4010,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "e0df44b156336aca99228ff8eb6390ea72907b26d9396f813738ef42cd183c74"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 249,
+      "Class": "GameObject",
+      "StructureSHA256": "c067176b3ba416984ddafda5f1ae824318a40f641f98c76dac6cb39205e95b7b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 262,
+      "Class": "GameObject",
+      "StructureSHA256": "b79708dbc941ec228da576ea8f5395b6bafb418137aecc9489afd64071b011cf"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 398,
+      "Class": "GameObject",
+      "StructureSHA256": "88337b0ab5e0ee6d1a156b0ee3b128cbad7fcd5362c57b4bde001cc41792e002"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 655,
+      "Class": "Transform",
+      "StructureSHA256": "78282768c1e62ed4640f04d915cad3f59dd4343c1f54bbfeb338d57ef50c6f9e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 713,
+      "Class": "Transform",
+      "StructureSHA256": "53446abe3c090913a37e754ecf8c9a4a8593e9f6bff7c2d4cfdeb1f05ace2499"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 747,
+      "Class": "Transform",
+      "StructureSHA256": "504710e2d3325720003a355490cd07f2b82ba322fe388253cae9b1e845536153"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1478,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "5dd0c599e9998f41756eade103121fe851a1bce5742794f3aedd5e6a1f736ee4"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1480,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "b2cf8945c814bb76ce05a96e1e72b53502c68c397f3afa183bfd376a6963154c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1729,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "c109af5c053954d897a9b85610a8a83fa8e68745737bd4f3c564e9c698223427"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1730,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "a6922d7352f1513b52d30fa4bf4f6fe7a75eb6a87e524010dba733ae04c26562"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1813,
+      "Class": "DigSpot",
+      "StructureSHA256": "fd07f9af9d876ad7e587501accd8c16576c71cd193151831cefc2487daa7bb01"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1819,
+      "Class": "PlayMakerFSM",
+      "StructureSHA256": "2787487d66bf6dc7f7e0902ce76537f230b4903b63d4c77b10903b7d01a18648"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1830,
+      "Class": "Interactable",
+      "StructureSHA256": "9f53941ad197813f81da2c4fb0d381e1f35472e65bfc9cdd89671d91844073b3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1842,
+      "Class": "Interactable",
+      "StructureSHA256": "d91777426348a272a93919eb334f20ee11b3464661c59a733089f08bc3551637"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1871,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "4de4d60c49c91bdaba6417a1146c7ddc339b669c139691a4474c878e7a0c7d74"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "Component": 1926,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "c6527051479e367ad4b4c8b75879c9a46f4beb25d52fd9be8073ea5ed6e8c511"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle",
+      "Asset": "CAB-acf5012aa0ecd58975917d64c4d943c3",
+      "Component": 3252,
+      "Class": "GameObject",
+      "StructureSHA256": "b64b54093d96f69af42dbd3c1cd729df6535ea72ff7835e189a8bc1a6046dfb4"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle",
+      "Asset": "CAB-acf5012aa0ecd58975917d64c4d943c3",
+      "Component": 6101,
+      "Class": "Transform",
+      "StructureSHA256": "bbfaf71b8fb24a5567368e0b49dbcd626d355ed895c71da1f5875fe328465ffc"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle",
+      "Asset": "CAB-acf5012aa0ecd58975917d64c4d943c3",
+      "Component": 10706,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "1e31bc64e46a6272ab6bb0b88273d2ebfffa1d9b086b89556c60cd290950f527"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle",
+      "Asset": "CAB-acf5012aa0ecd58975917d64c4d943c3",
+      "Component": 12874,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "6d926a5cdaa9a33016b2d9d0ff37201205418f73268af4b501b062e37f47109a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle",
+      "Asset": "CAB-acf5012aa0ecd58975917d64c4d943c3",
+      "Component": 13057,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "a05643f8c383b3ecad92f38f7dd226c60ea1adab70bd5b0a1312c129015a2881"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle",
+      "Asset": "CAB-acf5012aa0ecd58975917d64c4d943c3",
+      "Component": 13086,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "8ce1bf4f8e6aec750d532e2aa095465f6e0e24e9fb11cfafdb6ae6b4b050ab0b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle",
+      "Asset": "CAB-acf5012aa0ecd58975917d64c4d943c3",
+      "Component": 13552,
+      "Class": "ItemPickup",
+      "StructureSHA256": "fd9410f453456ef6faa5e1c0652a15dab6f4f6c6b64900de71697e7d12c129c1"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle",
+      "Asset": "CAB-acf5012aa0ecd58975917d64c4d943c3",
+      "Component": 13665,
+      "Class": "Interactable",
+      "StructureSHA256": "2155569e27003f8374d1e727181d85586de5cc175accae3b2ecc2227235c7e13"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 145,
+      "Class": "GameObject",
+      "StructureSHA256": "32c098a7025813a0b0c406dbc6cac4e8a09d1c264dd59fba8de8527802e7a7fd"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 208,
+      "Class": "GameObject",
+      "StructureSHA256": "1d1ff18d671f95a69ce209ef292a622cd19e8bebb45ed02f396737bedf5fd206"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 211,
+      "Class": "GameObject",
+      "StructureSHA256": "fe476089cbbabe81e95619059ea9052dcfb61fa97e1022c0e0c90b62fdb3603a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 230,
+      "Class": "GameObject",
+      "StructureSHA256": "fa734383b39559bef67e2a87b12e38394dc4c0169c417fd712a483b0698005b2"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 369,
+      "Class": "GameObject",
+      "StructureSHA256": "b2f442cb28685adeabf4f7fde7d646444336913a6b6bad803d85b125279d297a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 482,
+      "Class": "Transform",
+      "StructureSHA256": "178e647d89356648cca4e59e24ee076e3db18da41318fa446efad339e44c7dc9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 545,
+      "Class": "Transform",
+      "StructureSHA256": "c06ae0198933104b3f2f3a8c3a6a6bd9f7068c6a66b859c8aef0b0a536173722"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 548,
+      "Class": "Transform",
+      "StructureSHA256": "47ef23d5c1f6597b27454b08f668f2333de99a3ad9840a4cf3118b175918303d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 567,
+      "Class": "Transform",
+      "StructureSHA256": "34b86c12c80f84dca6ef83380ab8e5eac96a575296082e500cd8981e82b28103"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 731,
+      "Class": "Transform",
+      "StructureSHA256": "d86ba0e6f832fdc7639ad050fbdc80f2e123a783e9b1d0a04ae79f6767c1634d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1137,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "ae9593bbf966e65adadafb22bf5785523649440bb86abafa69bb21e7aba66db9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1311,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "87d74923b5e6e2e22dfa1c7ee2e96839c1d03b91f261e02365bdc2542cb8fe64"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1320,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "89c4452ab03ba64b6bbba437dde28704ace9e4c610744a151663622428e5ab29"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1337,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "b8da09c17a6cf34672b77900ac20b88cfbf2179b9737291a7bcdc330d67f43d7"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1343,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "74f18b70e158f397488985e7dfb11cde48192241c71de1673d6b049332bc557c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1353,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "657bf51401f317becf101306381cbed9feb8f9736e22549067e2a536ccc15cb6"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1399,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "d15d0e0de54038bfb4dca5dce961555f5fc6430f2aa5f711aca7f9dc70d93c9b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1458,
+      "Class": "ItemPickup",
+      "StructureSHA256": "26914af068ed483c5e485a37a9eaa30b088becbe4eb80a02afe74e0216807037"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1485,
+      "Class": "Interactable",
+      "StructureSHA256": "df4c9bc2712c438cffe7e68676085bf6a3f6a6e0de2559405967b2547dfee4c8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 146,
+      "Class": "GameObject",
+      "StructureSHA256": "cc5e02de238278ace72a352f95587d753e4f52a3a4cce4cdbdb5600b0868b5c4"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 312,
+      "Class": "GameObject",
+      "StructureSHA256": "3d8ce74845b7164b10d1a38c0c83f797ce365a2f9fe6bb89307bc26682999766"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 346,
+      "Class": "GameObject",
+      "StructureSHA256": "ca432df14a3450a066e35a8c668814a0e3f7bb1dabfea36e406db218c82c33a1"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 545,
+      "Class": "Transform",
+      "StructureSHA256": "4b1d3997f1ef2abed2b63c14c3c162145a37fb987eb10f5014628edeca5d8e84"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 781,
+      "Class": "Transform",
+      "StructureSHA256": "3e7b0b7f398c575affad93a7f8d91907f81f0c6c925a7e49c7033b31224f1c95"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 914,
+      "Class": "Transform",
+      "StructureSHA256": "b7273d4c67649cd7f65cdfbcbb940ef3b3a5b4807c6d3719fda29f3771e5b209"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1248,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "7e2b0aed565c2674b04e17fbf8956d215014fb52cf279374755ba244eb54f169"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1543,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "173a723fdade691cefb9c1309e84a03c41fc04d3d32c986eafa9f6b692f2060b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1549,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "d86b44a7a1dbc261e427cd81443c55993b34e981a458235ee8ecf7e2968ab1ce"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1590,
+      "Class": "DamageModifiers",
+      "StructureSHA256": "cc8c15eeb3ee90142ddb903dfa89aadf4e0d563300cb21f903293c8c16c96035"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1609,
+      "Class": "NewSideDoor",
+      "StructureSHA256": "49007b8c543194de60fba533eb45fa6f26d41692a31b5a9836d9443ce32a7bd5"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1638,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "9bb6332017f362dc890bee6e191856cb52a845f396d270b979123242f75c8691"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1691,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "d477173c729e2d5d1c11eec3fd4ec005533674e13eebeb7a645fb78db82c32a8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1705,
+      "Class": "LevelMapAreaSeparator",
+      "StructureSHA256": "249b62aec1dca20830ab3fc7dd86b1ac038b1ff56f737bd6823a11dc464c2d31"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1716,
+      "Class": "SurfaceType",
+      "StructureSHA256": "741873601d6ae1c35823c436662cb8aaae928f98bfbf1c09009a192fafe281d4"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1794,
+      "Class": "CameraBoundsExtender",
+      "StructureSHA256": "f1c23a238bb5efc80c362866755be94240554c94dc92510f22c986ce02e8b05a"
+    },
+    {
+      "Bundle": "scriptableobjects-logic_assets_all.bundle",
+      "Asset": "CAB-fbd4fc42781a92691bc3e24ab539fc3c",
+      "Component": -7479238981032228015,
+      "Class": "ProgressionVariableInt",
+      "StructureSHA256": "2e9a0d7636ec7d6314b311b9130d22ea376dce3d778d5ec3dcf471b88061dfc0"
+    },
+    {
+      "Bundle": "scriptableobjects-logic_assets_all.bundle",
+      "Asset": "CAB-fbd4fc42781a92691bc3e24ab539fc3c",
+      "Component": -1162069867416940178,
+      "Class": "ProgressionVariableInt",
+      "StructureSHA256": "28003783c6c53f21b635a4022ff9d77b2d75f48fd3bf00cf6bb842713c072f02"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": -4189589978735909974,
+      "Class": "ItemDefinition",
+      "StructureSHA256": "acd58b17293074d68a68c6983649072685222b80ee6cece6e80fed753e60b27f"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": -2133010517532891651,
+      "Class": "PathMapAreaMetadata",
+      "StructureSHA256": "099b09be5a31db8f6035e59e05fb7477f68f36534602a004297db61e1cb7776f"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": -2040361810183185257,
+      "Class": "LevelMetadata",
+      "StructureSHA256": "45be19525904ed7145f7da6d7bc27f7973c97ab64ce82ce1e864728ccad2743a"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": 1839910503206416233,
+      "Class": "PathMapAreaMetadata",
+      "StructureSHA256": "f266a815f14e7b2922d52e41776af802cc3968473f3b8adc7b92e4181029dbc5"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": 6053319129355934816,
+      "Class": "PathMapAreaMetadata",
+      "StructureSHA256": "4d8b7d83f4c494de0ef8929ec2305a778d229daf2725f52247b190c39a154814"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": 7766213320235250760,
+      "Class": "PathMapAreaMetadata",
+      "StructureSHA256": "c481f5adca4dc20b08dcf477a7cc4319ef4cd7475357dddb06ea804fb752d85c"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": 7962706759098414614,
+      "Class": "PathMapAreaMetadata",
+      "StructureSHA256": "bfae3d7e7c884196e400c53eb0aad1987669f53e9e66b963941fd7c495ea3770"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": 8350796229349879616,
+      "Class": "LevelMetadata",
+      "StructureSHA256": "6386be443ae32eab214cde43fb76ce3e344adb90a29ee96874f247883c6d36ba"
+    }
+  ],
+  "Cases": [
+    {
+      "Kind": "AncestorFalseGate",
+      "Id": "Downtown_Clinic_Basement/369/Item/-1",
+      "Scene": "Downtown_Clinic_Basement",
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle": "d56bfdaa431fc53a3d9fb51135864858f1e25bbb9b713356f77633eb8bbf2325",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "ExpectedBeforeSHA256": "acefb8e0512bc83bd88a5ee1d7489e18d228d60d90c68bca7d52428024381e1c",
+      "EvidenceSuffix": "Audited 2.0.2: audited omitted ancestor Jade>=2 applicability; retain true-branch LifecycleCertain=false and disabled collider protection",
+      "Controller": 1320,
+      "ControllerGO": 145,
+      "TargetGO": 211,
+      "Host": 369,
+      "Variable": "PV_NPC_Jade",
+      "VariableBinding": {
+        "Bundle": "scriptableobjects-logic_assets_all.bundle",
+        "Asset": "CAB-fbd4fc42781a92691bc3e24ab539fc3c",
+        "Component": -7479238981032228015,
+        "Class": "ProgressionVariableInt",
+        "StructureSHA256": "2e9a0d7636ec7d6314b311b9130d22ea376dce3d778d5ec3dcf471b88061dfc0"
+      },
+      "Gate": {
+        "Kind": "IntegerActivation",
+        "Key": "PV_NPC_Jade",
+        "Threshold": 2,
+        "Comparison": 2,
+        "Expected": true,
+        "TrueActive": true,
+        "FalseActive": false,
+        "ScopeComplete": true,
+        "Controller": 145
+      },
+      "ExpectedAfterSHA256": "7f67a788cf9ce320e1e0c571891a345693d14ddb35f027c1253fcad665aa9541"
+    },
+    {
+      "Kind": "NativeItemFallback",
+      "Id": "Church_Woods_Lighthouse/3252/Item/-1",
+      "Scene": "Church_Woods_Lighthouse",
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle",
+      "Asset": "CAB-acf5012aa0ecd58975917d64c4d943c3",
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_church_church_woods_lighthouse.unity.bundle": "7e479d363fe19f1efae64337877386fa3ba8e1e58173e8a26304d4f7eced6ace",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "ExpectedBeforeSHA256": "5f09c3dd5fdf0017c73dad132de97e93b06fa94658c8efe85e9cfa54eb923baa",
+      "EvidenceSuffix": "Audited 2.0.2: unique native first-match/nearest Part3, verified pickup/collider and stable boundary perturbations; no new source or area",
+      "Host": 3252,
+      "Interaction": 13665,
+      "Pickup": 13552,
+      "AreaRefs": [
+        "MA_Church_Woods_Lighthouse_Part_3_Path"
+      ],
+      "GeometryBindings": [
+        {
+          "Bundle": "scriptableobjects-static_assets_all.bundle",
+          "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+          "Component": -2040361810183185257,
+          "Class": "LevelMetadata",
+          "StructureSHA256": "45be19525904ed7145f7da6d7bc27f7973c97ab64ce82ce1e864728ccad2743a"
+        },
+        {
+          "Bundle": "scriptableobjects-static_assets_all.bundle",
+          "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+          "Component": -2133010517532891651,
+          "Class": "PathMapAreaMetadata",
+          "StructureSHA256": "099b09be5a31db8f6035e59e05fb7477f68f36534602a004297db61e1cb7776f"
+        },
+        {
+          "Bundle": "scriptableobjects-static_assets_all.bundle",
+          "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+          "Component": 6053319129355934816,
+          "Class": "PathMapAreaMetadata",
+          "StructureSHA256": "4d8b7d83f4c494de0ef8929ec2305a778d229daf2725f52247b190c39a154814"
+        },
+        {
+          "Bundle": "scriptableobjects-static_assets_all.bundle",
+          "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+          "Component": 7766213320235250760,
+          "Class": "PathMapAreaMetadata",
+          "StructureSHA256": "c481f5adca4dc20b08dcf477a7cc4319ef4cd7475357dddb06ea804fb752d85c"
+        }
+      ],
+      "ExpectedAfterSHA256": "aa0094d65033fdcd3ae0d51c404a5b308e622d9fc607739d5a8f40e84773d279"
+    },
+    {
+      "Kind": "DigAcquisition",
+      "Id": "Church_Cemetary/534/Container/0",
+      "Scene": "Church_Cemetary",
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle": "4ffa87c51c8b71a64028b9c5e91cca40b4b194b4b4c8a650433b457723732c29",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "ExpectedBeforeSHA256": "306afeb25c4017c297e7995e287a91fcbe304b31504d1da20c61b2a7fd3b417b",
+      "EvidenceSuffix": "Audited 2.0.2: enabled native DigSpot entry and sequence enable unique child Interactable; finite forced positive loot retained; initial disabled child is access prerequisite, not absent entry",
+      "Host": 534,
+      "DigHost": 797,
+      "Dig": 3691,
+      "Entry": 3777,
+      "RewardInteraction": 3742,
+      "ExpectedAfterSHA256": "1eb0e187a12eec053b3d7953372a55c167d912c2918d09cbfb445e3e294100d7"
+    },
+    {
+      "Kind": "DigAcquisition",
+      "Id": "Church_Chapel_Exterior/249/Container/0",
+      "Scene": "Church_Chapel_Exterior",
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle",
+      "Asset": "CAB-56fa33ed03a42e77bef5cbd68a9a64fd",
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_church_church_chapel_exterior.unity.bundle": "525705ac557ed5d74bc41a4f2db97689a5842bb088f7b6f30f926191d47bd6c4",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "ExpectedBeforeSHA256": "72aa265b68710f17b1dd23bd3bfe77f2e3f989e9794638edc92e7e881420458d",
+      "EvidenceSuffix": "Audited 2.0.2: enabled native DigSpot entry and sequence enable unique child Interactable; finite forced positive loot retained; initial disabled child is access prerequisite, not absent entry",
+      "Host": 249,
+      "DigHost": 398,
+      "Dig": 1813,
+      "Entry": 1842,
+      "RewardInteraction": 1830,
+      "ExpectedAfterSHA256": "79724f1a621dd676297ff0501ce3e832ad9b64de47b3ddde577e63cb6fcf18be"
+    },
+    {
+      "Kind": "WellLifecycle",
+      "Id": "poi:Church_Cemetary:3896",
+      "Scene": "Church_Cemetary",
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle",
+      "Asset": "CAB-c403359fb93e89bb261278395891ab26",
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_church_church_cemetary.unity.bundle": "4ffa87c51c8b71a64028b9c5e91cca40b4b194b4b4c8a650433b457723732c29",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "ExpectedBeforeSHA256": "3a9a8ecb984cc917cc71b8cea47793452c183ec1317128119d48a839c49ecbcc",
+      "EvidenceSuffix": "Audited 2.0.2: well sequence flag + death/reward activation + independent ItemPickup depletion; initialized positive reward is unfinished, missing/type conflict never complete",
+      "ProducerGO": 669,
+      "Producer": 3664,
+      "Entry": 3966,
+      "Sequence": 3696,
+      "DeathGO": 1014,
+      "Death": 3622,
+      "Health": 4010,
+      "RewardGO": 720,
+      "Pickup": 3707,
+      "ProducerKey": "7971a281-89c9-4f2f-8cc2-634a4f836bc4:PersistentSceneTriggerEvents",
+      "DeathKey": "37c3be0c-9ff5-404f-930f-21ec5a85a79e:PersistentSceneTriggerEvents",
+      "ProducerFSM": 3752,
+      "DeathFSM": 3611,
+      "InactiveRewardParent": 392,
+      "ExpectedAfterSHA256": "ebdfebdeedc72cf7a55cf5aaba40eb7f6e01d4497059c07797742387fa3f8f15"
+    },
+    {
+      "Kind": "DynamicSideDoor",
+      "Id": "native:430300f7-fdb9-4ff6-ab3e-ef316d818656:NewSideDoor",
+      "Scene": "Downtown_Clinic_Interior",
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "ResourceFiles": {
+        "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle": "edbc1328016ca117f684fe12511b887392efc21683e444210e76475b0224d16d",
+        "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+        "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+      },
+      "Host": 312,
+      "Door": 1609,
+      "Controller": 1549,
+      "EntryCollider": 1248,
+      "PhysicalCollider": 1269,
+      "Key": "430300f7-fdb9-4ff6-ab3e-ef316d818656:NewSideDoor",
+      "Variable": "PV_NPC_JaneDoe",
+      "VariableBinding": {
+        "Bundle": "scriptableobjects-logic_assets_all.bundle",
+        "Asset": "CAB-fbd4fc42781a92691bc3e24ab539fc3c",
+        "Component": -1162069867416940178,
+        "Class": "ProgressionVariableInt",
+        "StructureSHA256": "28003783c6c53f21b635a4022ff9d77b2d75f48fd3bf00cf6bb842713c072f02"
+      },
+      "AreaRefs": [
+        "MA_Downtown_Clinic_Interior_Part_1_Path"
+      ],
+      "OtherSideAreas": [
+        "MA_Downtown_Clinic_Interior_Part_2_Path"
+      ],
+      "GeometryBindings": [
+        {
+          "Bundle": "scriptableobjects-static_assets_all.bundle",
+          "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+          "Component": 8350796229349879616,
+          "Class": "LevelMetadata",
+          "StructureSHA256": "6386be443ae32eab214cde43fb76ce3e344adb90a29ee96874f247883c6d36ba"
+        },
+        {
+          "Bundle": "scriptableobjects-static_assets_all.bundle",
+          "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+          "Component": 1839910503206416233,
+          "Class": "PathMapAreaMetadata",
+          "StructureSHA256": "f266a815f14e7b2922d52e41776af802cc3968473f3b8adc7b92e4181029dbc5"
+        },
+        {
+          "Bundle": "scriptableobjects-static_assets_all.bundle",
+          "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+          "Component": 7962706759098414614,
+          "Class": "PathMapAreaMetadata",
+          "StructureSHA256": "bfae3d7e7c884196e400c53eb0aad1987669f53e9e66b963941fd7c495ea3770"
+        }
+      ],
+      "Template": {
+        "Id": "native:430300f7-fdb9-4ff6-ab3e-ef316d818656:NewSideDoor",
+        "Kind": "SideKeyDoor",
+        "EvidenceVersion": 1,
+        "EntryVerified": true,
+        "OwnershipReliable": true,
+        "LifecycleCertain": true,
+        "NativeScope": "GlobalGUID:NewSideDoor",
+        "StateMeaning": "Permanent passage permission, independent of visual open/closed or animation",
+        "StateExpression": "Each native endpoint; Door=(local unlocked OR shared variable), SideDoor=(unlocked OR destroyed), SceneFlag=flagSet, Barrier=(storedHealth==0); any locked endpoint remains pending",
+        "RequiredItem": "c64da110d6b7e92458c0d81bf97cf8f7",
+        "Consume": true,
+        "UnlockSide": "left item application; right native UnlockFromSide",
+        "PrimaryArea": "MA_Downtown_Clinic_Interior_Part_1_Path",
+        "OwnershipProof": "AuditedNativeOperationSide",
+        "ResetRisk": "Re-evaluate current native state on every notified revision and session reset; never monotonic history",
+        "EvidenceReferences": [
+          "Audited 2.0.2: GO312/NewSideDoor1609 left ApplyItem and right UnlockFromSide; actual interaction/physical colliders and native operation-side geometry; independent shared persistent state",
+          "Loaded scene requires actual native entry; one-shot integer reload policy is used only when scene is unloaded"
+        ],
+        "AreaRefs": [
+          "MA_Downtown_Clinic_Interior_Part_1_Path"
+        ],
+        "ApplicabilityGates": [
+          {
+            "Kind": "IntegerActivation",
+            "Key": "PV_NPC_JaneDoe",
+            "Threshold": 0,
+            "Comparison": 0,
+            "Expected": true,
+            "TrueActive": false,
+            "FalseActive": true,
+            "ScopeComplete": true,
+            "Controller": 146
+          }
+        ],
+        "States": [
+          {
+            "Kind": "SideDoor",
+            "Keys": [
+              "430300f7-fdb9-4ff6-ab3e-ef316d818656:NewSideDoor"
+            ],
+            "SharedVariable": "",
+            "Scene": "Downtown_Clinic_Interior",
+            "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle"
+          }
+        ],
+        "ResourceFiles": {
+          "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle": "edbc1328016ca117f684fe12511b887392efc21683e444210e76475b0224d16d",
+          "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+          "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+        },
+        "OperationEvidence": "ConfirmedNormalOperation",
+        "RefreshAreaRefs": [
+          "MA_Downtown_Clinic_Interior_Part_1_Path",
+          "MA_Downtown_Clinic_Interior_Part_2_Path"
+        ],
+        "DynamicEntry": {
+          "Scene": "Downtown_Clinic_Interior",
+          "Key": "430300f7-fdb9-4ff6-ab3e-ef316d818656:NewSideDoor"
+        }
+      },
+      "ExpectedAfterSHA256": "6caadc7dcf0eb6f014ceb0b830ca7f98e015b44b294d9c80bdfe9933fff7076c"
+    }
+  ]
+}
