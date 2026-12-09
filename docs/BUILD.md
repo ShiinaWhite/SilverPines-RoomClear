@@ -12,7 +12,7 @@ python -m pip install -r tools/requirements.txt
 
 正式静态 Catalog 已包含在源码中，无须从游戏重新提取资源。原生资源普查、重新生成正式 Catalog、私人存档回放及原生地址佐证属于私人开发流程，不是公开构建前置条件。公开保留规则模块和合成 fixture 测试；不包含完整原生生成器及其私人证据输入。
 
-2.0.2公开源码核心测试预期 1334 项，私人完整工程为 1356 项；22 项差额仍为明确跳过的私人 fixture / 冻结存档断言。私人另执行188份输入、412096次四配置区域比较及33项新增合成情景（46条断言），这些未随源码分发，也不声称在独立源码中执行。Python 163 项（保留原148项，新增15项原生证据规则合成测试）、RuntimeState 157 项（保留原129项，新增28项动态门入口测试）、TintRenderer 97 项及45个Hook签名审计均保留。原生证据负例18项（保留16项并补充2项）另在私人工作区执行。
+2.0.3公开源码核心测试预期 1334 项，私人完整工程为 1356 项；22 项差额为明确跳过的私人 fixture / 冻结存档断言。Python 166 项、RuntimeState 201 项、TintRenderer 97 项及47个Hook签名审计。私人完整回归成果单独保留，未随公开源码分发；本次发布复用已验收成果，不重复调查或实机验收。
 
 `test_binary_catalog.py` 的一个本机资源测试通过 `SILVER_PINES_GAME_DIR` 定位 Addressables；没有提供游戏时明确跳过。正式插件构建仍需要游戏 interop。
 
@@ -21,3 +21,8 @@ PathMap 将工程路径映射到 `/_/`，嵌入调试信息不应包含本机构
 公开源码使用预生成且经过指纹审计的Catalog，可在独立目录构建和运行合成测试。完整私人Catalog重生成还需要本机正版游戏资源和私人生成器证据链；独立构建能力不代表源码包含完整私人研究。
 
 本地打包可运行 `./scripts/package.ps1 -GameDir $env:SILVER_PINES_GAME_DIR`，它先构建，再按 `release-files.json` 明确清单生成安装包和源码包，输出到新的 `dist/` 子目录，不覆盖旧包。游戏派生材料不纳入MIT授权，维护者保留现有内嵌Catalog方案并接受尚无官方明确分发许可的不确定性。详见 [数据分发与权利说明](DISTRIBUTION.md) 与 [第三方声明](../THIRD-PARTY-NOTICES.md)。
+
+
+## 2.0.3 validation
+
+Format10 is generated from native resource contracts and reproducible resource-proof dependency tracking. Private Core tests: 1356; standalone Core tests: 1334 (the same 22 private fixture assertions are explicitly skipped). Python: 166; production RuntimeState with managed substitutes: 201; real TintRenderer with managed substitutes: 97; exact Hook target signatures and native address alias checks: 47. Private validation additionally reuses all 188 inputs / 412096 four-configuration area comparisons, 158 reviewed boundary assertions and 8 recursive asset-closure cases. Full outputs match the approved 116 transitions, with zero additional changes. No game initialization or player in-game acceptance is performed by these tests.

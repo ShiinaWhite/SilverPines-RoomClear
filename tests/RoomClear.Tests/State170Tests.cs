@@ -6,7 +6,7 @@ static class State170Tests
  {
   void Eq(object a,object b,string n)=>check(a,b,"1.7 "+n);
   var cat=JsonSerializer.Deserialize<Catalog>(File.ReadAllText(Path.Combine(root,"artifacts/catalog.json")))!;
-  Eq(9,cat.Format,"explicit schema9");Eq(true,PermissionCatalog.IsValid(cat),"valid native coffee bindings");
+  Eq(10,cat.Format,"explicit schema9");Eq(true,PermissionCatalog.IsValid(cat),"valid native coffee bindings");
   var coffees=cat.Sources.Where(s=>s.Coffee!=null).ToArray();Eq(7,coffees.Length,"all seven independent upgrades");Eq(7,coffees.Select(s=>s.Coffee!.CupKey).Distinct().Count(),"unique cups");
   var cases=new (NativeCompletionState? Brew,NativeCompletionState? Cup,SourceStatus Expected,string Name)[]{
    (null,null,SourceStatus.Unknown,"both missing"),(new("PersistentSceneTriggerEvents/PersistentData",false),null,SourceStatus.Remaining,"unbrewed"),
@@ -43,8 +43,8 @@ static class State170Tests
   bw.E[key]=new(Generated:true,Remaining:0);bw.C[key]=new("ItemPickup/PersistentData");Eq(SourceStatus.Unknown,RoomClear.Evaluator.Source(bird,bw),"wrong native container type");bw.C[key]=new("Conflict");Eq(SourceStatus.Unknown,RoomClear.Evaluator.Source(bird,bw),"conflicting container records");bw.C.Clear();
   var special=cat.Sources.Single(s=>s.Id=="Downtown_Market_ST_Alley/2787/Container/0");Eq("Unknown",special.Obligation!.Acquisition,"disabled collision exception retained");bw.E[special.Keys[0]]=new(Generated:false,Remaining:0);Eq(SourceStatus.Unknown,RoomClear.Evaluator.Source(special,bw),"exception pending unknown");bw.E[special.Keys[0]]=new(Generated:true,Remaining:0);Eq(SourceStatus.Collected,RoomClear.Evaluator.Source(special,bw),"exception native depletion retained");
   var ammo=cat.Sources.Single(s=>s.Id=="Outskirts_Shore_Shack/163/Item/-1");Eq(true,ammo.Obligation!.LifecycleCertain,"scoped independent pickup");bw.E[ammo.Keys[0]]=new(Remaining:1);Eq(SourceStatus.Remaining,RoomClear.Evaluator.Source(ammo,bw),"shelf reward pending");bw.E[ammo.Keys[0]]=new(Remaining:0);Eq(SourceStatus.Collected,RoomClear.Evaluator.Source(ammo,bw),"shelf reward depleted");
-  Eq(true,cat.Sources.Single(s=>s.Id=="Downtown_Clinic_Basement/369/Item/-1").ActivationUnknown,"other independent FSM unknown retained");
-  cat.Format=7;Eq(false,PermissionCatalog.IsValid(cat),"old schema cannot certify coffee");cat.Format=9;
+  Eq(false,cat.Sources.Single(s=>s.Id=="Downtown_Clinic_Basement/369/Item/-1").ActivationUnknown,"2.0.3 audited cage entry closes lifecycle");
+  cat.Format=7;Eq(false,PermissionCatalog.IsValid(cat),"old schema cannot certify coffee");cat.Format=10;
  }
  sealed class World:IWorldState
  {

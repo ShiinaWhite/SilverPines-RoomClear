@@ -6,7 +6,7 @@ static class State190Tests
     {
         void E<T>(T expected,T actual,string name)=>equal(expected,actual,"1.9 "+name);
         var c=JsonSerializer.Deserialize<Catalog>(File.ReadAllText(Path.Combine(root,"artifacts/catalog.json")))!;
-        E(9,c.Format,"format9");E(true,PermissionCatalog.IsValid(c),"complete three-type graph");
+        E(10,c.Format,"format9");E(true,PermissionCatalog.IsValid(c),"complete three-type graph");
         E(57,c.Objectives.Count,"all candidates retained");E(47,c.Objectives.Count(o=>o.Strategy!="Excluded"),"audited in-scope targets");
         ObjectiveSpec Find(string scene)=>c.Objectives.Single(o=>o.Scene==scene && o.Strategy!="Excluded");
         var burn=Find("Outskirts_Shore_Beach");var dig=Find("Downtown_Caravan_Exterior");var lift=Find("Apartment_Elevator");var paint=Find("Apartment_1C_Painter");

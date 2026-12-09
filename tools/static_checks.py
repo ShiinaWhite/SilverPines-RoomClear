@@ -1,6 +1,6 @@
 import pathlib,json,re,gzip,hashlib
 root=pathlib.Path(__file__).resolve().parents[1]
-(root/'artifacts/release-2.0.2').mkdir(parents=True,exist_ok=True)
+(root/'artifacts/release-2.0.3').mkdir(parents=True,exist_ok=True)
 runtime='\n'.join(p.read_text(encoding='utf8') for p in (root/'src').rglob('*.cs') if not any(x in p.parts for x in ('obj','bin')))
 for method in ('GenerateLoot','GenerateItemAmount','ReceiveDataStoreEntry','GetPopulatedPersistentData','GetDataEntry','GetMapAreaDynamicData','SetDiscovered','SetCleared','SetItemRevealed','SetMapIconStateBit','ClearMapIconStateBit','UnlockDoor','SetHealth'):
     if re.search(r'\.'+method+r'\s*\(',runtime): raise AssertionError('Disallowed native call: '+method)
@@ -26,5 +26,5 @@ assert all(not s.get('InspectionProxy') or (not s['InitialPositive'] and not s['
 assert all(not s.get('IconCompletionTrusted') or (s.get('AcquisitionVerified') and s['Kind'] in ('Item','Lore')) for s in c['Sources'])
 assert len(icons)==len(set(icons)), 'Cross-source native icon collision'
 result=dict(ForbiddenNativeCallsAbsent=True,SharedMaterialWritesAbsent=True,NativeItemStateWritesAbsent=True,DiskSaveWritesAbsent=True,CatalogCompressionMatches=True,SourceReferencesValid=True,NativeRemainderGuardsValid=True,NativeSharedIdentityGuardsValid=True,ManualRoomWhitelist=False)
-(root/'artifacts/release-2.0.2/static-checks.json').write_text(json.dumps(result,indent=2),encoding='utf8')
+(root/'artifacts/release-2.0.3/static-checks.json').write_text(json.dumps(result,indent=2),encoding='utf8')
 print('PASS static safety checks and embedded catalog consistency.')

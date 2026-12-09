@@ -42,3 +42,10 @@ Three resource-bound Catalog evidence corrections passed final player validation
 ## 2.0.2 exploration-state fixes
 
 Five resource-bound fixes passed final player validation. The clinic's independent key-door obligation includes loaded-entry and same-load timing protection. Three obligation types, all four configuration combinations, 45 existing hook targets and the existing bounded resource-verification and cache architecture are preserved. No new polling loop or timer was added. TintRenderer is unchanged; the bus station small room received supplemental investigation only, with no evaluation or rendering change.
+
+
+## 2.0.3 state and resource evidence
+
+Format10 adds exact asset-GUID ownership evidence for three audited sources, scoped valve command/variable evidence, and per-area generated-resource dependencies. Native/live positive pickup remainder still takes priority. Inventory restore prefixes revoke readiness; postfixes attest the exact current persistent inventory argument, live inventory instance and session generation. Cached ownership follows the attested live list. Clear/load/new-game boundaries revoke previous readiness. Five additional prefix attachments reuse existing targets; all 45 previous Hook targets remain and two inventory restore targets bring the total to 47. Inventory enumeration is event-driven and cached, with no added idle polling or world scans. TintRenderer and ResourceVerifier retain the 1.9.1 architecture.
+
+Final in-game player validation has passed for 2.0.3. Static and managed-substitute tests establish their respective offline contracts; player validation is a separate acceptance result. Existing features, configuration and the prior performance architecture are preserved. The fixes are based on RoomClear's independent investigation and implementation; related issue leads were provided by wrekklol, author of SilverPinesPlus.

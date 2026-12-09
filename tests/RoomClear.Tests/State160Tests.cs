@@ -7,7 +7,7 @@ static class State160Tests
   void Eq(object a,object b,string n)=>check(a,b,"1.6 "+n);
   var opts=new JsonSerializerOptions{PropertyNameCaseInsensitive=true};
   var cat=JsonSerializer.Deserialize<Catalog>(File.ReadAllText(Path.Combine(root,"artifacts/catalog.json")),opts)!;
-  Eq(9,cat.Format,"current format9 preserves1.6 semantics");Eq(true,PermissionCatalog.IsValid(cat),"complete production catalog");
+  Eq(10,cat.Format,"current format9 preserves1.6 semantics");Eq(true,PermissionCatalog.IsValid(cat),"complete production catalog");
   var sources=cat.Sources.ToDictionary(s=>s.Id);var unlocks=cat.Unlocks.ToDictionary(u=>u.Id);var w=new World();
   UnlockSpec Clone(UnlockSpec u)=>JsonSerializer.Deserialize<UnlockSpec>(JsonSerializer.Serialize(u),opts)!;
   var store=cat.Unlocks.Single(u=>u.Id.Contains("ddaac58c"));string left="MA_Outskirts_Store_Exterior_Part_2_Path",right="MA_Outskirts_Store_Exterior_Part_3_Path";

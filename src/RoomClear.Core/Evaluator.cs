@@ -7,6 +7,15 @@ public static class Evaluator
         var policy=source.Obligation;
         if(policy?.Version!=1 || policy.Proof.Count==0) return SourceStatus.Unknown;
         if(!world.IsSourceEvidenceValid(source.Id)) return SourceStatus.Unknown;
+        if(source.OwnedReward is {} reward)
+        {
+            if(reward.Version!=1 || reward.Kind is not("Lore" or "Artifact") || reward.AssetGUID.Length!=32 || reward.AssetGUID.Any(c=>!Uri.IsHexDigit(c))) return SourceStatus.Unknown;
+            foreach(string key in source.Keys)
+            {
+                var record=world.ReadObjective(key);
+                if(record.HasValue && (record.Value.Type is not("Null" or "ItemPickup/PersistentData") || record.Value.Number<0))return SourceStatus.Unknown;
+            }
+        }
         bool ownership=policy.OwnershipReliable;
         bool acquisition=policy.Acquisition is "Collider2D" or "ForcePickup" or "EventPickup" or "Inspection";
         if(source.Coffee!=null) return Coffee(source,world,ownership && acquisition);
@@ -73,6 +82,15 @@ public static class Evaluator
             if (source.Kind is "Lore" or "Money" && e.PickedUp == true) return SourceStatus.Collected;
             if (source.Kind == "Container" && e.Generated == true && e.Remaining == 0) return SourceStatus.Collected;
             if (source.Kind == "Upgrade" && e.Flag==true) return SourceStatus.Collected;
+        }
+        if(source.OwnedReward is {} owned && !gateUnknown && ownership && acquisition && policy.RewardLifetime=="Finite")
+        {
+            bool? has=world.OwnsAsset(owned.Kind,owned.AssetGUID);
+            if(owned.Kind=="Lore" && source.Kind=="Lore" && source.Keys.Count==0 && source.InitialPositive)
+                return has==true?SourceStatus.Collected:has==false?SourceStatus.Remaining:SourceStatus.Unknown;
+            // Native/live positive state and actual depletion were handled above.
+            // A unique artifact can retire a second host, never erase its observed positive remainder.
+            if(owned.Kind=="Artifact" && source.Kind=="Item" && has==true)return SourceStatus.Dormant;
         }
         if(entry?.Initialized==true && source.Kind is "Item" or "Lore" && source.InitialPositive)
             return !gateUnknown && ownership && acquisition ? SourceStatus.Remaining : SourceStatus.Unknown;
@@ -148,6 +166,7 @@ public static class Evaluator
         if(entries.Distinct().Skip(1).Any()) return "conflicting persistent aliases";
         if(state==SourceStatus.Collected)
         {
+            if(s.OwnedReward?.Kind=="Lore" && s.Keys.Count==0)return "audited exact LoreInventory asset GUID owned";
             bool processed=entries.Any(e=>s.Kind=="Item" && e.Remaining==0 || s.Kind is "Lore" or "Money" && e.PickedUp==true || s.Kind=="Container" && e.Generated==true && e.Remaining==0 || s.Kind=="Upgrade" && e.Flag==true);
             return processed ? "native processed/depleted state" : !string.IsNullOrEmpty(s.CompletionId) && w.IsCompleted(s.CompletionId) ? "native completed item ID" : "audited pickup-bound cleared icon";
         }

@@ -1,5 +1,29 @@
 # Changelog
 
+## 2.0.3
+
+- Improved completion-state checks for three sewer valves.
+- Fixed collection-state checks for the clinic's dual-location memento and underground areas.
+- Resolved legacy completion-check blockers in two sewer areas.
+- Fixed the rear section of the apartment basement laundry room remaining incorrectly uncolored.
+- Strengthened consistency safeguards between inventory state and the save lifecycle.
+
+Existing features, configuration and performance optimizations are preserved. Final in-game player validation has passed.
+
+Thanks to wrekklol, author of SilverPinesPlus, for the related issue leads. The fixes in this release are based on RoomClear's own independent investigation and implementation.
+
+## 2.0.3 — 简体中文
+
+- 完善三个下水道阀门的完成状态判定。
+- 修复诊所双位置纪念品及地下区域的收集状态判定。
+- 解决两个下水道区域的历史遗留判定阻断问题。
+- 修复公寓地下洗衣房后部长期未正确染色的问题。
+- 加强库存状态与存档生命周期的一致性保护。
+
+保留既有功能、配置及性能优化。本版已通过玩家最终实机验收。
+
+感谢 SilverPinesPlus 作者 wrekklol 提供的相关问题线索。本版本修复基于 RoomClear 自身独立调查及实现。
+
 ## 2.0.2
 
 - Fixed the clinic basement area's tinting issue.

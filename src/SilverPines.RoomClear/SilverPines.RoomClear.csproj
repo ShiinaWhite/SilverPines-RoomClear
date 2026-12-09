@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net6.0</TargetFramework><AssemblyName>SilverPines.RoomClear</AssemblyName>
-    <RootNamespace>RoomClear</RootNamespace><Version>2.0.2</Version><LangVersion>10</LangVersion>
+    <RootNamespace>RoomClear</RootNamespace><Version>2.0.3</Version><LangVersion>10</LangVersion>
     <Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <DebugType>embedded</DebugType><Deterministic>true</Deterministic><EnableNETAnalyzers>true</EnableNETAnalyzers>
     <GameDir Condition="'$(GameDir)' == ''">$(SILVER_PINES_GAME_DIR)</GameDir>

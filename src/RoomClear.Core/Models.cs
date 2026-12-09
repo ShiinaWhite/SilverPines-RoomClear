@@ -20,6 +20,7 @@ public sealed class Catalog
 }
 public sealed class AreaSpec
 {
+    public Dictionary<string,string> ResourceFiles { get; set; } = new();
     public string Id { get; set; } = "";
     public string Scene { get; set; } = "";
     public string Bundle { get; set; } = "";
@@ -44,6 +45,7 @@ public sealed class GateSpec
 }
 public sealed class SourceSpec
 {
+    public OwnedRewardSpec? OwnedReward { get; set; }
     public CoffeeCompletionSpec? Coffee { get; set; }
     public bool ShootableEntry { get; set; }
     public ObligationSpec? Obligation { get; set; }
@@ -136,12 +138,14 @@ public sealed class LootCandidate
 public readonly record struct EntryState(int? Remaining = null, bool? Generated = null, bool? PickedUp = null, bool? Flag = null, bool Initialized = false, int? Health = null);
 public interface IWorldState
 {
+    bool? OwnsAsset(string kind,string assetGuid) => null;
     // Offline/unloaded scenes use the audited reload policy. A loaded scene must
     // report its actual entry, including an unknown binding, instead of guessing
     // from a progression variable whose listener may have already run once.
     PermissionEntryStatus ReadPermissionEntry(string id) => PermissionEntryStatus.NotLoaded;
     NativeObjectiveState? ReadObjective(string key) => null;
     bool? ObjectiveVariable(string key) => Variable(key);
+    bool ObjectiveVariableConflicting(string key) => false;
     NativeCompletionState? ReadCompletion(string key) => null;
     bool IsSourceEvidenceValid(string source) => true;
     PermissionState? ReadPermission(string key) => null;
@@ -160,3 +164,9 @@ public interface IWorldState
     bool IsLiveRemaining(string source);
 }
 public sealed record RoomResult(RoomStatus Status, string Reason);
+public sealed class OwnedRewardSpec
+{
+    public int Version {get;set;}
+    public string Kind {get;set;}="";
+    public string AssetGUID {get;set;}="";
+}

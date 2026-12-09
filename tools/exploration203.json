@@ -1,0 +1,1727 @@
+{
+  "Version": 1,
+  "GameAssemblyHash": "7110a03694617f57c8dbd0d00e31155ae321f81288893ac887b3b18ccb9dd883",
+  "MetadataHash": "71c78bc13d23168e4131f0788b466438031510f58481910fb119fa67b6068834",
+  "AddressablesHash": "9fbaf39637dc358753289e6f87c890e3fc5d5da3e5d1d28987b394ed29d20f63",
+  "Files": {
+    "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle": "edbc1328016ca117f684fe12511b887392efc21683e444210e76475b0224d16d",
+    "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle": "d56bfdaa431fc53a3d9fb51135864858f1e25bbb9b713356f77633eb8bbf2325",
+    "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry_back.unity.bundle": "9146ad181c0f87fbf2f09ae82a821d1aa57bcf619783ff38dde3b69fb33622ad",
+    "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle": "830f50e7f8ca9fe4ffc20719e79994fbf88191f39ecb1a138fe7d314af999cb5",
+    "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle": "b59ef0f2e1439aac2d04f5cdbf468900a44079fde92b721002b9b99735cc14af",
+    "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley_sewer.unity.bundle": "f81798098418759e91ec0668eb91d0a92903663836d0f7d44b9b5f58eaa4b377",
+    "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_sewer_save.unity.bundle": "2e48b6ded3a9f85512bd1ff0a5e68fb4b762a296f80c9397d21798872f81fec2",
+    "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_silver_road_sewer.unity.bundle": "b6509a019013739d7beb4a27fe3b55a52af491e9fff6aad354681638a9c491e1",
+    "scenes-levels_scenes_assets_scenes_levels_nightmare_nightmare_studio_sewer.unity.bundle": "f771c66b5d7030cdf14cd99ae85a59ebeca36c077f77db838a62760788c7d50c",
+    "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
+    "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+    "scenes-minigame_scenes_assets_scenes_minigames_minigame_pipe_valve.unity.bundle": "05e5787555dabf047daf524098bbdab986c842c5427d6ea2ee3c78aaceee89a5",
+    "environment-exteriorb_assets_all.bundle": "5d9c7f2516b863bc6b0e878304f9265d1991533cea301de423f75979d95d9221",
+    "effects_assets_all.bundle": "d29ea0fc53b9f64698cb3e88e88f97b36c0a7ac9ab153d88b1d1cf92984ff99a"
+  },
+  "Contracts": [
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 168,
+      "Class": "GameObject",
+      "StructureSHA256": "859a689ed97daa0a541aaf06bd322580e10b9002ac0663d9ff667ff626c66fdd"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 387,
+      "Class": "GameObject",
+      "StructureSHA256": "dbd37e5f1f20629527a2124d342232f01ec52ae34a75eb7b50c1f61d8eaa5334"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 567,
+      "Class": "Transform",
+      "StructureSHA256": "2d2d1376104cc38d745326293e4cc1782c488a21de52914481550c390109a506"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 785,
+      "Class": "Transform",
+      "StructureSHA256": "83da481eae741411c570f699ab0bb70410d87129aef89c30b16bdf398a393ee0"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1262,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "cc75bc99d38f6d3f1844e5a3602df3e18d94c6cf05ed278c5db74151834396ff"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1525,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "0e2d8c499c424e9d739930bd08bb127ae5d0152581de38a635068e6394b839d3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1570,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "9c930558e9f782e37fefa4ea71e910f1557533ff87f75eb1d0748bb28bc8152b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1634,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "d355361c5ce412556980a1b00d1a2a31e199ddfe26d6ae0fd0409ee3f7e04b81"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1707,
+      "Class": "ItemPickup",
+      "StructureSHA256": "78a50a4600a6c6419ada35d504ec73a6a0f172d97fe82ccf9dce8228c39e85c3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle",
+      "Asset": "CAB-8253e9b4f9f74fa7c4624e2871af8960",
+      "Component": 1757,
+      "Class": "Interactable",
+      "StructureSHA256": "966cc8a858762a5e5edf161933fd18fc299757e0df201356574f0b8aa9fd9b11"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 145,
+      "Class": "GameObject",
+      "StructureSHA256": "32c098a7025813a0b0c406dbc6cac4e8a09d1c264dd59fba8de8527802e7a7fd"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 208,
+      "Class": "GameObject",
+      "StructureSHA256": "1d1ff18d671f95a69ce209ef292a622cd19e8bebb45ed02f396737bedf5fd206"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 211,
+      "Class": "GameObject",
+      "StructureSHA256": "fe476089cbbabe81e95619059ea9052dcfb61fa97e1022c0e0c90b62fdb3603a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 230,
+      "Class": "GameObject",
+      "StructureSHA256": "fa734383b39559bef67e2a87b12e38394dc4c0169c417fd712a483b0698005b2"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 369,
+      "Class": "GameObject",
+      "StructureSHA256": "b2f442cb28685adeabf4f7fde7d646444336913a6b6bad803d85b125279d297a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 482,
+      "Class": "Transform",
+      "StructureSHA256": "178e647d89356648cca4e59e24ee076e3db18da41318fa446efad339e44c7dc9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 545,
+      "Class": "Transform",
+      "StructureSHA256": "c06ae0198933104b3f2f3a8c3a6a6bd9f7068c6a66b859c8aef0b0a536173722"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 548,
+      "Class": "Transform",
+      "StructureSHA256": "47ef23d5c1f6597b27454b08f668f2333de99a3ad9840a4cf3118b175918303d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 567,
+      "Class": "Transform",
+      "StructureSHA256": "34b86c12c80f84dca6ef83380ab8e5eac96a575296082e500cd8981e82b28103"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 731,
+      "Class": "Transform",
+      "StructureSHA256": "d86ba0e6f832fdc7639ad050fbdc80f2e123a783e9b1d0a04ae79f6767c1634d"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1137,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "ae9593bbf966e65adadafb22bf5785523649440bb86abafa69bb21e7aba66db9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1306,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "d4e27f7cee8aae6b5b3f62dd773649f98771336644f660b2c9542920bbb80728"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1311,
+      "Class": "PersistentDataIdentifier",
+      "StructureSHA256": "87d74923b5e6e2e22dfa1c7ee2e96839c1d03b91f261e02365bdc2542cb8fe64"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1320,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "89c4452ab03ba64b6bbba437dde28704ace9e4c610744a151663622428e5ab29"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1337,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "b8da09c17a6cf34672b77900ac20b88cfbf2179b9737291a7bcdc330d67f43d7"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1343,
+      "Class": "ProgressionVariableEvents",
+      "StructureSHA256": "74f18b70e158f397488985e7dfb11cde48192241c71de1673d6b049332bc557c"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1353,
+      "Class": "ObjectVisibility",
+      "StructureSHA256": "657bf51401f317becf101306381cbed9feb8f9736e22549067e2a536ccc15cb6"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1358,
+      "Class": "PlayMakerFSM",
+      "StructureSHA256": "0679144f4957f1cf8fedceb715626fc9668a8c1478649c495b1a6952cc1117e6"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1399,
+      "Class": "AppearsOnMap",
+      "StructureSHA256": "d15d0e0de54038bfb4dca5dce961555f5fc6430f2aa5f711aca7f9dc70d93c9b"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1452,
+      "Class": "Interactable",
+      "StructureSHA256": "592107d1daf3a42fa1b4b3d3dcf4c8fd8858ec494735071945667132e26eea57"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1458,
+      "Class": "ItemPickup",
+      "StructureSHA256": "26914af068ed483c5e485a37a9eaa30b088becbe4eb80a02afe74e0216807037"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1485,
+      "Class": "Interactable",
+      "StructureSHA256": "df4c9bc2712c438cffe7e68676085bf6a3f6a6e0de2559405967b2547dfee4c8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle",
+      "Asset": "CAB-0a1b8b99d93c4946b3c9ca539be498cc",
+      "Component": 1523,
+      "Class": "PersistentSceneTriggerEvents",
+      "StructureSHA256": "4cfc1575b105684c265bb5eb884126d17ce5d3bfa0d47f649f0c8779454ec88f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry_back.unity.bundle",
+      "Asset": "CAB-1d6942ed676df91a825bb35283c7495a",
+      "Component": 228,
+      "Class": "GameObject",
+      "StructureSHA256": "d0ba19071c0b2a7425af07f87a5e0a0e21a6c9e815801a25e4c84591e829eb73"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry_back.unity.bundle",
+      "Asset": "CAB-1d6942ed676df91a825bb35283c7495a",
+      "Component": 882,
+      "Class": "Transform",
+      "StructureSHA256": "50e7478ac9f7a4e80d8a56e3655ac591ab2b3423867c5c2098ff40442f855d72"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry_back.unity.bundle",
+      "Asset": "CAB-1d6942ed676df91a825bb35283c7495a",
+      "Component": 1166,
+      "Class": "BoxCollider2D",
+      "StructureSHA256": "b096abbec983643a6e7684c7638a12477455cfa7aacd766569c887653dcb3215"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry_back.unity.bundle",
+      "Asset": "CAB-1d6942ed676df91a825bb35283c7495a",
+      "Component": 1407,
+      "Class": "LorePickup",
+      "StructureSHA256": "8d11db28539fd21be7b968186be3d46411aa7dc5caa52e4398c5b41f4052b5e3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry_back.unity.bundle",
+      "Asset": "CAB-1d6942ed676df91a825bb35283c7495a",
+      "Component": 1474,
+      "Class": "Interactable",
+      "StructureSHA256": "03fa8e3018dbf1cc9bcdc75c0394d5ba77f0759757f0b35b8260da97db762bb9"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3337,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "f2f465af511d67c939b75eccd0eafdcd6db8ea6bb92f48ba8f55a8ab51ae0d36"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3338,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "b48cce7d4186cf8befed405a88e50b18cef905efa3ad52d978473d8a3cb16133"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3339,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "f13148624fb08541936c2b615457e60eb24d5ad009cf408cce2e97607a3c5204"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3340,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "7934b6423c70b9cd8d85cef5477abd38a927165e841dd1f0c84cdcf457307bea"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3341,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "9e0618ff0b8a6e829a6aa1c590d504897ea1f226e48691b33dfcc98195e61a04"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3342,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "194b52530932c9f3a4487889c123506732db1ed768829f0cda86f606e64253ff"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3343,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "907b7989da1508cc5e4bd8dc9290f8f15fc65d0e99a6c2a3f45b6dba71eeac54"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3376,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "63df6e1750fce869ce8f02e5fde71e7f09e3c45de72e764bf005f7a4bebf8024"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3389,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "42de284d5e8d3ba5978b9a093fb0e211b035cd7bf5193be68774d4fae55c3559"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3403,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "82ee4197848e40d4313874d33b3cb32fcf04a542507044159a92be9077b221b0"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3404,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "29b1bc1b4b22f0c2578570167e46d22c429e95df619b312158702e2591b656e1"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3431,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "d26de442a72572f6073bd0389e9eee58c1d94e2fab0e18e45b64f71289096c5e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3445,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "62b989d2011932a73ac150ec0adce83b3588d7c0bd0787e5feb2ef8a736dab1a"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3496,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "238f989053902a2ec241022ccd45e6e3a4b44095ee4d2e358fad661bfede2a70"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3562,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "5601ccf6f21a150a5ffb23023629f50f9190a8eec7ccd69d78028558c8620242"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3564,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "b16418fc38ade85e7e5b3183e229d3fd007397d70e870bceafc81dddf9dc6a52"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle",
+      "Asset": "CAB-e13e7450f5556085493cb755c71ebb5e",
+      "Component": 1974,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "d1cdae9c91e3e78cd6b66907132cf1937cc93f606df42e54a470d14a6a00fc74"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle",
+      "Asset": "CAB-e13e7450f5556085493cb755c71ebb5e",
+      "Component": 1975,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "09ddfa1686b6c5dba572ccd17dc509bcf80000888137bd1d24a69451ae804cad"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle",
+      "Asset": "CAB-e13e7450f5556085493cb755c71ebb5e",
+      "Component": 1976,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "3ffc45eb08325c532a8707a762db03eca3db409e753467d74b56660aa3db469f"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle",
+      "Asset": "CAB-e13e7450f5556085493cb755c71ebb5e",
+      "Component": 1977,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "be452b2db8ec08ca54bbd94d3ce9a8b39f9ace20fe8683fc813141d70b2ef5a6"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle",
+      "Asset": "CAB-e13e7450f5556085493cb755c71ebb5e",
+      "Component": 2061,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "3d47076afe15f6cf161188fd57c61d0c33edd59099265942a4a4a457dd1fc48e"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle",
+      "Asset": "CAB-e13e7450f5556085493cb755c71ebb5e",
+      "Component": 2062,
+      "Class": "SimpleHealth",
+      "StructureSHA256": "bc4df7e2c4ba5d71f5bad8ed4fd3b7d90d6f474b12679c649dd0c9c96161e479"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley_sewer.unity.bundle",
+      "Asset": "CAB-110c85f31d78e7daded7c13d41bf9d42",
+      "Component": 2307,
+      "Class": "Interactable",
+      "StructureSHA256": "d4495001852642f80990175116d875453ca5c00c1101ae7df95549620077aea8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_sewer.unity.bundle",
+      "Asset": "CAB-b3d3e0bbfc4d40347c93abb1fc933075",
+      "Component": 3316,
+      "Class": "ColdStartup",
+      "StructureSHA256": "05f64445f360dd16db4ba953f233103a8ba368bfe43289c37e1067b49dde8772"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_sewer_save.unity.bundle",
+      "Asset": "CAB-b83bca69804477b673614864a33f05d0",
+      "Component": 827,
+      "Class": "CircuitManager",
+      "StructureSHA256": "612fc21c59820defd0c45d85897c15ce0cb851169656d0ba2c91e726886480ed"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_sewer_save.unity.bundle",
+      "Asset": "CAB-b83bca69804477b673614864a33f05d0",
+      "Component": 857,
+      "Class": "ColdStartup",
+      "StructureSHA256": "ab175baa53b98de2b680d8ed8be63ed8ec205eb5e4f362cf6cb8f20489b89ba3"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_silver_road_sewer.unity.bundle",
+      "Asset": "CAB-864c502739ed0b29b488acc4a00790d8",
+      "Component": 1144,
+      "Class": "Interactable",
+      "StructureSHA256": "e4fdaf2a834eb9193a3c18eaa481171b502502fba16e6755be0616a69f565e80"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_nightmare_nightmare_studio_sewer.unity.bundle",
+      "Asset": "CAB-9debda7bfce4a7ed2cbc35f8833504d3",
+      "Component": 1685,
+      "Class": "Interactable",
+      "StructureSHA256": "eb2a31567caa9403b9d637f5bff001437840b3402db71aec5894850c4bbd74a8"
+    },
+    {
+      "Bundle": "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle",
+      "Asset": "CAB-e13e7450f5556085493cb755c71ebb5e",
+      "Component": 2039,
+      "Class": "Interactable",
+      "StructureSHA256": "0c3efd337cfb2130c8225e73ed8b71ca31dd9413be5c6b259cca68e99c95ad81"
+    },
+    {
+      "Bundle": "scriptableobjects-logic_assets_all.bundle",
+      "Asset": "CAB-fbd4fc42781a92691bc3e24ab539fc3c",
+      "Component": -7227436873467699966,
+      "Class": "ProgressionVariable",
+      "StructureSHA256": "37acd65ba8f5d7bf4e7959a82962ffc3fce65d15736b9a2f492d9f0b7e535274"
+    },
+    {
+      "Bundle": "scriptableobjects-logic_assets_all.bundle",
+      "Asset": "CAB-fbd4fc42781a92691bc3e24ab539fc3c",
+      "Component": -2364795950423929801,
+      "Class": "ProgressionVariable",
+      "StructureSHA256": "8ca624a3764f22576894dd79561f8065f9b4060cc4ae23b688d09b85c780101b"
+    },
+    {
+      "Bundle": "scriptableobjects-logic_assets_all.bundle",
+      "Asset": "CAB-fbd4fc42781a92691bc3e24ab539fc3c",
+      "Component": 262863863030590093,
+      "Class": "ProgressionVariable",
+      "StructureSHA256": "c6a242a2df39340fa9a57b41ab617f65a368bca08d34101f961ade70bca4a325"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": -3013710136119483523,
+      "Class": "LoreEntry",
+      "StructureSHA256": "c4d55890c2d38611740fb80e38ab94bf74d743f75a205045551845e23140f160"
+    },
+    {
+      "Bundle": "scriptableobjects-static_assets_all.bundle",
+      "Asset": "CAB-00e88c499032fd9202491310280fbe15",
+      "Component": 5680314200464439571,
+      "Class": "ArtifactItemDefinition",
+      "StructureSHA256": "6c6cada2584ee62c7561393504d239d078abebb7c25eb828dd14c540c545c487"
+    },
+    {
+      "Bundle": "scenes-minigame_scenes_assets_scenes_minigames_minigame_pipe_valve.unity.bundle",
+      "Asset": "CAB-d975bad796517002be836f654f0833dd",
+      "Component": 274,
+      "Class": "Interactable",
+      "StructureSHA256": "7727aae2f1903235da9722226e7a3c53c820624fc1f5107ba3f7e6c133d95098"
+    },
+    {
+      "Bundle": "scenes-minigame_scenes_assets_scenes_minigames_minigame_pipe_valve.unity.bundle",
+      "Asset": "CAB-d975bad796517002be836f654f0833dd",
+      "Component": 277,
+      "Class": "PlayMakerFSM",
+      "StructureSHA256": "26e48b205bc73fb6e34373e1034d115216d3e9a45e10fb1546a4c0e39e84d470"
+    },
+    {
+      "Bundle": "scenes-minigame_scenes_assets_scenes_minigames_minigame_pipe_valve.unity.bundle",
+      "Asset": "CAB-d975bad796517002be836f654f0833dd",
+      "Component": 380,
+      "Class": "MinigameScene",
+      "StructureSHA256": "9e1f0b97eefdf6a94ba575c21ccf2ff3ff5477c66ec4ffa6c2acdbe571c11ca4"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -865012239652458577,
+      "Class": "GameObject",
+      "StructureSHA256": "955863cbbc735d8c298529145a9c983d671ce90f7cba6c21f6cd5e5be2c9b747"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -4619021668791717969,
+      "Class": "Transform",
+      "StructureSHA256": "94ac771c117e44a726161fa98282fb2a29674ff785bd259a2036a379d8be258d"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -8630844751075381329,
+      "Class": "GameObject",
+      "StructureSHA256": "0febec1fa536e8959546a5b2bead152e86e2e53c47c7b47acce11992f3f8bfcb"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 1143805500571873199,
+      "Class": "Transform",
+      "StructureSHA256": "397790e11bfe2e225c4cfb45defdd5c0e73dd40ccfa7741519daf14a276b37a7"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 1824422818700947375,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "c3839bcf3861401e743e22353133f16c9c759b5ed1b73069b59a3288f670a509"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 4458014798081650607,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "14334810e4ce05337bad1eb5060b08a66033e65fc5783e04082104e7fec28c5e"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 5599494388916580271,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "7d37d01510ac1767b19526662dde4352f057d8ef1b83886dc1761599580b1d5d"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -5504089956284076113,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "432d7e5ad59eee93ad1ad46ae1caf8ff0165ec2f3454092e6ccd00a2fc16119c"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 735444470141317039,
+      "Class": "ParticlesCharacterCollisionLayer",
+      "StructureSHA256": "b11668a96d041f32988cf1a045266f8bc15ad2da80cf9e1cf869c626d0d0dc7a"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 2898441561648820143,
+      "Class": "ParticlesCollisionAudioEvent",
+      "StructureSHA256": "40b095e50976fb9d8b418fb7506b1d775477e5187d6693d1289602aaebffef28"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -8684393984842258954,
+      "Class": "GameObject",
+      "StructureSHA256": "cd038825a948525887d1812b923dec0a42452efec9bd338fae64b627970ac7e2"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -4175571815744592394,
+      "Class": "Transform",
+      "StructureSHA256": "1c8da5890e092f60623641edcaac216165d34bc1a01918d32897b9dbd6976fc9"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -6124981785610017290,
+      "Class": "GameObject",
+      "StructureSHA256": "fc2ac46a4a404533cd6bf36a3d0506e5a9093bf05005a3860f5cda5c4f3d579f"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -157527788002793994,
+      "Class": "Transform",
+      "StructureSHA256": "e892c4bc778b2fdd33b7c538f7f1beb0fd6a10fbe22abdc1b222c2038b7a0ccb"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -3508274349836261898,
+      "Class": "StudioEventEmitter",
+      "StructureSHA256": "058dfaf8d0da666d1ecd5358affdb1de169d650d04ffc328d1b2f78a102fbf26"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -4977223570399681034,
+      "Class": "GameObject",
+      "StructureSHA256": "5013bfc140fe4f2b63e54f3d57c480824d6cac50a1e50e6bf9e93f79c84b9c29"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -7324600011670673930,
+      "Class": "Transform",
+      "StructureSHA256": "144d7fc5560b90b1cea2e9a38ac9523cad0c4894810ec86f30a070b5634bac07"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -8688988555934161418,
+      "Class": "GameObject",
+      "StructureSHA256": "763ea8f5bfda4e87ef7cdfbfd9f0d3e40fa68b0a395efa78b0f519df2e600902"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 7651807804560647670,
+      "Class": "Transform",
+      "StructureSHA256": "8928ab6c3a98cf12258ed6280b0c82d2a9783137e2c8efdb2e9aa5c309ef1721"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 899197468513543670,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "1c6f839a0f5bc1241e14a7487b6d28d07a14039f7391f06b8941069d6bf5bbe4"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -5635009833013008906,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "04655d7ae2e28d1520b55fe4293f31a2eb878c5768441b4c0ef0eb25a76d0ed6"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 8216620448534570486,
+      "Class": "GameObject",
+      "StructureSHA256": "ff0cb42d57d1836bb3c16d4cd59aaaf406b8125bbaf1aab2d4c227a2ef8734e2"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 6184011741260621302,
+      "Class": "Transform",
+      "StructureSHA256": "1e76c940ad268354bb67e55ce2d8709cd06effdf40d5027249d55a4965e113c1"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -6037643154143894026,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "50537baf11555cf833024ab1bb51171f187b97f277018d6abd512547e97d0d38"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 1776238947097585142,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "03c4b647087feed1784ad1cd7ec5ad66c68ebfb9bb6ed4ab26ab5498ef82e4ba"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 3246924628362470902,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "282c7f7e99ab557a859b123a3034e1df7345a103d8bf1318c3da7d9fd36fee4d"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -3077425683956095498,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "1be9389246332213a319e2d9855bc51e58a5f7bbd0be740cbd8e63f51bc919d0"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -3607722948392442378,
+      "Class": "ParticlesCharacterCollisionLayer",
+      "StructureSHA256": "c68c1577d0ced13b9054e90ca45e7cf040eab722a9cf280735cd0abea952d75d"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -7130820648408966532,
+      "Class": "GameObject",
+      "StructureSHA256": "ad37da23fe7d1980822c0d2d7b8e63dcea3263991b2b3cf289c90a7c4c72fd4b"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -7627458321612137860,
+      "Class": "Transform",
+      "StructureSHA256": "515523cef4519b662187bc9b4bb67258da988501cd7c734b15855742b216b298"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 6371358543242402428,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "862d9f229054322e0284df1640184078599ce474d3bc2a3dd70f1a7451ff4034"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -740596577705518468,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "38237bad6b25da80d6307d0f71f086f5d01bb492080dcca858e8ec61f15ea3d0"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 8189309173066985617,
+      "Class": "GameObject",
+      "StructureSHA256": "ca88445d425b70b8e0c27a1c96248f4cbc0e6d01103cd3b7520f618f57b7f300"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 4438920823609782417,
+      "Class": "Transform",
+      "StructureSHA256": "fc6ac2b79b488457330e3d9d217bcd63eb494d74311cee577c365a1af1d1e513"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 1130982275993989265,
+      "Class": "GameObject",
+      "StructureSHA256": "d22847eaa21dbaf69b9c00aa85d6ba63dfe7300d7a0b8ed194baa75cc89e5509"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -6841041166789021551,
+      "Class": "Transform",
+      "StructureSHA256": "8a4fbf3f4028573853c32f875e3e3c2666eb505d5324b29d2dcae1bcbd7aa446"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 4239921917712887953,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "b36f2beec771f3c8a58f5fb1d44696f32ba45055638649714804789eb4eff7aa"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 5987686096856117393,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "e7854220594a3627b1366f4dd5e6c510d51add7dfd2528ed1064ea74ae6b45a8"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 7879986902249336977,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "352e0126b63d749b2a3ccacb0f6b0cbeac1d5a51c36d920ca29c88764002428d"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -5822207097740824431,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "6f41063ea905e1a23c695d78d0dc28ac05fa3a3205fdc8eea7421ea19189628f"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -4605927918438323382,
+      "Class": "GameObject",
+      "StructureSHA256": "da6d887e222bb621f00c2750f43e73c986d7a68fff6c8917af032111a2bff8bd"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 3379283816835902282,
+      "Class": "Transform",
+      "StructureSHA256": "99ec4b05a05d2266986e80f75ae7f5e92f07bdbf40f993376fc30faf4a893ba7"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -6697202231074493622,
+      "Class": "GameObject",
+      "StructureSHA256": "cb6f98b79b1ed0ef2df100e3d167a6767282a3a9c1ea70a342bd13b907016024"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 1172922125236693834,
+      "Class": "Transform",
+      "StructureSHA256": "d53fbbafd4e6deacce78cf0a8be9c6a621d59403b9b4ef02c9b511c8ec8fac39"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 7971599413318708042,
+      "Class": "Light",
+      "StructureSHA256": "3ec74bbc488bfc1d6c495f911308b6b2cd5bee6e7ce31933b342175935ff5b39"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -585209351985108150,
+      "Class": "UniversalAdditionalLightData",
+      "StructureSHA256": "244cf6ecdae6df6e3de969bbc77bcfa50987369d2b5f91fcb94a10437f3f2faa"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -1768652902747935926,
+      "Class": "DSOEffectDisableAfterTime",
+      "StructureSHA256": "b9aa81a19a31a2051a166ae1710cf28df3960a97612dfb42c01f6854f992a9f4"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 4271319226328410954,
+      "Class": "LightShadowsQualityListener",
+      "StructureSHA256": "b1899c0a23e85d559dd730415b49b462de9e21f3f05c736c7fb5bc5bf2b5d51a"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -3159602058103952566,
+      "Class": "GameObject",
+      "StructureSHA256": "99857d33f91161752588ab376f851cdb53b20e35354821148576d89bdcb58801"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -1191967617770067126,
+      "Class": "Transform",
+      "StructureSHA256": "25a48c727f235d4cfbc44eb7eb5092d6c3a8e18f7783e9aa3b220880e945f137"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -5699789744402470070,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "e1ecafe1449d128b2583c7e1638510180044e6708087951b1304b7d82520ff86"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 339312734103071562,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "7814f4a419916a0f14e01c05a1fa4d0f5cade5e389e04bded7fe55c2ca9b31ec"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 140303973381040970,
+      "Class": "GameObject",
+      "StructureSHA256": "76b52e6163cae19a15dd383852366e2f1e494fb99a4cc050af93a41ef6dc05ae"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -2109556901229892790,
+      "Class": "Transform",
+      "StructureSHA256": "5f5706c9568818dd3b94d2cc9ba6c6d86b9c570334eb2d73c27c9f4455c7af44"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 7398835445643406154,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "d3994fbd167079a4b705277ac8ed3ffb5e64f6186f996ad8ae85bbe5e003c694"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -6394282040783672502,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "6a4b3a5aba55e2a062833b545e862e4d9558a1ee4cf4b63adc9a9092120ed663"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -6888446878133064886,
+      "Class": "GameObject",
+      "StructureSHA256": "b03e9cf0fb5f5dab217b5cd02823c88d68dbf19b85a62efc5ce98c9c0350b70f"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 4002040958942112586,
+      "Class": "Transform",
+      "StructureSHA256": "66817306ee2428049d01d8aba366ae5a6020e0df404467714a3e6fff4dc4322a"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 4970157124231359306,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "78c0af1ab67dae3e04655d208eac4d66c6774f2477cd0d6d5a028a72e5d951b7"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -4093181007851164854,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "348aaf0df3ecfcbab418a5798426295107b095374d5c14bea45dba255a640969"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 718127326212320074,
+      "Class": "GameObject",
+      "StructureSHA256": "25765ecd0b8dcff30875337838e3025fac5fae9739a8ba98a9ce40f20a52ca58"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 420098155016874826,
+      "Class": "Transform",
+      "StructureSHA256": "2e0db645b9364f773b877bc71818f2efccf364a304cfb586138a1e418ffcb40e"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -2069205156462728374,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "9db5faa9d05d0618d4c7311edf746d1ca12562475c1512a3d004cff38bfc44c4"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 1055402413004352330,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "58907bcf3a5e5dca7ef2a8186ebb1062f55b607d1a03fb418e512e9887cb3b83"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -7619633466851398838,
+      "Class": "GameObject",
+      "StructureSHA256": "8fbf98a65965345344b17efeb45ee6c690c31eb37976cb8e7eefe81b84dae15a"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 944483949829548874,
+      "Class": "Transform",
+      "StructureSHA256": "56bdb561e467646e9f6fc2fc063f3eea37db6d6b527b1154208c223da39eed1f"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 7766370868940761930,
+      "Class": "Light",
+      "StructureSHA256": "c48e662d11f8b6e69faa16fa1cc593b7600dff4541b2a3b1a3adfa185f636456"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 7485622672176180042,
+      "Class": "UniversalAdditionalLightData",
+      "StructureSHA256": "fdfeb098c047e46d626973b52e5df68b3e6b0622456255d00f7a6f2eb95bb2b5"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 7423924839239510858,
+      "Class": "EffectFlicker",
+      "StructureSHA256": "b4b02e513c8661a6891d94a571de02dac6d30ac1a8ff447a1bc0a938e1543a4d"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": -7963502995631838390,
+      "Class": "DSOEffectDisableAfterTime",
+      "StructureSHA256": "59cf8b06971f46d7544c0a674d9d076057e81035c23a416bce432b5605ac5bdb"
+    },
+    {
+      "Bundle": "effects_assets_all.bundle",
+      "Asset": "CAB-d6da843aa526744a9279a3f368e1a47a",
+      "Component": 7705968907064568650,
+      "Class": "LightShadowsQualityListener",
+      "StructureSHA256": "792112ab48f06704cfb7e132939ff087ea908031b15cbf59fdeb4439569487fe"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 2641020040738240671,
+      "Class": "GameObject",
+      "StructureSHA256": "2be6e041f0c478dc2cea2db8bec128bcf5e99361869f0a011882dcf5bfc2c74b"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -2724924102439667553,
+      "Class": "Transform",
+      "StructureSHA256": "3548c068184e19ca1713d020700744e8e86e8abdc70fb54783481bb04b58c6fd"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 7740884806788380831,
+      "Class": "GameObject",
+      "StructureSHA256": "09d098baccd6d7f625c5d685d1dd957179afe886e2b6e9bf5b5e67914482718e"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -8784778599991084897,
+      "Class": "Transform",
+      "StructureSHA256": "2f378adbdeda9b2a60cd702f179aa1a29eb9b02d9c0ca3358e36657d6117606c"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 4556386834642106527,
+      "Class": "StudioEventEmitter",
+      "StructureSHA256": "042dc8ee89c07c989b51b5e1a2f3a657c8dd1da2cadba94b8a02f6aba0ec07ce"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -6017643348062766945,
+      "Class": "GameObject",
+      "StructureSHA256": "f05660bd0fe103719a126acfc81ad435dac226ef415242e64e69a79ebf16df47"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 7949492580310251679,
+      "Class": "Transform",
+      "StructureSHA256": "36a20f7fc906fc5a4eb58c5e54d57d4230805777fda8008b646f4bb004f5d322"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 2298330561932753055,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "d8f63bc99674e2dc224cf65943ae40f601fb6b9bc0f0a8a9a0f32123cbd397d1"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -893602270284679009,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "d6bb1491d210c7150314897f593ace4b74847e8fdca54ead285362c8f9515ea2"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 1821637702150977695,
+      "Class": "GameObject",
+      "StructureSHA256": "b50cf3f49a0eacc8ada85292099e2f19a86ac63474e209ee547a91006d61322e"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -235549895120455521,
+      "Class": "Transform",
+      "StructureSHA256": "bd69e6d3e3ac309fdc32d6c4ad1ab4b9332fa7633f2211df071c3e00a3bde2e4"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 2913485022128896159,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "3e9727e923a7be5da14d23dc862dd195cff5ce56e10217116bc8eab441df6fd7"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -282583163778303841,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "681cfab92fb121a81d349a26e17eab381f9aaa932e4d5903d6f0e86242a66e61"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -7142971173737400161,
+      "Class": "GameObject",
+      "StructureSHA256": "111a7608aba2ae0ed463de5efe846831c28aeeba8d202dc5f035dd36b9a8302e"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -8860431754683025249,
+      "Class": "Transform",
+      "StructureSHA256": "8e90e037bb7feba3bddfda4361ea83a65f2502e4734a8f382f919b7d864dff44"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -2144663934339057505,
+      "Class": "GameObject",
+      "StructureSHA256": "623c700d0dc6c956eb15d175bcaf9160714dac10a07e6d464bdbbe8b283a4e5d"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -4704807124110542689,
+      "Class": "Transform",
+      "StructureSHA256": "2f1f63dc393b614210f6e4c892a0e6ab32c54092be952241f17edb515013a863"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 8106252251393882271,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "04e2e3cadb3777dc43e58ca68da104308620357179bf04039f5e8c17d253d12d"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -6885240077265209185,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "0fe83101117b48cac019dfacdfcd003b87052e8c0c68da92e04b3d565266977b"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 2879202174945851551,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "6b0c726b29c5a86a296f190009cfe227b8575e049797b101acaff6289f7cac2e"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 7351552303278717087,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "aea108ff0595894b719e1dce0935c3ef23f2d36c45ed73383b512a5db8352078"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 540834052307941535,
+      "Class": "ParticlesCharacterCollisionLayer",
+      "StructureSHA256": "05b9a7c5a4234bc95836d0d9a2123b9c0be0635ebf5db4bc0a8428753ec93056"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 3815521246104975519,
+      "Class": "ParticleSystemRenderer",
+      "StructureSHA256": "631553a120604519ed37698d713a111ca958ba20b10144936a55cc25050efe85"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": -773199651328362337,
+      "Class": "ParticleSystem",
+      "StructureSHA256": "be3f90c07b7bb824dd8b5af8e192435f1652c4cf029231fc1d6c343e2dadae3d"
+    },
+    {
+      "Bundle": "environment-exteriorb_assets_all.bundle",
+      "Asset": "CAB-80cf544d560739c1f49a85f8b511475e",
+      "Component": 1248108296846112927,
+      "Class": "ParticlesCharacterCollisionLayer",
+      "StructureSHA256": "c6902d426c719f4f75f6f24f921591612e5115afb001bfeadfeeddde741dd932"
+    }
+  ],
+  "Patches": {
+    "Sources": [
+      {
+        "Id": "Apartment_Basement_Laundry_Back/228/Lore/-1",
+        "ExpectedBeforeSHA256": "d428897991a5f803c3c8d1d8f01e3c4b7ee71da5fe9c0fa20d0318a10bbf580c",
+        "Template": {
+          "Id": "Apartment_Basement_Laundry_Back/228/Lore/-1",
+          "Scene": "Apartment_Basement_Laundry_Back",
+          "Kind": "Lore",
+          "Keys": [],
+          "Icons": [],
+          "CompletionId": "",
+          "Gates": [],
+          "ActivationUnknown": false,
+          "ActivationReasons": [],
+          "Repeatable": false,
+          "GuaranteedLoot": false,
+          "RegionCertain": true,
+          "Ownership": "InsideBounds",
+          "Exclusion": "",
+          "Audit": [],
+          "RewardKeys": [],
+          "Access": null,
+          "NativeRemainder": false,
+          "Loot": null,
+          "InitialPositive": true,
+          "Name": "Pickup_Lore_Book",
+          "UnwiredVisual": false,
+          "NoCollectibleDefinition": false,
+          "NativeExact": false,
+          "StateStore": "",
+          "AcquisitionVerified": true,
+          "InspectionProxy": false,
+          "InspectionAudited": false,
+          "IconCompletionTrusted": false,
+          "Obligation": {
+            "Version": 1,
+            "OwnershipMethod": "InsideBounds",
+            "OwnershipReliable": true,
+            "Acquisition": "Collider2D",
+            "RewardLifetime": "Finite",
+            "HostRepeatable": false,
+            "LifecycleCertain": true,
+            "ApplicabilityGates": [],
+            "AccessConditions": [],
+            "Proof": [
+              "actual scene CAB-1d6942ed676df91a825bb35283c7495a/228; serialized component audit v1",
+              "enabled layer11 Collider2D on actual interaction host",
+              "pickup command from interactable 1474",
+              "RC-2.0.3: exact asset GUID inventory ownership only; positive local remainder and alias/type conflict checks retain priority"
+            ],
+            "StructureSignature": "363fe21a6276ee412a2751cf3eb3a477404b8a0447ff0a24099369d600a1d21f",
+            "ResourceFiles": {
+              "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+              "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
+              "scenes-levels_scenes_assets_scenes_levels_apartment_apartment_basement_laundry_back.unity.bundle": "9146ad181c0f87fbf2f09ae82a821d1aa57bcf619783ff38dde3b69fb33622ad"
+            }
+          },
+          "OwnedReward": {
+            "Version": 1,
+            "Kind": "Lore",
+            "AssetGUID": "7eb9671d322468b40b7a3c3639c90f92"
+          }
+        }
+      },
+      {
+        "Id": "Downtown_Clinic_Basement/369/Item/-1",
+        "ExpectedBeforeSHA256": "7f67a788cf9ce320e1e0c571891a345693d14ddb35f027c1253fcad665aa9541",
+        "Template": {
+          "Id": "Downtown_Clinic_Basement/369/Item/-1",
+          "Scene": "Downtown_Clinic_Basement",
+          "Kind": "Item",
+          "Keys": [
+            "fd2ed8a9-8680-4034-995f-2f2fcbdae5e4:ItemPickup"
+          ],
+          "Icons": [
+            "69ce0fd4-29db-46ab-a817-a2ef26ce01a2"
+          ],
+          "CompletionId": "fd2ed8a9-8680-4034-995f-2f2fcbdae5e4",
+          "Gates": [
+            {
+              "Kind": "IntegerActivation",
+              "Key": "PV_NPC_Cat",
+              "Threshold": 2,
+              "Comparison": 2,
+              "Expected": true,
+              "TrueActive": true,
+              "FalseActive": false,
+              "ScopeComplete": true,
+              "Controller": 230
+            }
+          ],
+          "ActivationUnknown": false,
+          "ActivationReasons": [
+            "event/FSM activation"
+          ],
+          "Repeatable": false,
+          "GuaranteedLoot": false,
+          "RegionCertain": true,
+          "Ownership": "BakedAOM",
+          "Exclusion": "",
+          "Audit": [],
+          "RewardKeys": [],
+          "Access": null,
+          "NativeRemainder": false,
+          "Loot": null,
+          "InitialPositive": true,
+          "Name": "Item_Artifact_EnableDodgeRoll_Cat_Collar",
+          "UnwiredVisual": false,
+          "NoCollectibleDefinition": false,
+          "NativeExact": true,
+          "StateStore": "CAB-fbd4fc42781a92691bc3e24ab539fc3c:1684507555500786701",
+          "AcquisitionVerified": true,
+          "InspectionProxy": false,
+          "InspectionAudited": false,
+          "IconCompletionTrusted": true,
+          "Obligation": {
+            "Version": 1,
+            "OwnershipMethod": "BakedAOM",
+            "OwnershipReliable": true,
+            "Acquisition": "EventPickup",
+            "RewardLifetime": "Finite",
+            "HostRepeatable": false,
+            "LifecycleCertain": true,
+            "ApplicabilityGates": [
+              {
+                "Kind": "IntegerActivation",
+                "Key": "PV_NPC_Cat",
+                "Threshold": 2,
+                "Comparison": 2,
+                "Expected": true,
+                "TrueActive": true,
+                "FalseActive": false,
+                "ScopeComplete": true,
+                "Controller": 230
+              },
+              {
+                "Kind": "IntegerActivation",
+                "Key": "PV_NPC_Jade",
+                "Threshold": 2,
+                "Comparison": 2,
+                "Expected": true,
+                "TrueActive": true,
+                "FalseActive": false,
+                "ScopeComplete": true,
+                "Controller": 145
+              }
+            ],
+            "AccessConditions": [
+              {
+                "Kind": "PersistentFlag",
+                "Key": "1c7c40e6-2b99-4dfd-9251-60bf30631d8a:PersistentSceneTriggerEvents",
+                "Expected": true
+              }
+            ],
+            "Proof": [
+              "actual scene CAB-0a1b8b99d93c4946b3c9ca539be498cc/369; serialized component audit v1",
+              "Audited 2.0.2: audited omitted ancestor Jade>=2 applicability; retain true-branch LifecycleCertain=false and disabled collider protection",
+              "RC-2.0.3-002: Interactable1452 -> FSM1358 Done -> PSE1523.SetState(true) -> Collider1137.enabled; reload From/Save; exact ItemPickup1458 and pickup interaction1485. Preserve both Cat/Jade>=2 gates.",
+              "RC-2.0.3: exact asset GUID inventory ownership only; positive local remainder and alias/type conflict checks retain priority"
+            ],
+            "StructureSignature": "22b020cb09569fea8c9d41a3adf73589150129ab22e1d80412ff7658ffac9626",
+            "ResourceFiles": {
+              "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle": "d56bfdaa431fc53a3d9fb51135864858f1e25bbb9b713356f77633eb8bbf2325",
+              "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+              "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
+              "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle": "edbc1328016ca117f684fe12511b887392efc21683e444210e76475b0224d16d"
+            }
+          },
+          "OwnedReward": {
+            "Version": 1,
+            "Kind": "Artifact",
+            "AssetGUID": "2beb856b17eebc14e95c0f93254cbf47"
+          }
+        }
+      },
+      {
+        "Id": "Downtown_Clinic_Interior/387/Item/-1",
+        "ExpectedBeforeSHA256": "c1aabb7ab1392bc2013151be1022bb0d93c628fae009afffc43f527bc3ef2f42",
+        "Template": {
+          "Id": "Downtown_Clinic_Interior/387/Item/-1",
+          "Scene": "Downtown_Clinic_Interior",
+          "Kind": "Item",
+          "Keys": [
+            "7930c35b-58ae-4043-8be5-377c4fe1e064:ItemPickup"
+          ],
+          "Icons": [
+            "4320c4b6-368d-4321-b2f9-d7edff190638"
+          ],
+          "CompletionId": "7930c35b-58ae-4043-8be5-377c4fe1e064",
+          "Gates": [],
+          "ActivationUnknown": false,
+          "ActivationReasons": [],
+          "Repeatable": false,
+          "GuaranteedLoot": false,
+          "RegionCertain": true,
+          "Ownership": "BakedAOM",
+          "Exclusion": "",
+          "Audit": [],
+          "RewardKeys": [],
+          "Access": null,
+          "NativeRemainder": true,
+          "Loot": null,
+          "InitialPositive": true,
+          "Name": "Item_Artifact_EnableDodgeRoll_Cat_Collar",
+          "UnwiredVisual": false,
+          "NoCollectibleDefinition": false,
+          "NativeExact": true,
+          "StateStore": "CAB-fbd4fc42781a92691bc3e24ab539fc3c:1684507555500786701",
+          "AcquisitionVerified": true,
+          "InspectionProxy": false,
+          "InspectionAudited": false,
+          "IconCompletionTrusted": true,
+          "Obligation": {
+            "Version": 1,
+            "OwnershipMethod": "BakedAOM",
+            "OwnershipReliable": true,
+            "Acquisition": "Collider2D",
+            "RewardLifetime": "Finite",
+            "HostRepeatable": false,
+            "LifecycleCertain": true,
+            "ApplicabilityGates": [],
+            "AccessConditions": [],
+            "Proof": [
+              "actual scene CAB-8253e9b4f9f74fa7c4624e2871af8960/387; serialized component audit v1",
+              "enabled layer11 Collider2D on actual interaction host",
+              "pickup command from interactable 1757",
+              "RC-2.0.3: exact asset GUID inventory ownership only; positive local remainder and alias/type conflict checks retain priority"
+            ],
+            "StructureSignature": "4f1e391d1e526d97fc562a537790cb0d38e42fb971192329081b6ffb498133b9",
+            "ResourceFiles": {
+              "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+              "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
+              "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_interior.unity.bundle": "edbc1328016ca117f684fe12511b887392efc21683e444210e76475b0224d16d",
+              "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_clinic_basement.unity.bundle": "d56bfdaa431fc53a3d9fb51135864858f1e25bbb9b713356f77633eb8bbf2325"
+            }
+          },
+          "OwnedReward": {
+            "Version": 1,
+            "Kind": "Artifact",
+            "AssetGUID": "2beb856b17eebc14e95c0f93254cbf47"
+          }
+        }
+      }
+    ],
+    "Objectives": [
+      {
+        "Id": "poi:Downtown_Market_St_Alley_Sewer:2463",
+        "ExpectedBeforeSHA256": "5b1de58ed3ad3ec7be53940850ea2bde0574659599d04bda73ccb7d62737200d",
+        "Template": {
+          "Id": "poi:Downtown_Market_St_Alley_Sewer:2463",
+          "Scene": "Downtown_Market_St_Alley_Sewer",
+          "Component": 2463,
+          "IconGUID": "d3d940f8-b87a-43fd-a010-62f9585cef65",
+          "SharedIcon": false,
+          "EvidenceVersion": 1,
+          "Strategy": "Independent",
+          "ExclusionReason": "",
+          "Discovery": {
+            "Kind": "IconDiscovered",
+            "Key": "d3d940f8-b87a-43fd-a010-62f9585cef65"
+          },
+          "Completion": {
+            "Kind": "Record",
+            "Key": "23bb8917-853d-4ba3-a76e-08338f9e2004:Interactable",
+            "Type": "Interactable/PersistentData",
+            "Field": "Value",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": false,
+            "AllowInitialized": true
+          },
+          "Applicability": [],
+          "Retirement": null,
+          "NativeMapAreaRefs": [
+            "MA_Downtown_Market_St_Alley_Sewer_Part_2_Path"
+          ],
+          "OperationAreaRefs": [
+            "MA_Downtown_Market_St_Alley_Sewer_Part_2_Path"
+          ],
+          "StateCarrierAreaRefs": [
+            "MA_Downtown_Market_St_Alley_Sewer_Part_2_Path"
+          ],
+          "AreaRefs": [
+            "MA_Downtown_Market_St_Alley_Sewer_Part_2_Path"
+          ],
+          "RefreshAreaRefs": [
+            "MA_Downtown_Market_St_Alley_Sewer_Part_2_Path"
+          ],
+          "SourceRefs": [],
+          "UnlockRefs": [],
+          "ResourceFiles": {
+            "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley_sewer.unity.bundle": "f81798098418759e91ec0668eb91d0a92903663836d0f7d44b9b5f58eaa4b377",
+            "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+            "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
+            "scenes-levels_scenes_assets_scenes_levels_nightmare_nightmare_studio_sewer.unity.bundle": "f771c66b5d7030cdf14cd99ae85a59ebeca36c077f77db838a62760788c7d50c",
+            "scenes-minigame_scenes_assets_scenes_minigames_minigame_pipe_valve.unity.bundle": "05e5787555dabf047daf524098bbdab986c842c5427d6ea2ee3c78aaceee89a5"
+          },
+          "StructureSignature": "cef217836cdf6dfcffbd62a18be118b17cfdaa6b9d4769b5dc89a90ae94e4f2d",
+          "Evidence": [
+            "Native component, scoped state and terminal event audited; native POI ownership",
+            "RC-2.0.3-001: exact non-replayable minigame completion plus scoped flow variable; no Cleared completion override",
+            "B has an independent Nightmare_Studio_Sewer false writer; open variables are not universally monotonic"
+          ],
+          "ScopedSuccess": {
+            "Version": 1,
+            "Variable": "PV_Sewer_Flow_B_Open",
+            "CommandKey": "Downtown_Market_St_Alley_Sewer:23bb8917-853d-4ba3-a76e-08338f9e2004:InteractableCommand:0",
+            "AllowVariableReset": true
+          }
+        }
+      },
+      {
+        "Id": "poi:Downtown_Silver_Road_Sewer:1204",
+        "ExpectedBeforeSHA256": "76b8194097992dd8648fd5b194568ee106be407ce9f3f56f0820cf37cde2ab00",
+        "Template": {
+          "Id": "poi:Downtown_Silver_Road_Sewer:1204",
+          "Scene": "Downtown_Silver_Road_Sewer",
+          "Component": 1204,
+          "IconGUID": "2fd8cd6f-0f36-42fc-a142-998f8cb6fd62",
+          "SharedIcon": false,
+          "EvidenceVersion": 1,
+          "Strategy": "Independent",
+          "ExclusionReason": "",
+          "Discovery": {
+            "Kind": "IconDiscovered",
+            "Key": "2fd8cd6f-0f36-42fc-a142-998f8cb6fd62"
+          },
+          "Completion": {
+            "Kind": "Record",
+            "Key": "1ea8208f-d2b0-4012-bd95-6b08297cfc56:Interactable",
+            "Type": "Interactable/PersistentData",
+            "Field": "Value",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": false,
+            "AllowInitialized": true
+          },
+          "Applicability": [],
+          "Retirement": null,
+          "NativeMapAreaRefs": [
+            "MA_Downtown_Silver_Road_Sewer_Part_3_Path"
+          ],
+          "OperationAreaRefs": [
+            "MA_Downtown_Silver_Road_Sewer_Part_3_Path"
+          ],
+          "StateCarrierAreaRefs": [
+            "MA_Downtown_Silver_Road_Sewer_Part_3_Path"
+          ],
+          "AreaRefs": [
+            "MA_Downtown_Silver_Road_Sewer_Part_3_Path"
+          ],
+          "RefreshAreaRefs": [
+            "MA_Downtown_Silver_Road_Sewer_Part_3_Path"
+          ],
+          "SourceRefs": [],
+          "UnlockRefs": [],
+          "ResourceFiles": {
+            "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_silver_road_sewer.unity.bundle": "b6509a019013739d7beb4a27fe3b55a52af491e9fff6aad354681638a9c491e1",
+            "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+            "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
+            "scenes-levels_scenes_assets_scenes_levels_nightmare_nightmare_studio_sewer.unity.bundle": "f771c66b5d7030cdf14cd99ae85a59ebeca36c077f77db838a62760788c7d50c",
+            "scenes-minigame_scenes_assets_scenes_minigames_minigame_pipe_valve.unity.bundle": "05e5787555dabf047daf524098bbdab986c842c5427d6ea2ee3c78aaceee89a5"
+          },
+          "StructureSignature": "1b1f5f61ab4fb000933097ddee51b60a1aba11808e8d2728472c2dd8d24a01d9",
+          "Evidence": [
+            "Native component, scoped state and terminal event audited; native POI ownership",
+            "RC-2.0.3-001: exact non-replayable minigame completion plus scoped flow variable; no Cleared completion override",
+            "B has an independent Nightmare_Studio_Sewer false writer; open variables are not universally monotonic"
+          ],
+          "ScopedSuccess": {
+            "Version": 1,
+            "Variable": "PV_Sewer_Flow_C_Open",
+            "CommandKey": "Downtown_Silver_Road_Sewer:1ea8208f-d2b0-4012-bd95-6b08297cfc56:InteractableCommand:0",
+            "AllowVariableReset": false
+          }
+        }
+      },
+      {
+        "Id": "poi:Park_Upper_Sewer:1983",
+        "ExpectedBeforeSHA256": "6e93013bf9fafe55aeb8e9d6b429cf0637cecf2c94c1196dadce6de888522fb3",
+        "Template": {
+          "Id": "poi:Park_Upper_Sewer:1983",
+          "Scene": "Park_Upper_Sewer",
+          "Component": 1983,
+          "IconGUID": "1b3b0fcc-c945-49d9-9369-707d07ba76c7",
+          "SharedIcon": false,
+          "EvidenceVersion": 1,
+          "Strategy": "Independent",
+          "ExclusionReason": "",
+          "Discovery": {
+            "Kind": "IconDiscovered",
+            "Key": "1b3b0fcc-c945-49d9-9369-707d07ba76c7"
+          },
+          "Completion": {
+            "Kind": "Record",
+            "Key": "fafd9c2c-ce1b-4dd7-a65f-da40096bad9a:Interactable",
+            "Type": "Interactable/PersistentData",
+            "Field": "Value",
+            "Operator": "Equal",
+            "Number": 0,
+            "MissingIsFalse": false,
+            "AllowInitialized": true
+          },
+          "Applicability": [],
+          "Retirement": null,
+          "NativeMapAreaRefs": [
+            "MA_Park_Upper_Sewer_Path"
+          ],
+          "OperationAreaRefs": [
+            "MA_Park_Upper_Sewer_Path"
+          ],
+          "StateCarrierAreaRefs": [
+            "MA_Park_Upper_Sewer_Path"
+          ],
+          "AreaRefs": [
+            "MA_Park_Upper_Sewer_Path"
+          ],
+          "RefreshAreaRefs": [
+            "MA_Park_Upper_Sewer_Path"
+          ],
+          "SourceRefs": [],
+          "UnlockRefs": [],
+          "ResourceFiles": {
+            "scenes-levels_scenes_assets_scenes_levels_park_park_upper_sewer.unity.bundle": "b59ef0f2e1439aac2d04f5cdbf468900a44079fde92b721002b9b99735cc14af",
+            "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+            "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
+            "scenes-levels_scenes_assets_scenes_levels_nightmare_nightmare_studio_sewer.unity.bundle": "f771c66b5d7030cdf14cd99ae85a59ebeca36c077f77db838a62760788c7d50c",
+            "scenes-minigame_scenes_assets_scenes_minigames_minigame_pipe_valve.unity.bundle": "05e5787555dabf047daf524098bbdab986c842c5427d6ea2ee3c78aaceee89a5"
+          },
+          "StructureSignature": "54bbdb8ba5eca5b1ecba51d1e05418548182b374cb4756141c8a945101da035c",
+          "Evidence": [
+            "Native component, scoped state and terminal event audited; native POI ownership",
+            "RC-2.0.3-001: exact non-replayable minigame completion plus scoped flow variable; no Cleared completion override",
+            "B has an independent Nightmare_Studio_Sewer false writer; open variables are not universally monotonic"
+          ],
+          "ScopedSuccess": {
+            "Version": 1,
+            "Variable": "PV_Sewer_Flow_A_Open",
+            "CommandKey": "Park_Upper_Sewer:fafd9c2c-ce1b-4dd7-a65f-da40096bad9a:InteractableCommand:0",
+            "AllowVariableReset": false
+          }
+        }
+      }
+    ]
+  },
+  "Assets": {
+    "b4dec0b210d08eb4dac82310f31ee0db": {
+      "Target": [
+        "CAB-80cf544d560739c1f49a85f8b511475e",
+        -865012239652458577
+      ],
+      "Resources": {
+        "environment-exteriorb_assets_all.bundle": "5d9c7f2516b863bc6b0e878304f9265d1991533cea301de423f75979d95d9221"
+      }
+    },
+    "1a47f81ff3249f64dac468197964cb14": {
+      "Target": [
+        "CAB-80cf544d560739c1f49a85f8b511475e",
+        -8684393984842258954
+      ],
+      "Resources": {
+        "environment-exteriorb_assets_all.bundle": "5d9c7f2516b863bc6b0e878304f9265d1991533cea301de423f75979d95d9221"
+      }
+    },
+    "504abd23240b8b649ae8b3d3c6c4fded": {
+      "Target": [
+        "CAB-d6da843aa526744a9279a3f368e1a47a",
+        -7130820648408966532
+      ],
+      "Resources": {
+        "effects_assets_all.bundle": "d29ea0fc53b9f64698cb3e88e88f97b36c0a7ac9ab153d88b1d1cf92984ff99a"
+      }
+    },
+    "d17fc2238201a164e9d179204b12823b": {
+      "Target": [
+        "CAB-d6da843aa526744a9279a3f368e1a47a",
+        8189309173066985617
+      ],
+      "Resources": {
+        "effects_assets_all.bundle": "d29ea0fc53b9f64698cb3e88e88f97b36c0a7ac9ab153d88b1d1cf92984ff99a"
+      }
+    },
+    "680a71465d4d14f4da92a9743b4eb79a": {
+      "Target": [
+        "CAB-d6da843aa526744a9279a3f368e1a47a",
+        -4605927918438323382
+      ],
+      "Resources": {
+        "effects_assets_all.bundle": "d29ea0fc53b9f64698cb3e88e88f97b36c0a7ac9ab153d88b1d1cf92984ff99a"
+      }
+    },
+    "4d27893d0580c6d4995c436979eefbe4": {
+      "Target": [
+        "CAB-80cf544d560739c1f49a85f8b511475e",
+        2641020040738240671
+      ],
+      "Resources": {
+        "environment-exteriorb_assets_all.bundle": "5d9c7f2516b863bc6b0e878304f9265d1991533cea301de423f75979d95d9221"
+      }
+    }
+  },
+  "Areas": [
+    "MA_Downtown_Market_St_Sewer_Part_1_Path",
+    "MA_Park_Upper_Sewer_Path"
+  ]
+}

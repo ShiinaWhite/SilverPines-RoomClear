@@ -36,9 +36,17 @@ public class Variable<T> {public string GUID="";public T Data=default!;}
 public class ProgressionVariable {public string Id="";public bool Value;public string GetPersistentID()=>Id;}
 public class ProgressionVariableInt {public string Id="";public int Value;public string GetPersistentID()=>Id;}
 public class CountingList<T>:List<T> {static int serial;public IntPtr Pointer=new(++serial);public int EntryReads;public new T this[int i]{get{EntryReads++;return base[i];}set=>base[i]=value;}}
-public class SaveData {public IntPtr Pointer=new(1);public int m_gameUnlocksEnabled;public CountingList<PersistentDataObject>m_dataEntries=new();public List<Variable<bool>>m_boolVariables=new();public List<Variable<int>>m_intVariables=new();}
+public class NativeIdentity {static int serial=10000;public IntPtr Pointer=new(++serial);}
+public class AssetReference {public string AssetGUID="";}
+public class CollectedLoreInstance {public AssetReference? LoreEntryAssetReference=new();}
+public class ArtifactItemInstance {public AssetReference? m_itemDefinitionAssetReference=new();}
+public class PersistentDataLoreInventory:NativeIdentity {public CountingList<CollectedLoreInstance>? m_lore=new();}
+public class PersistentDataMainInventory:NativeIdentity {public CountingList<ArtifactItemInstance>? m_artifactItems=new();}
+public class LoreInventory:NativeIdentity {public CountingList<CollectedLoreInstance>? m_collectedLore=new();}
+public class PlayerMainInventory:NativeIdentity {public CountingList<ArtifactItemInstance>? ArtifactItems=new();}
+public class SaveData {public IntPtr Pointer=new(1);public PersistentDataLoreInventory? m_loreInventory=new();public PersistentDataMainInventory? m_characterInventory=new();public int m_gameUnlocksEnabled;public CountingList<PersistentDataObject>m_dataEntries=new();public List<Variable<bool>>m_boolVariables=new();public List<Variable<int>>m_intVariables=new();}
 public class Store {public SaveData? Data=new();public List<ProgressionVariable>m_persistentBoolVariables=new();public List<ProgressionVariableInt>m_persistentIntVariables=new();}
-public class GlobalReferences {public static GlobalReferences Instance=new();public Store DataStore=new();public MapDynamicData MapDynamicData=new();}
+public class GlobalReferences {public static GlobalReferences Instance=new();public Store DataStore=new();public MapDynamicData MapDynamicData=new();public LoreInventory LoreInventory=new();public PlayerMainInventory MainInventory=new();}
 public class GameDifficultyManager {public class Settings{public int Flags=141;}public static Settings CurrentDifficulty=new();}
 [Flags]public enum MapIconState {Discovered=1,Cleared=16}
 public class MapDynamicData {public class Visited {public bool m_hasVisited;}public Dictionary<string,Visited>m_mapAreaVisitedData=new();public Dictionary<string,MapIconState>m_mapIconStates=new();public bool ContainsId(string id)=>false;}

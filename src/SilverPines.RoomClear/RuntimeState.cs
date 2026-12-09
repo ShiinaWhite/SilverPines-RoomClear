@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 
 namespace RoomClear;
 
-internal sealed class RuntimeState : IWorldState
+internal sealed partial class RuntimeState : IWorldState
 {
     private readonly Dictionary<string, PersistentDataObject> entries = new(StringComparer.Ordinal);
     private readonly Dictionary<string, EntryState?> values = new(StringComparer.Ordinal);
@@ -63,7 +63,7 @@ internal sealed class RuntimeState : IWorldState
             list.Add(source);
         }
     }
-    internal void Invalidate() { dirty = true; renderDirty=true; nextSnapshotAttempt=0; }
+    internal void Invalidate() { ownershipSnapshots.Clear(); dirty = true; renderDirty=true; nextSnapshotAttempt=0; }
     internal void ResourcesChanged(IEnumerable<string> files,bool globalPrerequisiteChanged=false)
     {
         var affected=new HashSet<string>(StringComparer.Ordinal);
@@ -80,7 +80,7 @@ internal sealed class RuntimeState : IWorldState
     internal void StateKeyChanged(string key)
     {
         if(dirty || !dependencies.StateAreas.TryGetValue(key,out var areas)){Invalidate();return;}
-        values.Remove(key);permissions.Remove(key);completions.Remove(key);objectiveValues.Remove(key);
+        ownershipSnapshots.Clear();values.Remove(key);permissions.Remove(key);completions.Remove(key);objectiveValues.Remove(key);
         results.Invalidate(areas);Revision++;TintRenderer.MarkAreasDirty(areas);
     }
     internal void ObjectivesChanged()
@@ -113,7 +113,7 @@ internal sealed class RuntimeState : IWorldState
         objectiveValues.Clear();objectiveConflicts.Clear();objectiveVariableConflicts.Clear();objectiveRechecks=0;objectiveRecheckAt=0;
         completions.Clear();completionConflicts.Clear();coffeeRechecks=0;coffeeRecheckAt=0;
         entries.Clear(); values.Clear(); permissions.Clear(); permissionConflicts.Clear(); variables.Clear(); integers.Clear(); results.Clear(); live.Clear();
-        duplicateKeys.Clear();
+        duplicateKeys.Clear();ownershipSnapshots.Clear();
         permissionRecheck=false; permissionRecheckAt=0;
         mapData=null; dataPointer=IntPtr.Zero; entriesPointer=IntPtr.Zero;entryCount=0;DifficultyFlags=null; GameUnlocks=null; needsBinding=true; dirty=true; renderDirty=true; disabledRestored=false; nextSnapshotAttempt=0; Revision++;
     }
@@ -173,7 +173,7 @@ internal sealed class RuntimeState : IWorldState
         objectiveValues.Clear();objectiveConflicts.Clear();objectiveVariableConflicts.Clear();
         var refs=GlobalReferences.Instance;
         var store=refs?.DataStore;
-        if (store?.Data==null || refs?.MapDynamicData==null) { entries.Clear(); values.Clear(); permissions.Clear(); permissionConflicts.Clear(); completions.Clear();completionConflicts.Clear(); variables.Clear(); integers.Clear(); results.Clear(); mapData=null; return; }
+        if (store?.Data==null || refs?.MapDynamicData==null) { ForgetOwnership();entries.Clear(); values.Clear(); permissions.Clear(); permissionConflicts.Clear(); completions.Clear();completionConflicts.Clear(); variables.Clear(); integers.Clear(); results.Clear(); mapData=null; return; }
         var data=store.Data;
         if (dataPointer!=data.Pointer)
         {
@@ -233,7 +233,7 @@ internal sealed class RuntimeState : IWorldState
             results.Set(id,visited,result);
             if(Plugin.DebugLog.Value)Plugin.Logger.LogInfo($"RoomClear debug: status={result.Status}; reason={result.Reason}; revision={Revision}");
         }
-        if(result.Status!=RoomStatus.Original && !FileVerified(area.Bundle)) return new(RoomStatus.Original,"resource changed");
+        if(result.Status!=RoomStatus.Original && (!FileVerified(area.Bundle) || !FilesVerified(area.ResourceFiles.Keys))) return new(RoomStatus.Original,"resource changed");
         return result;
     }
     private bool FilesVerified(IEnumerable<string> files)
@@ -360,6 +360,7 @@ internal sealed class RuntimeState : IWorldState
         objectiveValues[key]=value;return value;
     }
     public bool? ObjectiveVariable(string key)=>objectiveVariableConflicts.Contains(key)?null:Variable(key);
+    public bool ObjectiveVariableConflicting(string key)=>objectiveVariableConflicts.Contains(key);
     private static NativeObjectiveState DecodeObjective(PersistentDataObject entry)
     {
         var d=entry.Data;

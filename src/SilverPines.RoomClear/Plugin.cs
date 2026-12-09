@@ -15,7 +15,7 @@ namespace RoomClear;
 [BepInPlugin(Id, "SilverPines RoomClear", Version)]
 public sealed class Plugin : BasePlugin
 {
-    public const string Id = "silverpines.roomclear", Version = "2.0.2";
+    public const string Id = "silverpines.roomclear", Version = "2.0.3";
     internal static Plugin? Instance;
     internal static ManualLogSource Logger = null!;
     internal static ConfigEntry<bool> Enabled = null!, DebugLog = null!, IncludePermanentAccessUnlocks = null!, IncludeSpecialExplorationObjectives = null!;
@@ -78,7 +78,7 @@ public sealed class Plugin : BasePlugin
             using var gzip = new GZipStream(input, CompressionMode.Decompress);
             Catalog = JsonSerializer.Deserialize<Catalog>(gzip) ?? throw new InvalidDataException("Empty catalog");
             if(!PermissionCatalog.IsValid(Catalog)) throw new InvalidDataException("Invalid or incomplete permission catalog");
-            if (Catalog.Format != 9 || !HashMatches(Path.Combine(GameRoot,"GameAssembly.dll"),Catalog.GameAssemblyHash) ||
+            if (Catalog.Format != 10 || !HashMatches(Path.Combine(GameRoot,"GameAssembly.dll"),Catalog.GameAssemblyHash) ||
                 !HashMatches(Path.Combine(GameRoot,"Carpenter_Data","il2cpp_data","Metadata","global-metadata.dat"),Catalog.MetadataHash) ||
                 !HashMatches(Path.Combine(GameRoot,"Carpenter_Data","StreamingAssets","aa","catalog.bin"),Catalog.AddressablesHash))
             {

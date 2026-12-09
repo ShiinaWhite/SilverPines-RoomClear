@@ -17,6 +17,10 @@ internal static class Hooks
     }
     internal static void Install(Harmony h)
     {
+        foreach(var method in new[]{AccessTools.DeclaredMethod(typeof(PersistentDataStore),"PopulateFromLoadedPersistentData",new[]{typeof(PersistentData)}),AccessTools.DeclaredMethod(typeof(PersistentDataStore),"StartNewGame",new[]{typeof(NewGameStartConfiguration)}),AccessTools.DeclaredMethod(typeof(PersistentDataStore),"ClearDataStore",Type.EmptyTypes)})
+            h.Patch(method??throw new MissingMethodException("Required ownership lifecycle entry"),prefix:new HarmonyMethod(Callback(nameof(SessionReplacing))));
+        h.Patch(AccessTools.DeclaredMethod(typeof(LoreInventory),"ReadFromPersistentData",new[]{typeof(PersistentDataLoreInventory)})??throw new MissingMethodException("Lore restore"),prefix:new HarmonyMethod(Callback(nameof(LoreRestoring))));
+        h.Patch(AccessTools.DeclaredMethod(typeof(PlayerMainInventory),"ReadFromPersistentData",new[]{typeof(PersistentDataMainInventory)})??throw new MissingMethodException("Artifact restore"),prefix:new HarmonyMethod(Callback(nameof(ArtifactsRestoring))));
         Post(h,typeof(MapArea3D),"Refresh",new[]{typeof(BaseMapAreaMetadata)},nameof(AreaRefreshed),true);
         Post(h,typeof(Map3D),"SetMapActive",new[]{typeof(bool)},nameof(MapActivated));
         Post(h,typeof(UIMap3DPanel),"PopulateMap",new[]{typeof(bool),typeof(bool)},nameof(MapPresented));
@@ -31,6 +35,8 @@ internal static class Hooks
         Post(h,typeof(ItemPickup),"SetEnabledIfNotPickedup",new[]{typeof(bool)},nameof(ItemChanged));
         Post(h,typeof(LorePickup),"PickupItem",Type.EmptyTypes,nameof(Changed));
         Post(h,typeof(LorePickup),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(Changed));
+        Post(h,typeof(LoreInventory),"ReadFromPersistentData",new[]{typeof(PersistentDataLoreInventory)},nameof(LoreRestored));
+        Post(h,typeof(PlayerMainInventory),"ReadFromPersistentData",new[]{typeof(PersistentDataMainInventory)},nameof(ArtifactsRestored));
         Post(h,typeof(InteractableLootContainerCommand),"set_ItemAmount",new[]{typeof(int)},nameof(Changed));
         Post(h,typeof(InteractableLootContainerCommand),"GenerateLoot",Type.EmptyTypes,nameof(Changed));
         Post(h,typeof(InteractableLootContainerCommand),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(Changed));
@@ -47,7 +53,7 @@ internal static class Hooks
         Post(h,typeof(ProgressionVariableEvents),"OnValueChanged",new[]{typeof(bool)},nameof(ConditionsChanged));
         Post(h,typeof(ProgressionVariableEvents),"OnValueChanged",new[]{typeof(int)},nameof(ConditionsChanged));
         Post(h,typeof(PersistentDataStore),"PopulateFromLoadedPersistentData",new[]{typeof(PersistentData)},nameof(Loaded),true);
-        Post(h,typeof(PersistentDataStore),"StartNewGame",new[]{typeof(NewGameStartConfiguration)},nameof(Loaded),true);
+        Post(h,typeof(PersistentDataStore),"StartNewGame",new[]{typeof(NewGameStartConfiguration)},nameof(NewGameStarted),true);
         Post(h,typeof(PersistentDataStore),"ClearDataStore",Type.EmptyTypes,nameof(Loaded),true);
         Post(h,typeof(MapDynamicData),"Clear",Type.EmptyTypes,nameof(Loaded));
         Post(h,typeof(SaveDataManager),"ReloadState",new[]{typeof(bool)},nameof(Loaded),true);
@@ -69,6 +75,14 @@ internal static class Hooks
     private static void MapActivated(Map3D __instance,bool __0) { Guard(()=>{TintRenderer.Register(__instance,__0);if(__0)MapPresented();}); }
     private static void Changed() { if(Plugin.Ready) Plugin.Dirty(); }
     private static void Loaded() { Guard(Plugin.ResetState); }
+    private static void SessionReplacing() { Guard(()=>{Plugin.State?.ForgetOwnership();Plugin.ResetState();}); }
+    private static void NewGameStarted() { Guard(()=>{Plugin.ResetState();Plugin.State?.NewInventorySession();}); }
+    private static void LoreRestoring(LoreInventory __instance,PersistentDataLoreInventory __0,out RuntimeState.InventoryRestore __state)
+    {RuntimeState.InventoryRestore token=default;Guard(()=>token=Plugin.State?.BeginInventoryRestore("Lore",__instance.Pointer,__0?.Pointer??IntPtr.Zero)??default);__state=token;}
+    private static void ArtifactsRestoring(PlayerMainInventory __instance,PersistentDataMainInventory __0,out RuntimeState.InventoryRestore __state)
+    {RuntimeState.InventoryRestore token=default;Guard(()=>token=Plugin.State?.BeginInventoryRestore("Artifact",__instance.Pointer,__0?.Pointer??IntPtr.Zero)??default);__state=token;}
+    private static void LoreRestored(RuntimeState.InventoryRestore __state) { Guard(()=>Plugin.State?.CompleteInventoryRestore(__state)); }
+    private static void ArtifactsRestored(RuntimeState.InventoryRestore __state) { Guard(()=>Plugin.State?.CompleteInventoryRestore(__state)); }
     private static void ItemChanged(ItemPickup __instance) { Guard(()=>Plugin.State?.Observe(__instance)); }
     private static void SceneReady() { Guard(()=>Plugin.State?.ConditionsChanged()); }
     private static void ConditionsChanged() { Guard(()=>Plugin.State?.ConditionsChanged()); }

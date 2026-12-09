@@ -30,7 +30,7 @@ static class State140Tests
   s=Item();s.RewardKeys.Add("first-win");s.Obligation!.RewardLifetime="FirstWin";w.Entries["k"]=new(Remaining:0);w.Entries["first-win"]=new(Flag:false);Eq(SourceStatus.Remaining,Status(),"zero pre-win placeholder is not collected");w.Entries["first-win"]=new(Flag:true);Eq(SourceStatus.Collected,Status(),"first-win flag plus actual exhausted prize");w.Entries["k"]=new(Remaining:1);Eq(SourceStatus.Remaining,Status(),"won prize still needs actual pickup");
   if(File.Exists(path))
   {
-   var cat=JsonSerializer.Deserialize<Catalog>(File.ReadAllText(path),opts)!;Eq(9,cat.Format,"catalog schema");Eq(true,cat.Sources.All(x=>x.Obligation?.Version==1&&x.Obligation.Proof.Count>0),"every source versioned evidence");
+   var cat=JsonSerializer.Deserialize<Catalog>(File.ReadAllText(path),opts)!;Eq(10,cat.Format,"catalog schema");Eq(true,cat.Sources.All(x=>x.Obligation?.Version==1&&x.Obligation.Proof.Count>0),"every source versioned evidence");
    string fixture=Path.Combine(root,"research-1.4.0/fixtures/latest/2_PersistentData0Save0.json");
    if(File.Exists(fixture))
    {

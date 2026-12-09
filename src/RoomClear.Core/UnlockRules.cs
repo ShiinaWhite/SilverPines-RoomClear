@@ -134,7 +134,8 @@ public static class PermissionCatalog
     }
     private static bool Validate(Catalog catalog)
     {
-        if(catalog.Format!=9 || !ObjectiveCatalog.IsValid(catalog) || catalog.Unlocks.Count==0 || catalog.AreaUnlockRefs.Count==0) return false;
+        if(catalog.Format!=10 || !ObjectiveCatalog.IsValid(catalog) || catalog.Unlocks.Count==0 || catalog.AreaUnlockRefs.Count==0) return false;
+        if(catalog.Areas.Any(a=>a.ResourceFiles.Any(f=>!(catalog.Files.TryGetValue(f.Key,out var hash)||catalog.SharedFiles.TryGetValue(f.Key,out hash)) || !hash.Equals(f.Value,StringComparison.OrdinalIgnoreCase))))return false;
         var ids=catalog.Unlocks.Select(u=>u.Id).ToHashSet(StringComparer.Ordinal);
         var areas=catalog.Areas.Select(a=>a.Id).ToHashSet(StringComparer.Ordinal);
         var coffeeCups=catalog.Sources.Where(s=>s.Coffee!=null).Select(s=>s.Coffee!.CupKey).ToArray();

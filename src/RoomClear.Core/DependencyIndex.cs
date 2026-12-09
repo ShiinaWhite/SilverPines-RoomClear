@@ -22,6 +22,7 @@ public sealed class DependencyIndex
         foreach(var area in catalog.Areas)
         {
             Add(ResourceAreas,area.Bundle,new[]{area.Id});
+            foreach(string file in area.ResourceFiles.Keys)Add(ResourceAreas,file,new[]{area.Id});
             foreach(var id in area.Sources)Add(sourceAreas,id,new[]{area.Id});
         }
         foreach(var s in catalog.Sources)
@@ -44,7 +45,13 @@ public sealed class DependencyIndex
         {
             var areas=o.AreaRefs.Concat(o.RefreshAreaRefs).Distinct(StringComparer.Ordinal).ToArray();
             Add(StateAreas,o.IconGUID,areas);Condition(o.Discovery,areas);Condition(o.Completion,areas);Condition(o.CompletionWitness,areas);Condition(o.Retirement,areas);foreach(var c in o.Applicability)Condition(c,areas);
+            if(o.ScopedSuccess is {} success){Add(StateAreas,success.Variable,areas);Add(StateAreas,success.CommandKey,areas);}
             foreach(var file in o.ResourceFiles.Keys)Add(ResourceAreas,file,areas);
+        }
+        foreach(var group in catalog.Sources.Where(s=>s.OwnedReward!=null).GroupBy(s=>s.OwnedReward!.Kind+":"+s.OwnedReward.AssetGUID))
+        {
+            var affected=group.SelectMany(s=>sourceAreas.GetValueOrDefault(s.Id,new())).Distinct(StringComparer.Ordinal).ToArray();
+            foreach(var s in group)foreach(string key in s.Keys)Add(StateAreas,key,affected);
         }
     }
 }

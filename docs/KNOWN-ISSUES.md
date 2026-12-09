@@ -31,3 +31,10 @@
 本版已通过玩家最终实机验收。诊所地下及室内、灯塔右侧、墓地水井和教堂场地的五项判定修正保留既有三类义务、配置和性能优化。公交车站小房间是独立地图区域，两个来源已统计；其原生填充很窄、边框保持原版。该房间仅完成补充调查，本版未修改其判定或渲染逻辑，不将其列为已修复Bug。
 
 资源验证未完成时仍可能短暂保留原色；原版黄色问号不等于MOD证据不足状态。缺失、错类型、矛盾与未闭合的生命周期证据继续保守处理。实机验收通过不代表所有Unity回调边界、未来游戏版本及其他MOD组合均已穷举。
+
+
+## 2.0.3 支持边界 / Acceptance boundary
+
+2.0.3 已通过玩家最终实机验收，正式发布。完成状态、收集状态、历史判定阻断、公寓地下洗衣房后部染色以及库存/存档生命周期保护的修复均保留既有功能、配置及性能优化。资源或库存证据不受支持时继续保守保留原色。实机验收通过不代表未来游戏版本、所有回调边界或其他 MOD 组合均已穷举。
+
+Final in-game player validation has passed. Unsupported resource or inventory evidence still retains native map styling. Acceptance does not establish exhaustive compatibility with future game builds, every callback boundary or every combination of other mods.

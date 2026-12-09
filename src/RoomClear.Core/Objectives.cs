@@ -16,6 +16,7 @@ public sealed class ObjectiveCondition
 }
 public sealed class ObjectiveSpec
 {
+    public ScopedSuccessSpec? ScopedSuccess {get;set;}
     public string Id { get; set; } = "";
     public string Scene { get; set; } = "";
     public int Component { get; set; }
@@ -64,6 +65,23 @@ public static class ObjectiveRules
         }
         // Independent native completion wins over a polluted/lagging shared icon.
         bool? done=Value(spec.Completion,world);
+        if(spec.ScopedSuccess is {} success)
+        {
+            if(success.Version!=1 || success.Variable.Length==0 || success.CommandKey.Length==0)return ObjectiveStatus.Unknown;
+            var command=world.ReadObjective(success.CommandKey);
+            if(command.HasValue && (command.Value.Type is not("Null" or "InteractableMinigameCommand/PersistentData") || command.Value.Number<0))return ObjectiveStatus.Unknown;
+            var legacy=world.ReadObjective(spec.Completion!.Key);
+            if(legacy.HasValue && (legacy.Value.Type is not("Null" or "Interactable/PersistentData") || legacy.Value.Number<0))return ObjectiveStatus.Unknown;
+            if(world.ObjectiveVariableConflicting(success.Variable))return ObjectiveStatus.Unknown;
+            bool? open=world.ObjectiveVariable(success.Variable);
+            bool terminal=command?.Type=="InteractableMinigameCommand/PersistentData" && command?.Value==true;
+            if(done==true && command?.Type=="InteractableMinigameCommand/PersistentData" && command?.Value==false)return ObjectiveStatus.Unknown;
+            if(open==false && !success.AllowVariableReset && (done==true || terminal))return ObjectiveStatus.Unknown;
+            if(terminal)return open==true || done==true?ObjectiveStatus.Completed:ObjectiveStatus.Unknown;
+            if(open==true && command?.Type=="InteractableMinigameCommand/PersistentData" && command?.Value==false)return ObjectiveStatus.Unknown;
+            // ColdStartup can set global open without completing this interaction.
+            if(open==true && done!=true)return ObjectiveStatus.Unknown;
+        }
         if(done==true && spec.CompletionWitness is { } witness)
         {
             var seen=world.ReadObjective(witness.Key);
@@ -143,7 +161,7 @@ public static class ObjectiveCatalog
     private static bool UsesIcon(ObjectiveCondition? c,string key)=>c!=null && (c.Kind.StartsWith("Icon",StringComparison.Ordinal) && c.Key==key || c.Terms.Any(t=>UsesIcon(t,key)));
     public static bool IsValid(Catalog c)
     {
-        if(c.Format!=9 || c.Objectives.Count==0)return false;
+        if(c.Format!=10 || c.Objectives.Count==0)return false;
         var areas=c.Areas.Select(a=>a.Id).ToHashSet(StringComparer.Ordinal);
         var ids=c.Objectives.Select(o=>o.Id).ToHashSet(StringComparer.Ordinal);
         if(ids.Count!=c.Objectives.Count || ids.Contains(""))return false;
@@ -151,6 +169,7 @@ public static class ObjectiveCatalog
         var sources=c.Sources.Select(s=>s.Id).ToHashSet(StringComparer.Ordinal);var unlocks=c.Unlocks.Select(s=>s.Id).ToHashSet(StringComparer.Ordinal);
         foreach(var o in c.Objectives)
         {
+            if(o.ScopedSuccess is {} scoped && (scoped.Version!=1 || scoped.Variable.Length==0 || scoped.CommandKey.Length==0 || o.Completion?.Kind!="Record" || o.Completion.Type!="Interactable/PersistentData"))return false;
             if(o.EvidenceVersion!=1 || o.Scene.Length==0 || o.Component<=0 || o.IconGUID.Length==0 || o.Evidence.Count==0 || o.Strategy is not("Independent" or "Native" or "Excluded"))return false;
             if(o.SharedIcon!=shared.Contains(o.IconGUID))return false;
             if(new[]{o.NativeMapAreaRefs,o.OperationAreaRefs,o.StateCarrierAreaRefs,o.AreaRefs,o.RefreshAreaRefs}.Any(r=>r.Distinct().Count()!=r.Count || r.Any(a=>!areas.Contains(a))))return false;
@@ -165,4 +184,11 @@ public static class ObjectiveCatalog
         }
         return c.AreaObjectiveRefs.All(r=>areas.Contains(r.Key) && r.Value.Count==r.Value.Distinct().Count() && r.Value.All(id=>ids.Contains(id) && c.Objectives.Single(o=>o.Id==id).AreaRefs.Contains(r.Key)));
     }
+}
+public sealed class ScopedSuccessSpec
+{
+    public int Version {get;set;}
+    public string Variable {get;set;}="";
+    public string CommandKey {get;set;}="";
+    public bool AllowVariableReset {get;set;}
 }

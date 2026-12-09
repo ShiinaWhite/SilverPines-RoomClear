@@ -8,7 +8,7 @@ static class State180Tests
         void Eq(object a, object b, string n) => check(a, b, "1.8 " + n);
         var cat = JsonSerializer.Deserialize<Catalog>(File.ReadAllText(Path.Combine(root, "artifacts/catalog.json")))!;
         var byId = cat.Sources.ToDictionary(s => s.Id, StringComparer.Ordinal);
-        Eq(9, cat.Format, "keeps explicit schema9");
+        Eq(10, cat.Format, "keeps explicit schema9");
         Eq(true, PermissionCatalog.IsValid(cat), "catalog passes permission & coffee contract");
 
         // 1. Verify exact 10 Model D sources in official Catalog
