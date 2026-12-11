@@ -1,0 +1,122 @@
+{
+  "Id": "Downtown_Cable_Car_Station_Exterior/1016/Container/0",
+  "Scene": "Downtown_Cable_Car_Station_Exterior",
+  "Kind": "Container",
+  "Keys": [
+    "Downtown_Cable_Car_Station_Exterior:6dcfbdd2-baab-4880-9d12-971514941b78:InteractableCommand:0"
+  ],
+  "Icons": [
+    "821f0a4f-bef6-4b44-8cd8-2c1c1c4ba47f"
+  ],
+  "CompletionId": "",
+  "Gates": [
+    {
+      "Kind": "FlagAliases",
+      "Keys": [
+        "a18f5bb1-79e4-491c-8735-2c2677235e7b:DifficultyToggle"
+      ],
+      "Expected": false,
+      "Destructive": true,
+      "NativeExact": true
+    },
+    {
+      "Kind": "VariableActivation",
+      "Keys": [
+        "PV_StormVOTriggered"
+      ],
+      "Expected": true,
+      "TrueActive": true,
+      "FalseActive": false,
+      "ScopeComplete": false,
+      "Controller": 382
+    }
+  ],
+  "ActivationUnknown": true,
+  "ActivationReasons": [
+    "event/FSM activation"
+  ],
+  "Repeatable": false,
+  "GuaranteedLoot": true,
+  "RegionCertain": true,
+  "Ownership": "BakedAOM",
+  "Exclusion": "",
+  "Audit": [],
+  "RewardKeys": [],
+  "Access": null,
+  "NativeRemainder": false,
+  "Loot": {
+    "Resolved": true,
+    "Forced": false,
+    "ForcedValid": false,
+    "ForcedAmount": 1,
+    "Table": "LootTable_ContainerHerbGreen",
+    "EmptyExcludable": false,
+    "Candidates": [
+      {
+        "Weight": 1.0,
+        "Flags": 0,
+        "ScoreType": 0,
+        "RequiredLevel": 0,
+        "Type": 1,
+        "ItemValid": true,
+        "Random": false,
+        "Amount": 1,
+        "Min": 0,
+        "Max": 0
+      }
+    ]
+  },
+  "InitialPositive": false,
+  "Name": "LootContainerHerbGreen_3",
+  "UnwiredVisual": false,
+  "NoCollectibleDefinition": false,
+  "NativeExact": true,
+  "StateStore": "CAB-fbd4fc42781a92691bc3e24ab539fc3c:1684507555500786701",
+  "AcquisitionVerified": false,
+  "InspectionProxy": false,
+  "InspectionAudited": false,
+  "IconCompletionTrusted": false,
+  "Obligation": {
+    "Version": 1,
+    "OwnershipMethod": "BakedAOM",
+    "OwnershipReliable": true,
+    "Acquisition": "Collider2D",
+    "RewardLifetime": "Finite",
+    "HostRepeatable": false,
+    "LifecycleCertain": false,
+    "ApplicabilityGates": [
+      {
+        "Kind": "FlagAliases",
+        "Keys": [
+          "a18f5bb1-79e4-491c-8735-2c2677235e7b:DifficultyToggle"
+        ],
+        "Expected": false,
+        "Destructive": true,
+        "NativeExact": true
+      },
+      {
+        "Kind": "VariableActivation",
+        "Keys": [
+          "PV_StormVOTriggered"
+        ],
+        "Expected": true,
+        "TrueActive": true,
+        "FalseActive": false,
+        "ScopeComplete": true,
+        "Controller": 382
+      }
+    ],
+    "AccessConditions": [],
+    "Proof": [
+      "actual scene CAB-3534c494524bcd74a6d742f3eeec4d8f/1016; serialized component audit v1",
+      "enabled layer11 Collider2D on actual interaction host",
+      "RESEARCH ONLY: enabled baked-active self listener with total false SetActive(false), no alternate ancestor/reward writers; false story flag is sufficient exclusion. Keep LifecycleCertain=false: true flag alone does not prove active listener history"
+    ],
+    "StructureSignature": "975f887c19b9c39474d644ebf88b5098a2b71942d4a3bc7aa17238bb1c344dbe",
+    "ResourceFiles": {
+      "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_cable_car_station_exterior.unity.bundle": "3382e33174148d7c50034227262ea68e2a85bf9fe363fa7a4c6fd904dc8c91cd",
+      "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e",
+      "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3"
+    }
+  }
+}

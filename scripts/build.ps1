@@ -1,5 +1,7 @@
 param([string]$GameDir = $env:SILVER_PINES_GAME_DIR)
 $ErrorActionPreference = 'Stop'
+$env:DOTNET_CLI_UI_LANGUAGE = 'en-US'
+$env:PYTHONIOENCODING = 'utf-8'
 Set-StrictMode -Version Latest
 if (-not $GameDir -or -not (Test-Path -LiteralPath (Join-Path $GameDir 'BepInEx/interop'))) {
     throw 'Specify -GameDir or SILVER_PINES_GAME_DIR pointing to a local game with BepInEx IL2CPP core and generated interop.'

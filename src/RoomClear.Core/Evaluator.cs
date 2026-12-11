@@ -7,6 +7,8 @@ public static class Evaluator
         var policy=source.Obligation;
         if(policy?.Version!=1 || policy.Proof.Count==0) return SourceStatus.Unknown;
         if(!world.IsSourceEvidenceValid(source.Id)) return SourceStatus.Unknown;
+        if(source.ReloadContainer204Version!=0) return ReloadContainer204Rules.Evaluate(source,world);
+        if(source.InitialItem is not null) return InitialItemRules.Evaluate(source,world);
         if(source.OwnedReward is {} reward)
         {
             if(reward.Version!=1 || reward.Kind is not("Lore" or "Artifact") || reward.AssetGUID.Length!=32 || reward.AssetGUID.Any(c=>!Uri.IsHexDigit(c))) return SourceStatus.Unknown;
@@ -152,6 +154,8 @@ public static class Evaluator
     // Offline audit detail; the runtime UI continues to expose only aggregate room colours.
     public static string Evidence(SourceSpec s,IWorldState w)
     {
+        if(s.ReloadContainer204Version!=0) return ReloadContainer204Rules.Evidence(s,w);
+        if(s.InitialItem is not null) return InitialItemRules.Evidence(s,w);
         if(s.Coffee!=null) return Source(s,w) switch
         {
             SourceStatus.Collected=>"audited coffee cup native interaction completed after permanent reward",

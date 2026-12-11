@@ -1,4 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk">
  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net6.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
- <ItemGroup><ProjectReference Include="../../src/RoomClear.Core/RoomClear.Core.csproj"/><Compile Include="../../src/SilverPines.RoomClear/RuntimeState.cs" Link="RuntimeState.cs"/><Compile Include="../../src/SilverPines.RoomClear/RuntimeOwnership.cs" Link="RuntimeOwnership.cs"/></ItemGroup>
+ <ItemGroup><ProjectReference Include="../../src/RoomClear.Core/RoomClear.Core.csproj"/><Compile Include="../../src/SilverPines.RoomClear/RuntimeState.cs" Link="RuntimeState.cs"/><Compile Include="../../src/SilverPines.RoomClear/RuntimeOwnership.cs" Link="RuntimeOwnership.cs"/><Compile Include="../../src/SilverPines.RoomClear/RuntimeContainer204.cs" Link="RuntimeContainer204.cs"/><None Update="source-203.json" CopyToOutputDirectory="PreserveNewest"/><Compile Include="../../src/SilverPines.RoomClear/RuntimeInitialItem204.cs" Link="RuntimeInitialItem204.cs"/><None Update="source-cafe204.json" CopyToOutputDirectory="PreserveNewest"/></ItemGroup>
 </Project>

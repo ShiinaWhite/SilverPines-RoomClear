@@ -122,4 +122,7 @@ Plugin.ResourceOK=p=>!p.EndsWith("objective");runtime=new();E(RoomStatus.Origina
 Performance191Tests.Run((pass,label)=>E(true,pass,label));
 DynamicEntryTests.Run((pass,label)=>E(true,pass,label));
 Ownership203Tests.Run((pass,label)=>E(true,pass,label));
+Container204Tests.Run((pass,label)=>E(true,pass,label));
+InitialItem204Tests.Run((pass,label)=>E(true,pass,label));
+Reload204Tests.Run((pass,label)=>E(true,pass,label));
 Console.WriteLine($"PASS {count} checks linking production RuntimeState.cs; managed native substitutes only.");

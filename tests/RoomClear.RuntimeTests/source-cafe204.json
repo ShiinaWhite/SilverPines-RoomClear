@@ -1,0 +1,93 @@
+{
+  "Id": "Downtown_Mess_Hall/613/Item/-1",
+  "Scene": "Downtown_Mess_Hall",
+  "Kind": "Item",
+  "Keys": [
+    "4e95fbe4-f71f-4a69-a5d4-faf38f6b08c8:ItemPickup"
+  ],
+  "Icons": [
+    "aecad9fe-d83c-4819-8d52-544784bfead8"
+  ],
+  "CompletionId": "4e95fbe4-f71f-4a69-a5d4-faf38f6b08c8",
+  "Gates": [
+    {
+      "Kind": "VariableActivation",
+      "Keys": [
+        "PV_NightTimeSwitch"
+      ],
+      "Expected": true,
+      "TrueActive": true,
+      "FalseActive": false,
+      "ScopeComplete": true,
+      "Controller": 264
+    }
+  ],
+  "ActivationUnknown": false,
+  "ActivationReasons": [],
+  "Repeatable": false,
+  "GuaranteedLoot": false,
+  "RegionCertain": true,
+  "Ownership": "BakedAOM",
+  "Exclusion": "",
+  "Audit": [],
+  "RewardKeys": [],
+  "Access": null,
+  "NativeRemainder": true,
+  "Loot": null,
+  "InitialPositive": true,
+  "Name": "Item_Misc_Ring_Box_Star_1",
+  "UnwiredVisual": false,
+  "NoCollectibleDefinition": false,
+  "NativeExact": true,
+  "StateStore": "CAB-fbd4fc42781a92691bc3e24ab539fc3c:1684507555500786701",
+  "AcquisitionVerified": true,
+  "InspectionProxy": false,
+  "InspectionAudited": false,
+  "IconCompletionTrusted": true,
+  "Obligation": {
+    "Version": 1,
+    "OwnershipMethod": "BakedAOM",
+    "OwnershipReliable": true,
+    "Acquisition": "Collider2D",
+    "RewardLifetime": "Finite",
+    "HostRepeatable": false,
+    "LifecycleCertain": true,
+    "ApplicabilityGates": [
+      {
+        "Kind": "VariableActivation",
+        "Keys": [
+          "PV_NightTimeSwitch"
+        ],
+        "Expected": true,
+        "TrueActive": true,
+        "FalseActive": false,
+        "ScopeComplete": true,
+        "Controller": 264
+      }
+    ],
+    "AccessConditions": [],
+    "Proof": [
+      "actual scene CAB-11306d87fdf2ebc62dfd67d008ac009c/613; serialized component audit v1",
+      "Audited dynamic collider entry: NPC 2736 dialogue -> PV_Cowboy_Dead -> FSM 2766 Dead -> trigger 2496 onSet enables collider 2030; Interactable 2638 -> ItemPickup 2640. Fixed one item. Trigger controls access, never reward completion; independent native zero remains completion evidence."
+    ],
+    "StructureSignature": "fa93ff99fdbbb920e104c7f9a7801635b7eeec4033258f4bf30b9ab9f9e205f2",
+    "ResourceFiles": {
+      "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_mess_hall.unity.bundle": "b7f9f665b85a2ff3ab02b9c8663739943d7a3a8d5c7ea99e5045005e0cdb9066",
+      "Script_monoscripts.bundle": "775408c09d0a15da465e88ed6ac133a6fb8358194cf6bdc9a13c4aa738e489db",
+      "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
+      "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e"
+    }
+  },
+  "InitialItem": {
+    "Version": 1,
+    "Key": "4e95fbe4-f71f-4a69-a5d4-faf38f6b08c8:ItemPickup",
+    "Amount": 1,
+    "NativeType": "ItemPickup/PersistentData",
+    "DepletionRetained": true,
+    "NoAlternateMutation": true,
+    "Proof": [
+      "RC-2.0.4-001: native ItemPickup.ReceiveDataStoreEntry preserves typed zero; PickupItem writes remaining to retained record; no per-source removal/reset caller; exact source2640 fixed 1..1; gate264 NightTime controls applicability, trigger2496 only access.",
+      "Exact ordinary ItemDefinition (not ammunition subtype), asset 1b12a7d37b350e74a82d9dfe8f099940; no difficulty amount scaling; host613 lacks DynamicallySpawnedObject, so PickupItem dynamic-clear branch is not applicable."
+    ]
+  }
+}

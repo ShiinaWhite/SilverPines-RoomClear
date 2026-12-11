@@ -45,6 +45,8 @@ public sealed class GateSpec
 }
 public sealed class SourceSpec
 {
+    public int ReloadContainer204Version { get; set; }
+    public InitialItemSpec? InitialItem { get; set; }
     public OwnedRewardSpec? OwnedReward { get; set; }
     public CoffeeCompletionSpec? Coffee { get; set; }
     public bool ShootableEntry { get; set; }
@@ -138,6 +140,9 @@ public sealed class LootCandidate
 public readonly record struct EntryState(int? Remaining = null, bool? Generated = null, bool? PickedUp = null, bool? Flag = null, bool Initialized = false, int? Health = null);
 public interface IWorldState
 {
+    NativeContainer204 ReadContainer204() => new(ContainerQuality204.Unavailable);
+    ContainerScene204 ReadContainerScene204() => ContainerScene204.Unknown;
+    NativeInitialItem ReadInitialItem(string key) => new(InitialItemQuality.Unavailable);
     bool? OwnsAsset(string kind,string assetGuid) => null;
     // Offline/unloaded scenes use the audited reload policy. A loaded scene must
     // report its actual entry, including an unknown binding, instead of guessing

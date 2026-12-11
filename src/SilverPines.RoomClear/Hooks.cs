@@ -37,11 +37,11 @@ internal static class Hooks
         Post(h,typeof(LorePickup),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(Changed));
         Post(h,typeof(LoreInventory),"ReadFromPersistentData",new[]{typeof(PersistentDataLoreInventory)},nameof(LoreRestored));
         Post(h,typeof(PlayerMainInventory),"ReadFromPersistentData",new[]{typeof(PersistentDataMainInventory)},nameof(ArtifactsRestored));
-        Post(h,typeof(InteractableLootContainerCommand),"set_ItemAmount",new[]{typeof(int)},nameof(Changed));
-        Post(h,typeof(InteractableLootContainerCommand),"GenerateLoot",Type.EmptyTypes,nameof(Changed));
-        Post(h,typeof(InteractableLootContainerCommand),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(Changed));
+        Post(h,typeof(InteractableLootContainerCommand),"set_ItemAmount",new[]{typeof(int)},nameof(ContainerChanged));
+        Post(h,typeof(InteractableLootContainerCommand),"GenerateLoot",Type.EmptyTypes,nameof(ContainerChanged));
+        Post(h,typeof(InteractableLootContainerCommand),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(ContainerChanged));
         // Reset contains an inlined generation path; observing GenerateLoot alone misses it.
-        Post(h,typeof(InteractableLootContainerCommand),"Reset",Type.EmptyTypes,nameof(Changed));
+        Post(h,typeof(InteractableLootContainerCommand),"Reset",Type.EmptyTypes,nameof(ContainerChanged));
         Post(h,typeof(GameDifficultyManager),"OnDifficultyChanged",Type.EmptyTypes,nameof(ConditionsChanged));
         Post(h,typeof(DifficultyToggle),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(Changed));
         Post(h,typeof(InteractablePickupMoneyCommand),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(Changed));
@@ -83,6 +83,7 @@ internal static class Hooks
     {RuntimeState.InventoryRestore token=default;Guard(()=>token=Plugin.State?.BeginInventoryRestore("Artifact",__instance.Pointer,__0?.Pointer??IntPtr.Zero)??default);__state=token;}
     private static void LoreRestored(RuntimeState.InventoryRestore __state) { Guard(()=>Plugin.State?.CompleteInventoryRestore(__state)); }
     private static void ArtifactsRestored(RuntimeState.InventoryRestore __state) { Guard(()=>Plugin.State?.CompleteInventoryRestore(__state)); }
+    private static void ContainerChanged(InteractableLootContainerCommand __instance) { Guard(()=>{if(Plugin.State?.ObserveContainer204Change(__instance)!=true)Changed();}); }
     private static void ItemChanged(ItemPickup __instance) { Guard(()=>Plugin.State?.Observe(__instance)); }
     private static void SceneReady() { Guard(()=>Plugin.State?.ConditionsChanged()); }
     private static void ConditionsChanged() { Guard(()=>Plugin.State?.ConditionsChanged()); }

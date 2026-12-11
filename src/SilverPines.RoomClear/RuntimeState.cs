@@ -51,6 +51,7 @@ internal sealed partial class RuntimeState : IWorldState
     internal RuntimeState()
     {
         dependencies=new DependencyIndex(Plugin.Catalog);
+        foreach(var source in Plugin.Sources.Values)if(source.InitialItem is {} initial)initialItemKeys.Add(initial.Key);
         unlockEvidence=u=>FilesVerified(u.ResourceFiles.Keys);
         objectiveEvidence=o=>FilesVerified(o.ResourceFiles.Keys);
         foreach(var spec in Plugin.Unlocks.Values)if(spec.DynamicEntry is { } entry)
@@ -79,6 +80,7 @@ internal sealed partial class RuntimeState : IWorldState
     }
     internal void StateKeyChanged(string key)
     {
+        if(InvalidateInitialItemKey(key))return;
         if(dirty || !dependencies.StateAreas.TryGetValue(key,out var areas)){Invalidate();return;}
         ownershipSnapshots.Clear();values.Remove(key);permissions.Remove(key);completions.Remove(key);objectiveValues.Remove(key);
         results.Invalidate(areas);Revision++;TintRenderer.MarkAreasDirty(areas);
@@ -109,6 +111,8 @@ internal sealed partial class RuntimeState : IWorldState
     }
     internal void Reset(bool preservePermissionEntries=false)
     {
+        ResetContainerBindings(preservePermissionEntries);
+        initialItemSnapshotComplete=false;
         if(!preservePermissionEntries){permissionEntries.Clear();permissionEntriesPointer=IntPtr.Zero;}
         objectiveValues.Clear();objectiveConflicts.Clear();objectiveVariableConflicts.Clear();objectiveRechecks=0;objectiveRecheckAt=0;
         completions.Clear();completionConflicts.Clear();coffeeRechecks=0;coffeeRecheckAt=0;
@@ -129,7 +133,7 @@ internal sealed partial class RuntimeState : IWorldState
             if(coffeeRechecks>0 && Time.unscaledTime>=coffeeRecheckAt)
             {coffeeRechecks--;coffeeRecheckAt=Time.unscaledTime+(coffeeRechecks==2?0.65f:1f);Invalidate();}
             if(permissionRecheck && Time.unscaledTime>=permissionRecheckAt){permissionRecheck=false;Invalidate();}
-            if(Plugin.Enabled.Value && TintRenderer.HasVisibleViews){RefreshDifficulty();TintRenderer.WatchVisited();}
+            if(Plugin.Enabled.Value && TintRenderer.HasVisibleViews){RefreshDifficulty();WatchContainer204();TintRenderer.WatchVisited();}
         }
         if(flush)Flush();
     }
@@ -170,6 +174,7 @@ internal sealed partial class RuntimeState : IWorldState
     }
     private void RefreshSnapshot()
     {
+        initialItemSnapshotComplete=false;
         objectiveValues.Clear();objectiveConflicts.Clear();objectiveVariableConflicts.Clear();
         var refs=GlobalReferences.Instance;
         var store=refs?.DataStore;
@@ -189,10 +194,12 @@ internal sealed partial class RuntimeState : IWorldState
         completions.Clear();completionConflicts.Clear();
         var list=data.m_dataEntries;
         entryCount=list?.Count??0;entriesPointer=list?.Pointer??IntPtr.Zero;
+        bool itemEntriesWellFormed=list!=null;
         if (list!=null) for (int i=0;i<entryCount;i++)
         {
             var e=list[i];
             string key=e?.GUID??"";
+            if(e==null || string.IsNullOrEmpty(key))itemEntriesWellFormed=false;
             if (e!=null && !string.IsNullOrEmpty(key))
             {
                 if(entries.TryGetValue(key,out var previous) && DecodePermission(previous)!=DecodePermission(e)) permissionConflicts.Add(key);
@@ -211,6 +218,7 @@ internal sealed partial class RuntimeState : IWorldState
         if(savedInts!=null) for(int i=0;i<savedInts.Count;i++) {var n=savedInts[i]; if(n!=null) integers[n.GUID]=n.Data;}
         var currentInts=store.m_persistentIntVariables;
         if(currentInts!=null) for(int i=0;i<currentInts.Count;i++) {var n=currentInts[i]; if(n!=null) integers[n.GetPersistentID()]=n.Value;}
+        initialItemSnapshotComplete=itemEntriesWellFormed && data.Pointer==store.Data.Pointer && list!=null && list.Pointer==entriesPointer && list.Count==entryCount;
         dirty=false; renderDirty=true; Revision++;
     }
     internal RoomResult Evaluate(MapArea3D view)
@@ -404,7 +412,7 @@ internal sealed partial class RuntimeState : IWorldState
         var states=mapData?.m_mapIconStates;
         return !string.IsNullOrEmpty(icon) && states!=null && states.ContainsKey(icon) && (states[icon]&MapIconState.Discovered)!=0;
     }
-    public bool IsLiveRemaining(string source) => live.Contains(source);
+    public bool IsLiveRemaining(string source) => source==Container204Id ? ContainerLiveRemaining204() : live.Contains(source);
 
     internal void Observe(ItemPickup item)
     {
@@ -432,6 +440,7 @@ internal sealed partial class RuntimeState : IWorldState
         string scene=active.name;
         live.RemoveWhere(id=>Plugin.Sources.TryGetValue(id,out var source) && source.Scene==scene);
         bool bindPermissions=dynamicEntryScenes.Contains(scene);
+        BindContainer204(active);
         if(!liveScenes.Contains(scene) && !bindPermissions) return;
         foreach(var root in active.GetRootGameObjects())
         {

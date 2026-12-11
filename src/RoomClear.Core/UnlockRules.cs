@@ -11,6 +11,8 @@ public sealed class DynamicPermissionEntry
 public readonly record struct PermissionState(string Type, bool? Unlocked=null, bool? Destroyed=null, bool? Flag=null, int? Health=null);
 public sealed class UnlockStateRef
 {
+    // Explicit resource-audited shared-variable persistence; never inferred from missing save records.
+    public bool SharedVariableOnly { get; set; }
     public string Kind { get; set; } = "";
     public List<string> Keys { get; set; } = new();
     public string SharedVariable { get; set; } = "";
@@ -102,6 +104,7 @@ public static class UnlockRules
             bool? shared=world.Variable(spec.SharedVariable);
             // Native IsLocked uses OR, not equality between local persistence and a variable.
             if(complete==true || shared==true) return UnlockStatus.Unlocked;
+            if(spec.SharedVariableOnly && spec.Keys.Count==0 && shared==false) return UnlockStatus.Locked;
             return complete==false && shared==false ? UnlockStatus.Locked : UnlockStatus.Unknown;
         }
         return complete.HasValue ? complete.Value?UnlockStatus.Unlocked:UnlockStatus.Locked : UnlockStatus.Unknown;
@@ -151,6 +154,7 @@ public static class PermissionCatalog
             if(u.OperationEvidence is not ("ConfirmedNormalOperation" or "RetainedAuditedReferences")) return false;
             if(u.RefreshAreaRefs.Distinct().Count()!=u.RefreshAreaRefs.Count || u.RefreshAreaRefs.Any(a=>!areas.Contains(a)) || u.AreaRefs.Any(a=>!u.RefreshAreaRefs.Contains(a))) return false;
             if(u.OwnershipReliable && u.AreaRefs.Count==0 || !u.OwnershipReliable && u.AreaRefs.Count>0 || u.AreaRefs.Distinct().Count()!=u.AreaRefs.Count) return false;
+            foreach(var state in u.States) if(state.SharedVariableOnly && (state.Kind!="Door" || state.Keys.Count!=0 || state.SharedVariable.Length==0)) return false;
             foreach(var state in u.States) if(state.Kind is not("Door" or "SideDoor" or "SceneFlag" or "Barrier") || state.Keys.Count==0 && state.SharedVariable.Length==0) return false;
             foreach(var file in u.ResourceFiles)
                 if(!(catalog.Files.TryGetValue(file.Key,out var hash)||catalog.SharedFiles.TryGetValue(file.Key,out hash)) || !hash.Equals(file.Value,StringComparison.OrdinalIgnoreCase)) return false;
@@ -159,6 +163,7 @@ public static class PermissionCatalog
         }
         foreach(var s in catalog.Sources)
         {
+            if(s.ReloadContainer204Version!=0 && !ReloadContainer204Rules.Contract(s))return false;
             if(s.Kind=="Upgrade" && s.Coffee==null) return false;
             if(s.ShootableEntry && (s.Kind!="Container" || s.Obligation?.Acquisition!="EventPickup" || s.Obligation.ResourceFiles.Count==0))return false;
             if(s.Coffee is { } c && (s.Kind!="Upgrade" || c.Version!=1 ||

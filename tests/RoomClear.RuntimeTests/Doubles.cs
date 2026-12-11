@@ -4,13 +4,13 @@ namespace Il2CppInterop.Runtime { }
 namespace UnityEngine {
  public static class Time {public static float unscaledTime;}
  public class BoxCollider2D {public bool enabled=true;}
- public class GameObject {public Dictionary<Type,object> Components=new();public List<GameObject> Children=new();public bool activeInHierarchy=true;public SceneManagement.Scene scene=new();public T? GetComponent<T>() where T:class=>Components.TryGetValue(typeof(T),out var v)?v as T:null;public IEnumerable<T> GetComponentsInChildren<T>(bool all)=>Components.Values.OfType<T>().Concat(Children.SelectMany(c=>c.GetComponentsInChildren<T>(all)));}
+ public class GameObject {public int layer=11;public Dictionary<Type,object> Components=new();public List<GameObject> Children=new();public bool activeInHierarchy=true;public SceneManagement.Scene scene=new();public T? GetComponent<T>() where T:class=>Components.TryGetValue(typeof(T),out var v)?v as T:null;public IEnumerable<T> GetComponentsInChildren<T>(bool all)=>Components.Values.OfType<T>().Concat(Children.SelectMany(c=>c.GetComponentsInChildren<T>(all)));}
 }
 namespace UnityEngine.SceneManagement {
- public class Scene {public string name="scene";public bool isLoaded=true;public bool valid=true;public List<UnityEngine.GameObject> Roots=new();public bool IsValid()=>valid;public IEnumerable<UnityEngine.GameObject> GetRootGameObjects()=>Roots;}
- public static class SceneManager {public static Scene Active=new();public static Dictionary<string,Scene> Scenes=new();public static Scene GetActiveScene()=>Active;public static Scene GetSceneByName(string name)=>Scenes.TryGetValue(name,out var s)?s:new(){valid=false,isLoaded=false};}
+ public class Scene {static int serial;public int handle=++serial;public string name="scene";public bool isLoaded=true;public bool valid=true;public List<UnityEngine.GameObject> Roots=new();public bool IsValid()=>valid;public IEnumerable<UnityEngine.GameObject> GetRootGameObjects()=>Roots;}
+ public static class SceneManager {public static int sceneCount=>Scenes.Count;public static bool ThrowInventory;public static int InventoryReads;public static Scene GetSceneAt(int i){InventoryReads++;if(ThrowInventory)throw new InvalidOperationException("synthetic inventory failure");return Scenes.Values.ElementAt(i);}public static Scene Active=new();public static Dictionary<string,Scene> Scenes=new();public static Scene GetActiveScene()=>Active;public static Scene GetSceneByName(string name)=>Scenes.TryGetValue(name,out var s)?s:new(){valid=false,isLoaded=false};}
 }
-public class NativeData {public T? TryCast<T>() where T:class=>this as T;}
+public class NativeData {static long serial;public IntPtr Pointer=new(++serial);public bool ThrowOnCast;public T? TryCast<T>() where T:class=>ThrowOnCast?throw new InvalidOperationException("synthetic read failure"):this as T;}
 public class PersistentDataObject {static int serial;public IntPtr Pointer=new(++serial);public string GUID="";public NativeData? Data;}
 public class LevelTransitionDoor {public class PersistentData:NativeData {public bool m_unlocked;}}
 public class PersistentDataIdentifier {public string m_guid="";}
@@ -26,8 +26,8 @@ public class ItemPickup {
  public PersistentDataObject? m_persistentData;public bool enabled=true,PickupAllowed=true;public int ItemAmount=1;public UnityEngine.GameObject gameObject=new();
  public T? GetComponentInParent<T>() where T:class=>null;public T? GetComponent<T>() where T:class=>null;
 }
-public class InteractableLootContainerCommand {public class PersistentData:NativeData {public Loot m_loot=new();public bool m_generatedLoot;}public class Loot {public int m_amount;}}
-public class Interactable { public class PersistentData:NativeData {public bool m_isDone;public int m_maxReachedStep;} }
+public class InteractableLootContainerCommand:NativeData { public PersistentDataObject? m_persistentDataObject; public PersistentData? m_persistentData;public class PersistentData:NativeData {public Loot m_loot=new();public bool m_generatedLoot;}public class Loot {public int m_amount,m_lootItemType;public bool m_generateRandomAmount;public AssetReference? m_itemDefinition=new();}}
+public class Interactable { public bool enabled=true,m_interactEnabled=true,m_isDone;public UnityEngine.GameObject gameObject=new();public List<NativeData> m_interactableCommands=new();public T? GetComponent<T>() where T:class=>gameObject.GetComponent<T>();public T? GetComponentInParent<T>() where T:class=>null; public class PersistentData:NativeData {public bool m_isDone;public int m_maxReachedStep;} }
 public class InteractableDialogueCommand {public class PersistentData:NativeData {public int m_dialogueIndex;}}
 public class InteractableMinigameCommand {public class PersistentData:NativeData {public bool m_minigameComplete;}}
 public class InteractableApplyItemCommand {public class PersistentData:NativeData {public bool m_itemApplied;}}

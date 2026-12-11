@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.0.4
+
+- Fixed the Quiet Moments cafe not being colored correctly after story progression, before re-entering it.
+- Fixed the room to the left of the gallery retaining its original color while a passage mechanism remained locked.
+- Fixed the cable-car exterior road not being colored correctly during storm weather.
+
+Existing features, configuration, conservative unknown-state protection and performance optimizations are preserved. Final in-game player validation has passed.
+
+## 2.0.4 — 简体中文
+
+- 修复宁静时刻咖啡馆在剧情推进后、尚未重新进入时无法正确染色的问题。
+- 修复画廊左侧房间尚有未解锁通行机关时保持原色的问题。
+- 修复缆车站外部道路在风暴天气下无法正确染色的问题。
+
+保留现有功能、配置、未知状态保护及性能优化。已通过玩家实机验收，正式发布。
+
 ## 2.0.3
 
 - Improved completion-state checks for three sewer valves.

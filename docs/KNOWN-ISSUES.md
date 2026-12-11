@@ -38,3 +38,9 @@
 2.0.3 已通过玩家最终实机验收，正式发布。完成状态、收集状态、历史判定阻断、公寓地下洗衣房后部染色以及库存/存档生命周期保护的修复均保留既有功能、配置及性能优化。资源或库存证据不受支持时继续保守保留原色。实机验收通过不代表未来游戏版本、所有回调边界或其他 MOD 组合均已穷举。
 
 Final in-game player validation has passed. Unsupported resource or inventory evidence still retains native map styling. Acceptance does not establish exhaustive compatibility with future game builds, every callback boundary or every combination of other mods.
+
+## 2.0.4 支持边界 / Acceptance boundary
+
+本版三个区域的染色修复已通过玩家实机验收。限定规则不泛化为“缺少记录即未完成”；错误类型、冲突、未初始化及读取失败仍保留未知状态保护。不保证未来游戏更新或所有 MOD 组合的兼容性。
+
+All three scoped map-color fixes passed player validation. Missing data is not a general remaining-item rule; invalid, conflicting, uninitialized or unreadable evidence remains conservative. Future game updates and all mod combinations are not exhaustively covered.

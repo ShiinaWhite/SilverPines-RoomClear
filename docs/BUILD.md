@@ -12,7 +12,7 @@ python -m pip install -r tools/requirements.txt
 
 正式静态 Catalog 已包含在源码中，无须从游戏重新提取资源。原生资源普查、重新生成正式 Catalog、私人存档回放及原生地址佐证属于私人开发流程，不是公开构建前置条件。公开保留规则模块和合成 fixture 测试；不包含完整原生生成器及其私人证据输入。
 
-2.0.3公开源码核心测试预期 1334 项，私人完整工程为 1356 项；22 项差额为明确跳过的私人 fixture / 冻结存档断言。Python 166 项、RuntimeState 201 项、TintRenderer 97 项及47个Hook签名审计。私人完整回归成果单独保留，未随公开源码分发；本次发布复用已验收成果，不重复调查或实机验收。
+2.0.4公开源码核心测试预期 1366 项，私人完整工程为 1388 项；22 项差额为明确跳过的私人 fixture / 冻结存档断言。Python 172 项、RuntimeState 347 项、TintRenderer 97 项及47个Hook签名审计。私人完整回归成果单独保留，未随公开源码分发；本次发布复用已验收成果，不重复调查或实机验收。
 
 `test_binary_catalog.py` 的一个本机资源测试通过 `SILVER_PINES_GAME_DIR` 定位 Addressables；没有提供游戏时明确跳过。正式插件构建仍需要游戏 interop。
 
@@ -26,3 +26,7 @@ PathMap 将工程路径映射到 `/_/`，嵌入调试信息不应包含本机构
 ## 2.0.3 validation
 
 Format10 is generated from native resource contracts and reproducible resource-proof dependency tracking. Private Core tests: 1356; standalone Core tests: 1334 (the same 22 private fixture assertions are explicitly skipped). Python: 166; production RuntimeState with managed substitutes: 201; real TintRenderer with managed substitutes: 97; exact Hook target signatures and native address alias checks: 47. Private validation additionally reuses all 188 inputs / 412096 four-configuration area comparisons, 158 reviewed boundary assertions and 8 recursive asset-closure cases. Full outputs match the approved 116 transitions, with zero additional changes. No game initialization or player in-game acceptance is performed by these tests.
+
+## 2.0.4 validation
+
+Format10 remains unchanged. The accepted DLL uses deterministic Release compilation, `PathMap=/_/` and `DOTNET_CLI_UI_LANGUAGE=en-US`; the build script fixes the CLI language to avoid locale-dependent generated-source/PDB differences. Standalone Core: 1366; Python: 172; RuntimeState managed-substitute checks: 347; TintRenderer: 97; Hook targets: 47. Private regression covers 208 inputs / 455936 four-configuration area comparisons. Public source does not contain personal save data or private replay fixtures. Player in-game validation is separate and has passed.
