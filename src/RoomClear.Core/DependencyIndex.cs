@@ -30,6 +30,7 @@ public sealed class DependencyIndex
             if(!sourceAreas.TryGetValue(s.Id,out var areas))continue;
             foreach(var key in s.Keys.Concat(s.RewardKeys).Concat(s.Icons))Add(StateAreas,key,areas);
             Add(StateAreas,s.CompletionId,areas);
+            if(s.Id==Lighthouse205Rules.SourceId)Add(StateAreas,Lighthouse205Rules.Interaction,areas);
             if(s.Coffee is {} coffee){Add(StateAreas,coffee.BrewKey,areas);Add(StateAreas,coffee.CupKey,areas);}
             if(s.Access!=null)foreach(var key in s.Access.Keys)Add(StateAreas,key,areas);
             Gates(s.Gates,areas);

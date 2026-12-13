@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.0.5
+
+- Fixed the room on the right of the veterinary clinic switching between red and blue when you left and re-entered without making any further progress.
+- Fixed a false red hint to the right of the lighthouse.
+- Fixed how the map tracks exploration at the river crossing northeast of the gallery.
+
+Existing settings are unchanged. This release has passed in-game testing.
+
+## 2.0.5 — 简体中文
+
+- 修复探索进度不变时，进出宠物诊所导致右侧房间反复在红色和蓝色之间切换的问题。
+- 修复灯塔右侧区域的误红问题。
+- 修复画廊右上方跨河区域的探索状态判定问题。
+
+沿用已有设置。已通过玩家实机验收。
+
 ## 2.0.4
 
 - Fixed the Quiet Moments cafe not being colored correctly after story progression, before re-entering it.

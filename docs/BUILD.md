@@ -12,7 +12,7 @@ python -m pip install -r tools/requirements.txt
 
 正式静态 Catalog 已包含在源码中，无须从游戏重新提取资源。原生资源普查、重新生成正式 Catalog、私人存档回放及原生地址佐证属于私人开发流程，不是公开构建前置条件。公开保留规则模块和合成 fixture 测试；不包含完整原生生成器及其私人证据输入。
 
-2.0.4公开源码核心测试预期 1366 项，私人完整工程为 1388 项；22 项差额为明确跳过的私人 fixture / 冻结存档断言。Python 172 项、RuntimeState 347 项、TintRenderer 97 项及47个Hook签名审计。私人完整回归成果单独保留，未随公开源码分发；本次发布复用已验收成果，不重复调查或实机验收。
+2.0.5 独立源码版核心测试预期 1424 项，私人完整工程为 1446 项。22 项差额为明确跳过的私人 fixture 及冻结存档断言。另有 Python 178 项、RuntimeState 1179 项、TintRenderer 97 项、47 个 Hook 签名检查。
 
 `test_binary_catalog.py` 的一个本机资源测试通过 `SILVER_PINES_GAME_DIR` 定位 Addressables；没有提供游戏时明确跳过。正式插件构建仍需要游戏 interop。
 
@@ -30,3 +30,7 @@ Format10 is generated from native resource contracts and reproducible resource-p
 ## 2.0.4 validation
 
 Format10 remains unchanged. The accepted DLL uses deterministic Release compilation, `PathMap=/_/` and `DOTNET_CLI_UI_LANGUAGE=en-US`; the build script fixes the CLI language to avoid locale-dependent generated-source/PDB differences. Standalone Core: 1366; Python: 172; RuntimeState managed-substitute checks: 347; TintRenderer: 97; Hook targets: 47. Private regression covers 208 inputs / 455936 four-configuration area comparisons. Public source does not contain personal save data or private replay fixtures. Player in-game validation is separate and has passed.
+
+## 2.0.5 validation
+
+Format10 and the deterministic build options above are unchanged. The standalone suite includes 1424 Core assertions, 178 Python tests, 1179 RuntimeState assertions with managed substitutes and 97 renderer assertions. The additional private replay checks use 216 inputs and four independent settings combinations (473472 area comparisons). Neither a managed simulation nor a replay is a substitute for in-game testing.

@@ -53,3 +53,7 @@ Final in-game player validation has passed for 2.0.3. Static and managed-substit
 ## 2.0.4 scoped evidence
 
 Format10, three obligation types and 47 Hook targets are retained. The cafe uses a resource-bound dynamic entry and seven distinct persistent-record states. The audited gallery passage uses exact shared-variable evidence with operation-side ownership checks. The cable-car finite reward uses exact live-container identity and session generation, with separately verified absent-scene reload evidence; depletion and conflicting data are not overwritten by stale instances. No new Hook, polling loop or world scan is introduced. These are scoped contracts, not general rules for missing records or every dynamic container.
+
+## 2.0.5 scoped evidence
+
+The clinic's duplicate reminder is retired only for a matching unique reward, a locally initialized empty entry, verified depletion at its other location and current ownership. The crossing reuses the finite initial-item proof for one additional gated source. The lighthouse distinguishes an inactive obligation from a collected item: normal absence of an actionable entry is not transferable completion. A same-session selection with matching object, contact and command can establish an active reminder. Invalid identities or contradictory records stay unknown. The checks reuse the existing binding walk and visible-map cadence; no new hook or independent timer was added.

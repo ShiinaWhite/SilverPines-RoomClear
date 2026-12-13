@@ -4,6 +4,7 @@ public static class Evaluator
 {
     public static SourceStatus Source(SourceSpec source, IWorldState world)
     {
+        if(source.Id==Lighthouse205Rules.SourceId) return Lighthouse205Rules.Evaluate(source,world);
         var policy=source.Obligation;
         if(policy?.Version!=1 || policy.Proof.Count==0) return SourceStatus.Unknown;
         if(!world.IsSourceEvidenceValid(source.Id)) return SourceStatus.Unknown;
@@ -35,6 +36,7 @@ public static class Evaluator
         bool conflict = entries.Distinct().Skip(1).Any();
         EntryState? entry = !conflict && entries.Length > 0 ? entries[0] : null;
         if(conflict || entry?.Remaining<0) return SourceStatus.Unknown;
+        if (live && Clinic205Rules.DuplicateReward(source,world,entry)) return SourceStatus.Dormant;
         if (live && source.RewardKeys.Count==0 && policy.RewardLifetime=="Finite") return ownership && acquisition ? SourceStatus.Remaining : SourceStatus.Unknown;
         if(source.RewardKeys.Count>0)
         {
@@ -154,6 +156,13 @@ public static class Evaluator
     // Offline audit detail; the runtime UI continues to expose only aggregate room colours.
     public static string Evidence(SourceSpec s,IWorldState w)
     {
+        if(s.Id==Lighthouse205Rules.SourceId) return Source(s,w) switch
+        {
+            SourceStatus.Remaining=>"verified ordinary lighthouse player-selected pickup entry and current finite remainder",
+            SourceStatus.Collected=>"native processed/depleted state",
+            SourceStatus.Dormant=>"scoped normal-route exception: no verified ordinary pickup entrance; not a completion",
+            _=>"shared lighthouse pickup: identity, resource or state incomplete/conflicting"
+        };
         if(s.ReloadContainer204Version!=0) return ReloadContainer204Rules.Evidence(s,w);
         if(s.InitialItem is not null) return InitialItemRules.Evidence(s,w);
         if(s.Coffee!=null) return Source(s,w) switch
@@ -166,6 +175,9 @@ public static class Evaluator
         if(s.RewardKeys.Count>0) return "finite first-win reward: controller and pickup records checked independently";
         var entries=s.Keys.Select(w.Read).Where(x=>x.HasValue).Select(x=>x!.Value).ToArray();
         var state=Source(s,w);
+        if(s.Id==Clinic205Rules.Interior && !s.InspectionProxy && state==SourceStatus.Dormant && w.IsLiveRemaining(s.Id)
+            && entries.Length==1 && Clinic205Rules.DuplicateReward(s,w,entries[0]))
+            return "duplicate fixed host: exact unique artifact owned, basement depleted, local record initialized null";
         if(w.IsLiveRemaining(s.Id)) return "live positive catalogued item";
         if(entries.Distinct().Skip(1).Any()) return "conflicting persistent aliases";
         if(state==SourceStatus.Collected)

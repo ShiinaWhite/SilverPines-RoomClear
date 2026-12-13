@@ -44,3 +44,9 @@ Final in-game player validation has passed. Unsupported resource or inventory ev
 本版三个区域的染色修复已通过玩家实机验收。限定规则不泛化为“缺少记录即未完成”；错误类型、冲突、未初始化及读取失败仍保留未知状态保护。不保证未来游戏更新或所有 MOD 组合的兼容性。
 
 All three scoped map-color fixes passed player validation. Missing data is not a general remaining-item rule; invalid, conflicting, uninitialized or unreadable evidence remains conservative. Future game updates and all mod combinations are not exhaustively covered.
+
+## 2.0.5 支持边界 / Validation boundary
+
+灯塔右侧的例外仅适用于这一个经过核对的来源。日常路线缺少有效获取入口时，不把它当作待办；这不意味着已经拾取，也不表示所有可能路线都已穷尽。实际可操作时仍可重新提示，证据冲突时保留保守判定。
+
+This single lighthouse exception is a judgment about ordinary routes, not proof that every possible approach is blocked. It does not credit a pickup. A confirmed, actionable selection can restore the reminder. Conflicting evidence still blocks completion.

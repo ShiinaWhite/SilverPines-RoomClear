@@ -112,6 +112,7 @@ internal sealed partial class RuntimeState : IWorldState
     internal void Reset(bool preservePermissionEntries=false)
     {
         ResetContainerBindings(preservePermissionEntries);
+        ClearLighthouse205(preservePermissionEntries);
         initialItemSnapshotComplete=false;
         if(!preservePermissionEntries){permissionEntries.Clear();permissionEntriesPointer=IntPtr.Zero;}
         objectiveValues.Clear();objectiveConflicts.Clear();objectiveVariableConflicts.Clear();objectiveRechecks=0;objectiveRecheckAt=0;
@@ -133,7 +134,7 @@ internal sealed partial class RuntimeState : IWorldState
             if(coffeeRechecks>0 && Time.unscaledTime>=coffeeRecheckAt)
             {coffeeRechecks--;coffeeRecheckAt=Time.unscaledTime+(coffeeRechecks==2?0.65f:1f);Invalidate();}
             if(permissionRecheck && Time.unscaledTime>=permissionRecheckAt){permissionRecheck=false;Invalidate();}
-            if(Plugin.Enabled.Value && TintRenderer.HasVisibleViews){RefreshDifficulty();WatchContainer204();TintRenderer.WatchVisited();}
+            if(Plugin.Enabled.Value && TintRenderer.HasVisibleViews){RefreshDifficulty();WatchContainer204();WatchLighthouse205();TintRenderer.WatchVisited();}
         }
         if(flush)Flush();
     }
@@ -195,6 +196,7 @@ internal sealed partial class RuntimeState : IWorldState
         var list=data.m_dataEntries;
         entryCount=list?.Count??0;entriesPointer=list?.Pointer??IntPtr.Zero;
         bool itemEntriesWellFormed=list!=null;
+        lighthouseSlot=lighthouseInteraction=-1; lighthouseLast=null;
         if (list!=null) for (int i=0;i<entryCount;i++)
         {
             var e=list[i];
@@ -207,6 +209,8 @@ internal sealed partial class RuntimeState : IWorldState
                 if(previous!=null && DecodeCompletion(previous)!=DecodeCompletion(e)) completionConflicts.Add(key);
                 if(previous!=null && DecodeObjective(previous)!=DecodeObjective(e)) objectiveConflicts.Add(key);
                 entries[key]=e;
+                if(key==Lighthouse205Rules.Key)lighthouseSlot=i;
+                else if(key==Lighthouse205Rules.Interaction)lighthouseInteraction=i;
             }
         }
         var saved=data.m_boolVariables;
@@ -232,6 +236,7 @@ internal sealed partial class RuntimeState : IWorldState
             if(dirty){nextSnapshotAttempt=Time.unscaledTime+0.25f;return new(RoomStatus.Original,"native state not ready");}
         }
         if (!Plugin.Areas.TryGetValue(id,out var area)) return new(RoomStatus.Original,"unsupported area");
+        if(id==Lighthouse205Rules.AreaId)WatchLighthouse205();
         bool visited=IsVisited(id);
         if(!results.TryGet(id,visited,out var result))
         {
@@ -412,18 +417,24 @@ internal sealed partial class RuntimeState : IWorldState
         var states=mapData?.m_mapIconStates;
         return !string.IsNullOrEmpty(icon) && states!=null && states.ContainsKey(icon) && (states[icon]&MapIconState.Discovered)!=0;
     }
-    public bool IsLiveRemaining(string source) => source==Container204Id ? ContainerLiveRemaining204() : live.Contains(source);
+    public bool IsLiveRemaining(string source) => source==Container204Id ? ContainerLiveRemaining204() :
+        source==Lighthouse205Rules.SourceId ? ReadLighthouse205()==LighthouseSignal205.Selectable : live.Contains(source);
 
     internal void Observe(ItemPickup item)
     {
         if(item==null) return;
+        if(item.m_persistentData?.GUID==Lighthouse205Rules.Key && item.gameObject.scene.name==Lighthouse205Rules.Scene)
+        {
+            if(lighthouseHost==null)RequestBinding();
+            else if(item.Pointer!=lighthouseHost.Pointer)lighthouseDuplicate=true;
+        }
         var entry=item.m_persistentData;
         if(entry!=null && byKey.TryGetValue(entry.GUID,out var specs))
         {
             string scene=item.gameObject.scene.name;
             bool remaining=item.enabled && item.gameObject.activeInHierarchy && item.PickupAllowed && item.ItemAmount>0 && item.GetComponentInParent<DynamicallySpawnedObject>()==null;
             foreach(var spec in specs)
-                if(spec.Scene==scene) { live.Remove(spec.Id); if(remaining && (!spec.UnwiredVisual || item.GetComponent<Interactable>()!=null)) live.Add(spec.Id); }
+                if(spec.Scene==scene && spec.Id!=Lighthouse205Rules.SourceId) { live.Remove(spec.Id); if(remaining && (!spec.UnwiredVisual || item.GetComponent<Interactable>()!=null)) live.Add(spec.Id); }
         }
         var currentData=GlobalReferences.Instance?.DataStore?.Data;
         if(entry!=null && !dirty && dataPointer==currentData?.Pointer && entriesPointer==currentData?.m_dataEntries?.Pointer && entryCount==currentData?.m_dataEntries?.Count && !duplicateKeys.Contains(entry.GUID) && entries.TryGetValue(entry.GUID,out var previousEntry) && previousEntry.Pointer==entry.Pointer && !permissionConflicts.Contains(entry.GUID) && !completionConflicts.Contains(entry.GUID) && !objectiveConflicts.Contains(entry.GUID))
@@ -434,6 +445,7 @@ internal sealed partial class RuntimeState : IWorldState
     private void BindLoadedSources()
     {
         needsBinding=false;
+        ClearLighthouse205(false);
         // Scene root traversal happens once after loads or source events, never in every Update.
         var active=SceneManager.GetActiveScene();
         if(!active.IsValid() || !active.isLoaded) return;
@@ -449,12 +461,13 @@ internal sealed partial class RuntimeState : IWorldState
         if(bindPermissions)foreach(var door in root.GetComponentsInChildren<NewSideDoor>(true))ObservePermissionEntry(door);
         foreach(var item in root.GetComponentsInChildren<ItemPickup>(true))
         {
+            if(scene==Lighthouse205Rules.Scene)BindLighthouse205(item,active);
             if(item==null || !item.enabled || !item.gameObject.activeInHierarchy || !item.PickupAllowed || item.ItemAmount<=0) continue;
             if(item.GetComponentInParent<DynamicallySpawnedObject>()!=null) continue;
             var entry=item.m_persistentData;
             if(entry==null) continue;
             if(byKey.TryGetValue(entry.GUID,out var specs))
-                foreach(var s in specs) if(s.Scene==scene && (!s.UnwiredVisual || item.GetComponent<Interactable>()!=null)) live.Add(s.Id);
+                foreach(var s in specs) if(s.Scene==scene && s.Id!=Lighthouse205Rules.SourceId && (!s.UnwiredVisual || item.GetComponent<Interactable>()!=null)) live.Add(s.Id);
         }
         }
         Invalidate();
