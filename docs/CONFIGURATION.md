@@ -7,7 +7,7 @@ BepInEx配置文件：`BepInEx/config/silverpines.roomclear.cfg`。
 | General.Enabled | true | 启用状态着色 |
 | General.DebugLogging | false | 输出聚合诊断，不提供隐藏物品或剧情步骤 |
 | General.IncludePermanentAccessUnlocks | true | 纳入经审计的永久通行义务 |
-| General.IncludeSpecialExplorationObjectives | true | 纳入经审计且可靠发现的特殊探索目标；关闭恢复1.8.0的区域判定 |
+| General.IncludeSpecialExplorationObjectives | true | 纳入经审计且可靠发现的特殊探索目标。关闭后仅按其他已启用的探索内容判定 |
 | Colors.Remaining | DB757AFF | 未完成颜色，RGBA十六进制 |
 | Colors.Complete | 6EABE0FF | 完成颜色，RGBA十六进制 |
 | Colors.Strength | 0.55 | 与原生填充混合强度，0到1 |

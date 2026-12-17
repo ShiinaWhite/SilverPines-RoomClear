@@ -43,7 +43,10 @@ static class State160Tests
   store.RefreshAreaRefs.Remove(right);Eq(false,PermissionCatalog.IsValid(cat),"missing operation owner in refresh scope rejected");store.RefreshAreaRefs.Add(right);
   const string added202="native:430300f7-fdb9-4ff6-ab3e-ef316d818656:NewSideDoor";
   Eq(124,cat.Unlocks.Count(u=>u.Id!=added202),"original audited124 entities retained");Eq(168,cat.AreaUnlockRefs.Sum(x=>x.Value.Count(id=>id!=added202)),"original audited168 obligation refs retained");
-  Eq(125,cat.Unlocks.Count,"2.0.2 independent audited key door");Eq(169,cat.AreaUnlockRefs.Sum(x=>x.Value.Count),"2.0.2 one operation-side obligation added");Eq(744,cat.Sources.Count,"source identities retained");
+  Eq(125,cat.Unlocks.Count,"2.0.2 independent audited key door");Eq(169,cat.AreaUnlockRefs.Sum(x=>x.Value.Count),"2.0.2 one operation-side obligation added");Eq(746,cat.Sources.Count,"new build census");
+  var additions=new[]{"Downtown_Ship_Interior/366/Item/-1","Downtown_Ferry_Landing/1941/Container/1"};
+  Eq(744,cat.Sources.Count(s=>!additions.Contains(s.Id)),"pre-existing source count");
+  foreach(var identity in additions) Eq(1,cat.Sources.Count(s=>s.Id==identity),"addition "+identity);
  }
  private sealed class World:IWorldState {
   public Dictionary<string,PermissionState>P=new();public Dictionary<string,EntryState>E=new();public HashSet<string>Unvisited=new(),Invalid=new();

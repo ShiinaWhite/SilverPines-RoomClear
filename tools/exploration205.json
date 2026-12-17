@@ -1,114 +1,114 @@
 {
-  "Version": 1,
-  "Format": 10,
-  "Files": {
-    "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley.unity.bundle": "88bf761d697440348fd7e83e776a103a8847097e05b78463897a7ffd0e1addc7",
-    "Script_monoscripts.bundle": "775408c09d0a15da465e88ed6ac133a6fb8358194cf6bdc9a13c4aa738e489db",
-    "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
-    "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e"
-  },
-  "Patches": [
-    {
-      "Collection": "Sources",
-      "Id": "Downtown_Market_ST_Alley/2340/Item/-1",
-      "ExpectedBeforeSHA256": "3a533bc45f7da770d0fd7470eca6cc59d67d6a8ba77335f638bb72c4ebb2c80f",
-      "Template": {
-        "Id": "Downtown_Market_ST_Alley/2340/Item/-1",
-        "Scene": "Downtown_Market_ST_Alley",
-        "Kind": "Item",
-        "Keys": [
-          "796b0e94-cdeb-4fa7-8252-669e94802ad4:ItemPickup"
-        ],
-        "Icons": [
-          "8cae7348-0d84-4f3c-a4c6-64b2c47bd688"
-        ],
-        "CompletionId": "796b0e94-cdeb-4fa7-8252-669e94802ad4",
-        "Gates": [
-          {
-            "Kind": "VariableActivation",
-            "Keys": [
-              "PV_Sewer_Sluice_Open"
-            ],
-            "Expected": true,
-            "TrueActive": true,
-            "FalseActive": false,
-            "ScopeComplete": true,
-            "Controller": 1381
-          }
-        ],
-        "ActivationUnknown": false,
-        "ActivationReasons": [],
-        "Repeatable": false,
-        "GuaranteedLoot": false,
-        "RegionCertain": true,
-        "Ownership": "BakedAOM",
-        "Exclusion": "",
-        "Audit": [],
-        "RewardKeys": [],
-        "Access": null,
-        "NativeRemainder": true,
-        "Loot": null,
-        "InitialPositive": true,
-        "Name": "Item_Consumable_Scrap",
-        "UnwiredVisual": false,
-        "NoCollectibleDefinition": false,
-        "NativeExact": true,
-        "StateStore": "CAB-fbd4fc42781a92691bc3e24ab539fc3c:1684507555500786701",
-        "AcquisitionVerified": true,
-        "InspectionProxy": false,
-        "InspectionAudited": false,
-        "IconCompletionTrusted": true,
-        "Obligation": {
-          "Version": 1,
-          "OwnershipMethod": "BakedAOM",
-          "OwnershipReliable": true,
-          "Acquisition": "Collider2D",
-          "RewardLifetime": "Finite",
-          "HostRepeatable": false,
-          "LifecycleCertain": true,
-          "ApplicabilityGates": [
-            {
-              "Kind": "VariableActivation",
-              "Keys": [
-                "PV_Sewer_Sluice_Open"
-              ],
-              "Expected": true,
-              "TrueActive": true,
-              "FalseActive": false,
-              "ScopeComplete": true,
-              "Controller": 1381
-            }
-          ],
-          "AccessConditions": [],
-          "Proof": [
-            "actual scene CAB-4a6722d4fc762b46d57792f73a4346e8/2340; serialized component audit v1",
-            "enabled layer11 Collider2D on actual interaction host",
-            "pickup command from interactable 12960"
-          ],
-          "StructureSignature": "3b611a416e69072357fc421d9f226c923f350f6b0856b39e2c6f350f844604dd",
-          "ResourceFiles": {
-            "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley.unity.bundle": "88bf761d697440348fd7e83e776a103a8847097e05b78463897a7ffd0e1addc7",
-            "Script_monoscripts.bundle": "775408c09d0a15da465e88ed6ac133a6fb8358194cf6bdc9a13c4aa738e489db",
-            "scriptableobjects-logic_assets_all.bundle": "2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3",
-            "scriptableobjects-static_assets_all.bundle": "164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e"
-          }
-        },
-        "InitialItem": {
-          "Version": 1,
-          "Key": "796b0e94-cdeb-4fa7-8252-669e94802ad4:ItemPickup",
-          "Amount": 1,
-          "NativeType": "ItemPickup/PersistentData",
-          "DepletionRetained": true,
-          "NoAlternateMutation": true,
-          "Proof": [
-            "RC-2.0.5-003: PVE 12288 on GO 1381 follows PV_Sewer_Sluice_Open; true activates Water_Low GO 1475, false deactivates. Native BakedAOM owner and physical trigger 10240. Interactable 12960 executes pickup 12728 then disables this host.",
-            "GO 2340: fixed 1..1 ordinary ItemDefinition f1207e14f1784bb41bf209d825676e83. Native ItemPickup persists typed zero. No DynamicallySpawnedObject, no self-reset or external serialized mutation in audited scene. No inference from door, icon absence or inventory."
-          ]
-        }
+ "Version": 1,
+ "Format": 10,
+ "Files": {
+  "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley.unity.bundle": "e318edd9e8f2e8dfa22367613632a969bd7264f0d2f2ce579679eb730679d82a",
+  "Script_monoscripts.bundle": "0b4c86c47778b73462b3170becc9f21cf58ddb0d12ecc229b2300f31f71f652a",
+  "scriptableobjects-logic_assets_all.bundle": "0ae20de518f4ccf22d863536a224eb055f443c77d5c5cf43580ccf1ccb08850c",
+  "scriptableobjects-static_assets_all.bundle": "cf15f7f0cba4108c897e2fb1ff91b8471e5e9d28f21b7f38194037149cefd84a"
+ },
+ "Patches": [
+  {
+   "Collection": "Sources",
+   "Id": "Downtown_Market_ST_Alley/2340/Item/-1",
+   "ExpectedBeforeSHA256": "2a9396eabfaa1bfd7f768691e7efa6110141c073bd437bbdf5df12cc684dbba9",
+   "Template": {
+    "Id": "Downtown_Market_ST_Alley/2340/Item/-1",
+    "Scene": "Downtown_Market_ST_Alley",
+    "Kind": "Item",
+    "Keys": [
+     "796b0e94-cdeb-4fa7-8252-669e94802ad4:ItemPickup"
+    ],
+    "Icons": [
+     "8cae7348-0d84-4f3c-a4c6-64b2c47bd688"
+    ],
+    "CompletionId": "796b0e94-cdeb-4fa7-8252-669e94802ad4",
+    "Gates": [
+     {
+      "Kind": "VariableActivation",
+      "Keys": [
+       "PV_Sewer_Sluice_Open"
+      ],
+      "Expected": true,
+      "TrueActive": true,
+      "FalseActive": false,
+      "ScopeComplete": true,
+      "Controller": 1381
+     }
+    ],
+    "ActivationUnknown": false,
+    "ActivationReasons": [],
+    "Repeatable": false,
+    "GuaranteedLoot": false,
+    "RegionCertain": true,
+    "Ownership": "BakedAOM",
+    "Exclusion": "",
+    "Audit": [],
+    "RewardKeys": [],
+    "Access": null,
+    "NativeRemainder": true,
+    "Loot": null,
+    "InitialPositive": true,
+    "Name": "Item_Consumable_Scrap",
+    "UnwiredVisual": false,
+    "NoCollectibleDefinition": false,
+    "NativeExact": true,
+    "StateStore": "CAB-fbd4fc42781a92691bc3e24ab539fc3c:1684507555500786701",
+    "AcquisitionVerified": true,
+    "InspectionProxy": false,
+    "InspectionAudited": false,
+    "IconCompletionTrusted": true,
+    "Obligation": {
+     "Version": 1,
+     "OwnershipMethod": "BakedAOM",
+     "OwnershipReliable": true,
+     "Acquisition": "Collider2D",
+     "RewardLifetime": "Finite",
+     "HostRepeatable": false,
+     "LifecycleCertain": true,
+     "ApplicabilityGates": [
+      {
+       "Kind": "VariableActivation",
+       "Keys": [
+        "PV_Sewer_Sluice_Open"
+       ],
+       "Expected": true,
+       "TrueActive": true,
+       "FalseActive": false,
+       "ScopeComplete": true,
+       "Controller": 1381
       }
+     ],
+     "AccessConditions": [],
+     "Proof": [
+      "actual scene CAB-4a6722d4fc762b46d57792f73a4346e8/2340; serialized component audit v1",
+      "enabled layer11 Collider2D on actual interaction host",
+      "pickup command from interactable 12960"
+     ],
+     "StructureSignature": "0499d47542ffa30fcaaaee9e90444b656a6f4e859e88857b6e9d732886593344",
+     "ResourceFiles": {
+      "scenes-levels_scenes_assets_scenes_levels_downtown_downtown_market_st_alley.unity.bundle": "e318edd9e8f2e8dfa22367613632a969bd7264f0d2f2ce579679eb730679d82a",
+      "Script_monoscripts.bundle": "0b4c86c47778b73462b3170becc9f21cf58ddb0d12ecc229b2300f31f71f652a",
+      "scriptableobjects-logic_assets_all.bundle": "0ae20de518f4ccf22d863536a224eb055f443c77d5c5cf43580ccf1ccb08850c",
+      "scriptableobjects-static_assets_all.bundle": "cf15f7f0cba4108c897e2fb1ff91b8471e5e9d28f21b7f38194037149cefd84a"
+     }
+    },
+    "InitialItem": {
+     "Version": 1,
+     "Key": "796b0e94-cdeb-4fa7-8252-669e94802ad4:ItemPickup",
+     "Amount": 1,
+     "NativeType": "ItemPickup/PersistentData",
+     "DepletionRetained": true,
+     "NoAlternateMutation": true,
+     "Proof": [
+      "RC-2.0.5-003: PVE 12288 on GO 1381 follows PV_Sewer_Sluice_Open; true activates Water_Low GO 1475, false deactivates. Native BakedAOM owner and physical trigger 10240. Interactable 12960 executes pickup 12728 then disables this host.",
+      "GO 2340: fixed 1..1 ordinary ItemDefinition f1207e14f1784bb41bf209d825676e83. Native ItemPickup persists typed zero. No DynamicallySpawnedObject, no self-reset or external serialized mutation in audited scene. No inference from door, icon absence or inventory."
+     ]
     }
-  ],
-  "GameAssemblyHash": "7110a03694617f57c8dbd0d00e31155ae321f81288893ac887b3b18ccb9dd883",
-  "MetadataHash": "71c78bc13d23168e4131f0788b466438031510f58481910fb119fa67b6068834",
-  "AddressablesHash": "9fbaf39637dc358753289e6f87c890e3fc5d5da3e5d1d28987b394ed29d20f63"
+   }
+  }
+ ],
+ "GameAssemblyHash": "fa1e3a3247bbccfa31b828d475f1b6eb7d05306939a7f6c831f2975c7fd7bacf",
+ "MetadataHash": "746864119c2685ded1eb789afc7edc0e7fbc5248f1be00fe392434f734ec9ef9",
+ "AddressablesHash": "2dbf9961c88c9dc7f493cca672b5a010d411c77242dc630aa4ed4263cc9e25a2"
 }

@@ -120,6 +120,7 @@ State190Tests.Run(root,(a,b,n)=>Equal(a,b,n));
 State191Tests.Run(root,(a,b,n)=>Equal(a,b,n));
 State204Tests.Run(root,(a,b,n)=>Equal(a,b,n));
 State205Tests.Run(root,(a,b,n)=>Equal(a,b,n));
+State206Tests.Run(root,(a,b,n)=>Equal(a,b,n));
 Coverage150.Run(root);
 Coverage140.Run(root);
 var options=new JsonSerializerOptions{PropertyNameCaseInsensitive=true,WriteIndented=true};

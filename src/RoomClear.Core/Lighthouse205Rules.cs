@@ -31,11 +31,11 @@ public static class Lighthouse205Rules
         s.Obligation is { Version:1, OwnershipMethod:"AuditedNativeFallback", OwnershipReliable:true,
             Acquisition:"Collider2D", RewardLifetime:"Finite", HostRepeatable:false, LifecycleCertain:true,
             ApplicabilityGates.Count:0, AccessConditions.Count:0, InitialMoneyPositive:false, Proof.Count:4,
-            StructureSignature:"220522f063825c1c383b1ccd48fa485d3557f6508c1f48e2dd62690c26d03fd0" } policy &&
+            StructureSignature:"36e3a0cfb15cf7e55773469a8ba4ab1e5d558a89bb9fb20e38aef4f6d7fd1a08" } policy &&
         policy.ResourceFiles.Count==3 &&
-        policy.ResourceFiles.GetValueOrDefault(Bundle)=="7e479d363fe19f1efae64337877386fa3ba8e1e58173e8a26304d4f7eced6ace" &&
-        policy.ResourceFiles.GetValueOrDefault("scriptableobjects-static_assets_all.bundle")=="164f31ca2d505309da0091e74e1726ac41e6778cda8639bf7a9d1e6b1271bd2e" &&
-        policy.ResourceFiles.GetValueOrDefault("scriptableobjects-logic_assets_all.bundle")=="2a1d42c2ff85283dd1c0837d11a5d0389968480981466e1e8d3a68a9038377e3";
+        policy.ResourceFiles.GetValueOrDefault(Bundle)=="e9ebb21b16d84188eb4d283c482b50780e293beee9c1394bff004547e0d2fd81" &&
+        policy.ResourceFiles.GetValueOrDefault("scriptableobjects-static_assets_all.bundle")=="cf15f7f0cba4108c897e2fb1ff91b8471e5e9d28f21b7f38194037149cefd84a" &&
+        policy.ResourceFiles.GetValueOrDefault("scriptableobjects-logic_assets_all.bundle")=="0ae20de518f4ccf22d863536a224eb055f443c77d5c5cf43580ccf1ccb08850c";
 
     // This host lies beyond the automatic scene transition on audited normal routes.
     // Dormant means *not an obligation here*, never that a reward was awarded.

@@ -8,6 +8,22 @@ public static class Evaluator
         var policy=source.Obligation;
         if(policy?.Version!=1 || policy.Proof.Count==0) return SourceStatus.Unknown;
         if(!world.IsSourceEvidenceValid(source.Id)) return SourceStatus.Unknown;
+        // Build 27470357. These map markers survived replacement of the persistent host.
+        // A discovered or cleared marker cannot establish anything about the new key.
+        bool reusedMarker = source.Id is "Downtown_Ship_Interior/300/Container/0" or
+            "LinusTest/1519/Item/-1" or "LinusTest/2043/Container/0" or "Outskirts_Ferry_Landing/5545/Container/0";
+        if(reusedMarker || source.Id is "Downtown_Ship_Interior/366/Item/-1" or "Downtown_Ferry_Landing/1941/Container/1"
+            or "Outskirts_Ferry_Landing/6762/Container/1" or "Church_Woods_Beach/1173/Item/-1")
+        {
+            if(source.Keys.Count!=1) return SourceStatus.Unknown;
+            string key=source.Keys[0];
+            // The flattened entry can hide duplicate native records or an unexpected type.
+            if(source.Kind=="Item" ? world.ReadObjective(key) is { Type: not ("Null" or "ItemPickup/PersistentData") }
+                : world.ReadCompletion(key) is { Type: not ("Null" or "InteractableLootContainerCommand/PersistentData") })
+                return SourceStatus.Unknown;
+            if(source.Id=="Downtown_Ferry_Landing/1941/Container/1" && world.ObjectiveVariableConflicting("PV_StormVOTriggered"))
+                return SourceStatus.Unknown;
+        }
         if(source.ReloadContainer204Version!=0) return ReloadContainer204Rules.Evaluate(source,world);
         if(source.InitialItem is not null) return InitialItemRules.Evaluate(source,world);
         if(source.OwnedReward is {} reward)
@@ -103,7 +119,8 @@ public static class Evaluator
         // Generic interactions can call SetCleared explicitly. Only an audited pickup
         // binding without an independent marker writer may use its completion bit.
         if ((!string.IsNullOrEmpty(source.CompletionId) && world.IsCompleted(source.CompletionId)) ||
-            source.IconCompletionTrusted && source.Icons.Any(world.IsCleared)) return SourceStatus.Collected;
+            !reusedMarker && source.IconCompletionTrusted && source.Icons.Any(world.IsCleared)) return SourceStatus.Collected;
+        if(reusedMarker) return SourceStatus.Unknown;
         if (gateUnknown) return SourceStatus.Unknown;
         if(policy.AccessConditions.Count>0 && acquisition && ownership && source.InitialPositive && policy.AccessConditions.Any(g=>world.Read(g.Key)?.Flag.HasValue==true)) return SourceStatus.Remaining;
         if(source.Access!=null)

@@ -6,14 +6,14 @@ namespace RoomClear;
 internal static class Hooks
 {
     private static MethodInfo Callback(string name)=>typeof(Hooks).GetMethod(name,BindingFlags.NonPublic|BindingFlags.Static)!;
-    private static void Post(Harmony harmony,Type type,string name,Type[] args,string callback,bool required=false)
+    private static void Post(Harmony harmony,Type type,string name,Type[] args,string callback,bool required=false, [System.Runtime.CompilerServices.CallerLineNumber] int site=0)
     {
         try
         {
             var method=AccessTools.DeclaredMethod(type,name,args)??throw new MissingMethodException(type.Name,name);
             harmony.Patch(method,postfix:new HarmonyMethod(Callback(callback)));
         }
-        catch(Exception ex) { if(required) throw; Plugin.Warn("hook-"+type.Name+"-"+name,ex); }
+        catch(Exception ex) { if(required) throw; Plugin.Warn("hook",ex,site); }
     }
     internal static void Install(Harmony h)
     {
@@ -40,7 +40,7 @@ internal static class Hooks
         Post(h,typeof(InteractableLootContainerCommand),"set_ItemAmount",new[]{typeof(int)},nameof(ContainerChanged));
         Post(h,typeof(InteractableLootContainerCommand),"GenerateLoot",Type.EmptyTypes,nameof(ContainerChanged));
         Post(h,typeof(InteractableLootContainerCommand),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(ContainerChanged));
-        // Reset contains an inlined generation path; observing GenerateLoot alone misses it.
+        // 27470357 Reset calls GenerateLoot. Keep both invalidations for independent entry points.
         Post(h,typeof(InteractableLootContainerCommand),"Reset",Type.EmptyTypes,nameof(ContainerChanged));
         Post(h,typeof(GameDifficultyManager),"OnDifficultyChanged",Type.EmptyTypes,nameof(ConditionsChanged));
         Post(h,typeof(DifficultyToggle),"ReceiveDataStoreEntry",new[]{typeof(PersistentDataObject)},nameof(Changed));

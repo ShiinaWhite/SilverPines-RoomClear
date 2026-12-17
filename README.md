@@ -6,9 +6,11 @@ English | [简体中文](README.zh-CN.md)
 
 Inspired by *Resident Evil 2 Remake*, **SilverPines-RoomClear** tints explored map areas red or blue so you can see at a glance whether an area is cleared or still has something left to find—without pointing out hidden items, spoiling puzzles, or getting in the way of exploring on your own.
 
-> **[Version 2.0.5](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/tag/v2.0.5)** · [Download the mod](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.5/SilverPines-RoomClear-2.0.5.zip) · [Source](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.5/SilverPines-RoomClear-2.0.5-source.zip) · [SHA-256 checksums](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.5/manifest.json)
+> **[Version 2.0.6](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/tag/v2.0.6)** · [Download the mod](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.6/SilverPines-RoomClear-2.0.6.zip) · [Source](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.6/SilverPines-RoomClear-2.0.6-source.zip) · [SHA-256 checksums](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.6/manifest.json)
 
-**New in 2.0.5:** Fixed inconsistent map colors in the room on the right of the veterinary clinic, a false red hint to the right of the lighthouse, and the exploration status of the river crossing northeast of the gallery. Your settings are unchanged.
+**New in 2.0.6** — Map colors are back on **Steam Build 27470357**. It updates map and collectible data, improves tracking on older saves, and includes fixes for stability, error handling and diagnostic logging. Your settings carry over.
+
+After the game update, some previously cleared areas may need another visit to confirm their status. For older game builds, use the matching [earlier release](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases).
 
 Thanks to wrekklol, author of SilverPinesPlus, for earlier issue reports. RoomClear's fixes were investigated and implemented independently.
 
@@ -51,7 +53,7 @@ In-game screenshot supplied by the player.
 
 ## Requirements & Compatibility
 
-- **Game:** *Silver Pines* — Windows x64 (Steam), verified on App `2333000` / Build `26489514` (`Unity 6000.3.15f1`, IL2CPP)
+- **Game:** *Silver Pines* — Windows x64 (Steam), verified on App `2333000` / Build `27470357` (Unity IL2CPP)
 - **Mod Loader:** **BepInEx 6 (Unity IL2CPP, x64)**, verified on `6.0.0-be.788`
 
 Compatibility with future game updates is not guaranteed. Provided the plugin can still load normally after an update, areas affected by changed game files (or the entire map) fall back to their original appearance instead of showing misleading colors.
@@ -64,7 +66,7 @@ Compatibility with future game updates is not guaranteed. Provided the plugin ca
 
 1. Close *Silver Pines*.
 2. Install **BepInEx 6 (Unity IL2CPP, x64)** into your game folder, then launch the game once and exit so BepInEx finishes setup.
-3. Extract [SilverPines-RoomClear-2.0.5.zip](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.5/SilverPines-RoomClear-2.0.5.zip) into your game folder, preserving its `BepInEx/` directory structure. The included DLL belongs at:
+3. Extract [SilverPines-RoomClear-2.0.6.zip](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.6/SilverPines-RoomClear-2.0.6.zip) into your game folder, preserving its `BepInEx/` directory structure. The included DLL belongs at:
    ```text
    <Silver Pines Folder>/BepInEx/plugins/SilverPines.RoomClear/SilverPines.RoomClear.dll
    ```

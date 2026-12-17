@@ -51,7 +51,7 @@ Plugin.IncludePermanentAccessUnlocks.Value=false;runtime.Invalidate();E(RoomStat
 // 1.8.0: AuditedNoEntry Item live-suppression, Lore/Money PickedUp contradiction guard, and Replenishable refill safety.
 Plugin.Sources.Clear();Plugin.Areas["a"].Sources.Clear();Plugin.Catalog.AreaUnlockRefs.Clear();Plugin.ResourceOK=_=>true;Plugin.IncludePermanentAccessUnlocks.Value=true;
 var physItem=new SourceSpec{Id="diner/1871/Item/-1",Scene="scene",Kind="Item",Keys=new(){"phys-item:ItemPickup"},AcquisitionVerified=false,Obligation=new(){Version=1,Proof=new(){"audited barrier"},Acquisition="AuditedNoEntry",RewardLifetime="Finite",LifecycleCertain=true,ResourceFiles=new(){{"scene","hash"}}}};
-var bgLore=new SourceSpec{Id="road/4484/Lore/-1",Scene="scene",Kind="Lore",Keys=new(){"bg-lore:LorePickup"},AcquisitionVerified=false,Obligation=new(){Version=1,Proof=new(){"audited bg lore"},Acquisition="AuditedNoEntry",RewardLifetime="Finite",LifecycleCertain=true,ResourceFiles=new(){{"scene","hash"}}}};
+var bgLore=new SourceSpec{Id="road/4485/Lore/-1",Scene="scene",Kind="Lore",Keys=new(){"bg-lore:LorePickup"},AcquisitionVerified=false,Obligation=new(){Version=1,Proof=new(){"audited bg lore"},Acquisition="AuditedNoEntry",RewardLifetime="Finite",LifecycleCertain=true,ResourceFiles=new(){{"scene","hash"}}}};
 var subMoney=new SourceSpec{Id="loomis/3238/Money/0",Scene="scene",Kind="Money",Keys=new(){"sub-money:InteractableCommand:0"},AcquisitionVerified=false,Obligation=new(){Version=1,Proof=new(){"audited subsurface"},Acquisition="AuditedNoEntry",RewardLifetime="Finite",LifecycleCertain=true,ResourceFiles=new(){{"scene","hash"}}}};
 var refill=new SourceSpec{Id="alley/2673/Item/-1",Scene="scene",Kind="Item",Keys=new(){"refill:ItemPickup"},AcquisitionVerified=true,Obligation=new(){Version=1,Proof=new(){"audited refill"},Acquisition="Collider2D",RewardLifetime="Replenishable",LifecycleCertain=true,ResourceFiles=new(){{"scene","hash"}}}};
 foreach(var s in new[]{physItem,bgLore,subMoney,refill}){Plugin.Sources[s.Id]=s;Plugin.Areas["a"].Sources.Add(s.Id);}
@@ -126,4 +126,5 @@ Container204Tests.Run((pass,label)=>E(true,pass,label));
 InitialItem204Tests.Run((pass,label)=>E(true,pass,label));
 Reload204Tests.Run((pass,label)=>E(true,pass,label));
 Lighthouse205Tests.Run((pass,label)=>E(true,pass,label));
+Update206Tests.Run((pass,label)=>E(true,pass,label));
 Console.WriteLine($"PASS {count} checks linking production RuntimeState.cs; managed native substitutes only.");

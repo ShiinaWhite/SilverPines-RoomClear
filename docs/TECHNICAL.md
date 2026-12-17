@@ -1,12 +1,12 @@
 # 实现与静态数据边界
 
-核心求值器根据可靠持久状态、有限收集义务及可选永久通行义务聚合状态。未探索区域保持原色；确定未完成可为红色；证据不足不推断完成。全局机关只有一个状态，操作义务归属与共享刷新区域分开。
+核心求值器根据可靠持久状态、有限收集义务、可选永久通行义务及特殊探索目标聚合状态。未探索区域保持原色；确定未完成可为红色；证据不足不推断完成。全局机关只有一个状态，操作义务归属与共享刷新区域分开。
 
-正式 Catalog 格式 9 包含区域标识、有限来源身份、原生接口键、义务定义、适用条件、文件及结构哈希。它用于运行时定位、保守状态判断和资源兼容验证，不是完整场景序列化文件，不含游戏二进制、美术、模型或音频。源码同时保留 gzip 嵌入副本，两者必须一致。标准化战利品测试事实只包含规则输入和预期，不含玩家数据。
+正式 Catalog 格式 10 包含区域标识、有限来源身份、原生接口键、义务定义、适用条件、文件及结构哈希。它用于运行时定位、保守状态判断和资源兼容验证，不是完整场景序列化文件，不含游戏二进制、美术、模型或音频。源码同时保留 gzip 嵌入副本，两者必须一致。标准化战利品测试事实只包含规则输入和预期，不含玩家数据。
 
 这些派生身份及指纹数据对当前正式 DLL 字节可复现是必要的；可从中读出部分游戏内部名称和区域关系，开发者阅读可能遇到剧透。技术和隐私审计不构成第三方分发权利的法律保证，维护者保留现有方案并接受官方分发权限尚未明确的不确定性，详见 [数据分发与权利说明](DISTRIBUTION.md)。
 
-45 个 Harmony Hook 提示状态变化；0.25 秒去抖、0.35 秒单次补查、地图重开及会话重置维护缓存。没有每帧全场景扫描、磁盘存档轮询、主动场景加载或原生状态写入。
+47 个 Harmony Hook 提示状态变化；0.25 秒去抖、0.35 秒单次补查、地图重开及会话重置维护缓存。没有每帧全场景扫描、磁盘存档轮询、主动场景加载或原生状态写入。
 
 启动时同步检查原生程序集、metadata及Addressables；共享与场景资源在有界单worker中校验，主线程整批消费结果；特定证据绑定场景资源及玩家交互胶囊契约。全局校验不符时停用，局部证据失败时保守原色。不要仅改资源哈希强行启用未知版本。
 
@@ -14,7 +14,7 @@
 
 物理不可达、无交互背景文档副本与无限灌装补给均采用静态组件结构指纹绑定，不使用对象名称或简单坐标阈值捷径。`AuditedNoEntry` 来源若出现显式原生未完成记录（包括 `Remaining > 0`、`Lore`/`Money` 显式 `PickedUp == false` 或活体残留）会立即保守降级为 Unknown；运行时状态读取器同时阻止已排除的 `Item` 来源在场景加载后进入活体残留集合。
 
-Format9新增ObjectiveSpec和AreaObjectiveRefs。目标身份独立于原生图标GUID；独立状态优先，可信唯一关注点使用其已审计的持久发现/清除记录。资源失配、类型不符或真实状态冲突降级为Unknown；未来分支未调查不能否定可靠的当前未完成证据。47个纳入目标分为40个独立状态目标和7个可信原生关注点。保持45个只观察Hook与MPB渲染器，新增状态读取仅在事件驱动快照/缓存失效时发生，并使用两次有界补读。
+特殊探索目标通过 ObjectiveSpec 和 AreaObjectiveRefs 关联到区域。目标身份独立于原生图标GUID；独立状态优先，可信唯一关注点使用其已审计的持久发现/清除记录。资源失配、类型不符或真实状态冲突降级为Unknown；未来分支未调查不能否定可靠的当前未完成证据。47个纳入目标分为40个独立状态目标和7个可信原生关注点。沿用只观察的 Hook 与 MPB 渲染器，新增状态读取仅在事件驱动快照/缓存失效时发生，并使用两次有界补读。
 
 
 ## 1.9.1 性能实现
@@ -57,3 +57,7 @@ Format10, three obligation types and 47 Hook targets are retained. The cafe uses
 ## 2.0.5 scoped evidence
 
 The clinic's duplicate reminder is retired only for a matching unique reward, a locally initialized empty entry, verified depletion at its other location and current ownership. The crossing reuses the finite initial-item proof for one additional gated source. The lighthouse distinguishes an inactive obligation from a collected item: normal absence of an actionable entry is not transferable completion. A same-session selection with matching object, contact and command can establish an active reminder. Invalid identities or contradictory records stay unknown. The checks reuse the existing binding walk and visible-map cadence; no new hook or independent timer was added.
+
+## 2.0.6 compatibility
+
+The Format 10 Catalog targets Steam Build 27470357. It covers 548 map areas and 746 collection sources. A map marker can survive a change in the underlying object. For affected sources, a marker alone cannot establish whether a reward remains or has already been collected. Resource verification still applies before tinting.

@@ -39,6 +39,7 @@
   "src/RoomClear.Core/RoomClear.Core.csproj",
   "src/RoomClear.Core/UnlockRules.cs",
   "src/RoomClear.Core/VisitedCache.cs",
+  "src/SilverPines.RoomClear/Diagnostics.cs",
   "src/SilverPines.RoomClear/Hooks.cs",
   "src/SilverPines.RoomClear/Plugin.cs",
   "src/SilverPines.RoomClear/RuntimeContainer204.cs",
@@ -62,6 +63,7 @@
   "tests/RoomClear.RuntimeTests/Program.cs",
   "tests/RoomClear.RuntimeTests/Reload204Tests.cs",
   "tests/RoomClear.RuntimeTests/RoomClear.RuntimeTests.csproj",
+  "tests/RoomClear.RuntimeTests/Update206Tests.cs",
   "tests/RoomClear.RuntimeTests/source-203.json",
   "tests/RoomClear.RuntimeTests/source-cafe.json",
   "tests/RoomClear.RuntimeTests/source-cafe204.json",
@@ -88,6 +90,7 @@
   "tests/RoomClear.Tests/State191Tests.cs",
   "tests/RoomClear.Tests/State204Tests.cs",
   "tests/RoomClear.Tests/State205Tests.cs",
+  "tests/RoomClear.Tests/State206Tests.cs",
   "tests/RoomClear.Tests/TestOutput.cs",
   "tests/test_area_rules.py",
   "tests/test_binary_catalog.py",
@@ -105,6 +108,7 @@
   "tests/test_minigame_catalog.py",
   "tests/test_objective_catalog.py",
   "tests/test_resource_scope.py",
+  "tests/test_scene_discovery.py",
   "tools/MetadataAudit/MetadataAudit.csproj",
   "tools/MetadataAudit/Program.cs",
   "tools/area_rules.py",
@@ -133,5 +137,6 @@
   "tools/package_public.py",
   "tools/requirements.txt",
   "tools/resource_scope.py",
+  "tools/scene_discovery.py",
   "tools/static_checks.py"
 ]

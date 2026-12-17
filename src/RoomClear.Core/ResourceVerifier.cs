@@ -9,11 +9,34 @@ public enum ResourceVerificationStatus { Pending, Running, Verified, HashMismatc
 // Immutable file identity; neither the worker nor its results contain game objects.
 public sealed record ResourceDescriptor(string Name, string FilePath, string ExpectedSHA256);
 
+public readonly record struct ResourceFailure(string Stage, string Reason, string? ActualSHA256=null)
+{
+    public static string Category(Exception ex) => ex switch
+    {
+        FileNotFoundException => "file-missing",
+        DirectoryNotFoundException => "directory-missing",
+        UnauthorizedAccessException or System.Security.SecurityException => "access-denied",
+        IOException { HResult: unchecked((int)0x80070020) or unchecked((int)0x80070021) } => "sharing-or-lock-conflict",
+        IOException => "io-error",
+        InvalidDataException => "invalid-data",
+        ObjectDisposedException => "disposed",
+        InvalidOperationException => "invalid-operation",
+        NullReferenceException => "null-reference",
+        ArgumentException => "argument",
+        MissingMethodException => "missing-method",
+        NotSupportedException => "unsupported",
+        TimeoutException => "timeout",
+        IndexOutOfRangeException => "index",
+        _ => "unexpected"
+    };
+}
+
 public sealed class ResourceTicket
 {
     internal readonly string Identity;
     internal volatile ResourceVerificationStatus Published = ResourceVerificationStatus.Pending;
     internal volatile bool Running;
+    public ResourceFailure? Failure { get; internal set; }
     public ResourceDescriptor Descriptor { get; }
     public ResourceVerificationStatus Status => Published == ResourceVerificationStatus.Pending && Running ? ResourceVerificationStatus.Running : Published;
     internal ResourceTicket(ResourceDescriptor descriptor, string identity) { Descriptor=descriptor; Identity=identity; }
@@ -26,9 +49,9 @@ public sealed class ResourceVerifier : IDisposable
     private readonly object gate=new();
     private readonly Dictionary<string,ResourceTicket> tickets=new(StringComparer.OrdinalIgnoreCase);
     private readonly Queue<ResourceTicket> pending=new();
-    private readonly ConcurrentQueue<List<(ResourceTicket Ticket,ResourceVerificationStatus Status)>> completed=new();
+    private readonly ConcurrentQueue<List<(ResourceTicket Ticket,ResourceVerificationStatus Status,ResourceFailure? Failure)>> completed=new();
     private readonly CancellationTokenSource stop=new();
-    private readonly Func<ResourceDescriptor,CancellationToken,ResourceVerificationStatus> verify;
+    private readonly Func<ResourceDescriptor,CancellationToken,ResourceVerificationStatus>? verify;
     private readonly int maximumResources;
     private bool workerRunning,disposed;
     private Task completion=Task.CompletedTask;
@@ -38,7 +61,7 @@ public sealed class ResourceVerifier : IDisposable
     public Task Completion { get { lock(gate)return completion; } }
 
     public ResourceVerifier(Func<ResourceDescriptor,CancellationToken,ResourceVerificationStatus>? reader=null,int maximumResources=1024)
-    {if(maximumResources<1)throw new ArgumentOutOfRangeException(nameof(maximumResources));verify=reader??ReadFile;this.maximumResources=maximumResources;}
+    {if(maximumResources<1)throw new ArgumentOutOfRangeException(nameof(maximumResources));verify=reader;this.maximumResources=maximumResources;}
     private static string Identity(ResourceDescriptor d)=>Path.GetFullPath(d.FilePath)+"\0"+d.ExpectedSHA256;
 
     public IReadOnlyList<ResourceTicket> RequestBatch(IEnumerable<ResourceDescriptor> descriptors)
@@ -76,7 +99,7 @@ public sealed class ResourceVerifier : IDisposable
     }
     private void Work()
     {
-        var batch=new List<(ResourceTicket,ResourceVerificationStatus)>();
+        var batch=new List<(ResourceTicket,ResourceVerificationStatus,ResourceFailure?)>();
         while(true)
         {
             ResourceTicket ticket;
@@ -90,17 +113,26 @@ public sealed class ResourceVerifier : IDisposable
                 ticket=pending.Dequeue();ticket.Running=true;
             }
             ResourceVerificationStatus status;
-            try {stop.Token.ThrowIfCancellationRequested();status=verify(ticket.Descriptor,stop.Token);}
-            catch(OperationCanceledException){status=ResourceVerificationStatus.Canceled;}
-            catch(Exception){status=ResourceVerificationStatus.ReadError;}
+            ResourceFailure? failure=null;
+            string stage="open";
+            try
+            {
+                stop.Token.ThrowIfCancellationRequested();
+                status=verify==null ? ReadFile(ticket.Descriptor,stop.Token,ref stage,out failure)
+                                    : verify(ticket.Descriptor,stop.Token);
+            }
+            catch(OperationCanceledException){status=ResourceVerificationStatus.Canceled;failure=null;}
+            catch(Exception ex){status=ResourceVerificationStatus.ReadError;failure=new(stage,ResourceFailure.Category(ex));}
             if(status is ResourceVerificationStatus.Pending or ResourceVerificationStatus.Running)status=ResourceVerificationStatus.ReadError;
-            batch.Add((ticket,status));
+            batch.Add((ticket,status,failure));
         }
     }
-    private ResourceVerificationStatus ReadFile(ResourceDescriptor descriptor,CancellationToken token)
+    private ResourceVerificationStatus ReadFile(ResourceDescriptor descriptor,CancellationToken token,ref string stage,out ResourceFailure? failure)
     {
+        failure=null;
         token.ThrowIfCancellationRequested();
         using var stream=new FileStream(descriptor.FilePath,FileMode.Open,FileAccess.Read,FileShare.Read,65536,FileOptions.SequentialScan);
+        stage="read";
         using var hash=IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
         Interlocked.Increment(ref files);
         var buffer=ArrayPool<byte>.Shared.Rent(65536);int count;
@@ -113,7 +145,10 @@ public sealed class ResourceVerifier : IDisposable
         }
         finally {ArrayPool<byte>.Shared.Return(buffer);}
         token.ThrowIfCancellationRequested();
-        return Convert.ToHexString(hash.GetHashAndReset()).Equals(descriptor.ExpectedSHA256,StringComparison.OrdinalIgnoreCase)?ResourceVerificationStatus.Verified:ResourceVerificationStatus.HashMismatch;
+        var actual=Convert.ToHexString(hash.GetHashAndReset());
+        if(actual.Equals(descriptor.ExpectedSHA256,StringComparison.OrdinalIgnoreCase))return ResourceVerificationStatus.Verified;
+        failure=new("compare","sha256-mismatch",actual);
+        return ResourceVerificationStatus.HashMismatch;
     }
     public IReadOnlyList<ResourceTicket> PublishCompleted()
     {
@@ -122,10 +157,10 @@ public sealed class ResourceVerifier : IDisposable
         lock(gate)
         {
             while(completed.TryDequeue(out var batch))
-                if(!disposed)foreach(var (ticket,status) in batch)
+                if(!disposed)foreach(var (ticket,status,failure) in batch)
                 {
                     if(tickets.TryGetValue(ticket.Identity,out var current) && ReferenceEquals(current,ticket))
-                    {ticket.Published=status;ticket.Running=false;changed.Add(ticket);}
+                    {ticket.Failure=failure;ticket.Published=status;ticket.Running=false;changed.Add(ticket);}
                 }
         }
         return changed;

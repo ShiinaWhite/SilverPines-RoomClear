@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.0.6
+
+- Restored map colors for the latest *Silver Pines* update, **Steam Build 27470357**.
+- Updated map data and collectible tracking. RoomClear now handles older saves more reliably after the game update.
+- Improved error handling, stability and diagnostic logging.
+
+Your settings carry over. Some previously cleared areas may need another visit to confirm their status. If you play on an older game build, keep using the matching [earlier release](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases).
+
+## 2.0.6 — 简体中文
+
+- 适配《银松镇》最新游戏更新，恢复 **Steam Build 27470357** 的地图探索状态染色。
+- 更新地图资源和收集目标数据，改进游戏更新后旧存档的探索状态判定。
+- 改进异常处理、运行稳定性和诊断日志。
+
+沿用已有设置。游戏更新后，部分原本已完成的区域可能需要再次探索才能确认状态。仍在使用旧版游戏的玩家可以继续使用[对应的历史版本](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases)。
+
 ## 2.0.5
 
 - Fixed the room on the right of the veterinary clinic switching between red and blue when you left and re-entered without making any further progress.

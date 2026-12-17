@@ -128,7 +128,7 @@ internal static class TintRenderer
                 b.Revision=revision; b.Material=material.Pointer; b.Status=result.Status; b.Mixed=mixed;
             }
         }
-        catch(Exception ex) { Restore(area); Plugin.Warn("map-tint",ex); }
+        catch(Exception ex) { Plugin.Warn("map-tint",ex); Restore(area); }
     }
     internal static void Reapply()
     {
@@ -150,7 +150,9 @@ internal static class TintRenderer
     }
     internal static void Restore(MapArea3D area)
     {
-        int areaId=area.GetInstanceID();
+        int areaId;
+        try { areaId=area.GetInstanceID(); }
+        catch(Exception ex) { Plugin.Warn("restore-lookup",ex); throw; }
         if(!byArea.TryGetValue(areaId,out var ids)) return;
         foreach(int id in ids)
         {

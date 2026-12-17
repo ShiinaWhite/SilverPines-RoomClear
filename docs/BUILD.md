@@ -12,7 +12,7 @@ python -m pip install -r tools/requirements.txt
 
 正式静态 Catalog 已包含在源码中，无须从游戏重新提取资源。原生资源普查、重新生成正式 Catalog、私人存档回放及原生地址佐证属于私人开发流程，不是公开构建前置条件。公开保留规则模块和合成 fixture 测试；不包含完整原生生成器及其私人证据输入。
 
-2.0.5 独立源码版核心测试预期 1424 项，私人完整工程为 1446 项。22 项差额为明确跳过的私人 fixture 及冻结存档断言。另有 Python 178 项、RuntimeState 1179 项、TintRenderer 97 项、47 个 Hook 签名检查。
+2.0.6 适配 Steam Build 27470357。独立源码构建应通过 1536 项 Core、186 项 Python、1187 项 RuntimeState、97 项 TintRenderer 检查和 47 个 Hook 签名校验。
 
 `test_binary_catalog.py` 的一个本机资源测试通过 `SILVER_PINES_GAME_DIR` 定位 Addressables；没有提供游戏时明确跳过。正式插件构建仍需要游戏 interop。
 
@@ -22,15 +22,6 @@ PathMap 将工程路径映射到 `/_/`，嵌入调试信息不应包含本机构
 
 本地打包可运行 `./scripts/package.ps1 -GameDir $env:SILVER_PINES_GAME_DIR`，它先构建，再按 `release-files.json` 明确清单生成安装包和源码包，输出到新的 `dist/` 子目录，不覆盖旧包。游戏派生材料不纳入MIT授权，维护者保留现有内嵌Catalog方案并接受尚无官方明确分发许可的不确定性。详见 [数据分发与权利说明](DISTRIBUTION.md) 与 [第三方声明](../THIRD-PARTY-NOTICES.md)。
 
+## 2.0.6 validation
 
-## 2.0.3 validation
-
-Format10 is generated from native resource contracts and reproducible resource-proof dependency tracking. Private Core tests: 1356; standalone Core tests: 1334 (the same 22 private fixture assertions are explicitly skipped). Python: 166; production RuntimeState with managed substitutes: 201; real TintRenderer with managed substitutes: 97; exact Hook target signatures and native address alias checks: 47. Private validation additionally reuses all 188 inputs / 412096 four-configuration area comparisons, 158 reviewed boundary assertions and 8 recursive asset-closure cases. Full outputs match the approved 116 transitions, with zero additional changes. No game initialization or player in-game acceptance is performed by these tests.
-
-## 2.0.4 validation
-
-Format10 remains unchanged. The accepted DLL uses deterministic Release compilation, `PathMap=/_/` and `DOTNET_CLI_UI_LANGUAGE=en-US`; the build script fixes the CLI language to avoid locale-dependent generated-source/PDB differences. Standalone Core: 1366; Python: 172; RuntimeState managed-substitute checks: 347; TintRenderer: 97; Hook targets: 47. Private regression covers 208 inputs / 455936 four-configuration area comparisons. Public source does not contain personal save data or private replay fixtures. Player in-game validation is separate and has passed.
-
-## 2.0.5 validation
-
-Format10 and the deterministic build options above are unchanged. The standalone suite includes 1424 Core assertions, 178 Python tests, 1179 RuntimeState assertions with managed substitutes and 97 renderer assertions. The additional private replay checks use 216 inputs and four independent settings combinations (473472 area comparisons). Neither a managed simulation nor a replay is a substitute for in-game testing.
+Build against Steam Build 27470357 with the supplied Format 10 Catalog. Use .NET SDK 6.0.410 and preserve the exact source bytes, including line endings, for a reproducible build. The standalone suite covers 1536 Core checks, 186 Python tests, 1187 RuntimeState checks and 97 renderer checks. The build verifies 47 hook signatures and the embedded Catalog.

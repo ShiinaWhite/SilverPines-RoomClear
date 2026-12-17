@@ -40,7 +40,7 @@ internal sealed partial class RuntimeState : ILighthouseEntrance205
             }
             if(hits!=1 || SceneManager.sceneCount!=lighthouseSceneCount)lighthouseDuplicate=true;
         }
-        catch(Exception){lighthouseDuplicate=true;}
+        catch(Exception ex){Plugin.Warn("read-04",ex);lighthouseDuplicate=true;}
     }
     private bool CurrentLighthouseRecord205(string id,int slot,out PersistentDataObject? record)
     {
@@ -168,7 +168,7 @@ internal sealed partial class RuntimeState : ILighthouseEntrance205
             }
             return InspectLighthouse205(saved,op,state,depleted);
         }
-        catch(Exception){return LighthouseSignal205.Invalid;}
+        catch(Exception ex){Plugin.Warn("read-05",ex);return LighthouseSignal205.Invalid;}
     }
     public LighthouseSignal205 ReadLighthouse205()
     {

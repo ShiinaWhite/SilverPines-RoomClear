@@ -23,7 +23,7 @@ static class State180Tests
         };
         string[] bgLoreIds =
         {
-            "Outskirts_Diner_Exterior_Road/4484/Lore/-1",
+            "Outskirts_Diner_Exterior_Road/4485/Lore/-1",
             "Church_Dock/4550/Lore/-1",
             "Downtown_WestBridge/2897/Lore/-1",
         };
@@ -52,7 +52,7 @@ static class State180Tests
         Eq("Collider2D", byId["Outskirts_Ferry_Landing/7515/Lore/-1"].Obligation!.Acquisition, "Real Ferry Sign GO7515 preserved");
         Eq("Collider2D", byId["Church_Hill_Lower/3933/Lore/-1"].Obligation!.Acquisition, "Real NewspaperStand GO3933 preserved");
         Eq("Finite", byId["Downtown_Clinic_Interior/376/Item/-1"].Obligation!.RewardLifetime, "Empty Syringe GO376 remains Finite");
-        Eq("Finite", byId["Downtown_Ferry_Landing/4060/Item/-1"].Obligation!.RewardLifetime, "Breakable crate Z=14.4 GO4060 remains Finite");
+        Eq("Finite", byId["Downtown_Ferry_Landing/4059/Item/-1"].Obligation!.RewardLifetime, "Breakable crate Z=14.4 GO4059 remains Finite");
         Eq(false, byId["Downtown_Cable_Car_Station_Exterior/1016/Container/0"].Obligation!.LifecycleCertain, "Cable Station Storm Herb remains Unknown");
         Eq(true, byId["Downtown_Cable_Car_Station_Exterior/1016/Container/0"].ActivationUnknown, "Storm Herb ActivationUnknown preserved");
 

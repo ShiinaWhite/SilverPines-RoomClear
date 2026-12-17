@@ -26,6 +26,6 @@ internal sealed partial class RuntimeState
             var item=d.TryCast<ItemPickup.PersistentData>();
             return item==null?new(InitialItemQuality.InvalidType):new(InitialItemQuality.ItemData,item.m_itemsRemaining);
         }
-        catch(System.Exception){return new(InitialItemQuality.ReadFailure);}
+        catch(System.Exception ex){Plugin.Warn("read-01",ex);return new(InitialItemQuality.ReadFailure);}
     }
 }

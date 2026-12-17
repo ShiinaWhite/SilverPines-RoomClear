@@ -6,9 +6,11 @@
 
 灵感来自《生化危机2 重制版》的地图房间变色机制。**SilverPines-RoomClear** 会为已探索的地图区域叠加柔和底色，让你一眼看清哪里已经搜完、哪里还有遗漏——同时不标位置、不剧透谜题，尽量保留原版探索乐趣。
 
-> **[2.0.5 正式版](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/tag/v2.0.5)** · [下载安装包](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.5/SilverPines-RoomClear-2.0.5.zip) · [源码包](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.5/SilverPines-RoomClear-2.0.5-source.zip) · [SHA-256 校验清单](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.5/manifest.json)
+> **[2.0.6 正式版](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/tag/v2.0.6)** · [下载安装包](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.6/SilverPines-RoomClear-2.0.6.zip) · [源码包](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.6/SilverPines-RoomClear-2.0.6-source.zip) · [SHA-256 校验清单](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.6/manifest.json)
 
-**2.0.5 更新：** 修复进出宠物诊所时右侧房间反复变色、灯塔右侧误红，以及画廊右上方跨河区域的探索状态判定问题。已有设置保持不变。
+**2.0.6 更新** — 适配 **Steam Build 27470357**，恢复地图探索状态染色。更新地图和收集目标数据，改进旧存档的探索状态判定、异常处理、运行稳定性和诊断日志。沿用已有设置。
+
+游戏更新后，部分原本已完成的区域可能需要再次探索才能确认状态。使用旧版游戏的玩家可以继续使用[对应的历史版本](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases)。
 
 感谢 SilverPinesPlus 作者 wrekklol 此前提供的问题线索。RoomClear 的修复均为独立调查和实现。
 
@@ -51,7 +53,7 @@
 
 ## 支持版本与依赖
 
-- **游戏本体：**《银松镇》（*Silver Pines*）Windows x64 Steam 版，已验证基线为 App `2333000` / Build `26489514`（`Unity 6000.3.15f1`，IL2CPP）
+- **游戏本体：**《银松镇》（*Silver Pines*）Windows x64 Steam 版，已验证基线为 App `2333000` / Build `27470357`（Unity IL2CPP）
 - **前置框架：** **BepInEx 6（Unity IL2CPP x64）**，已验证版本为 `6.0.0-be.788`
 
 无法保证兼容未来的所有游戏更新。在插件仍能正常加载的前提下，若官方更新改动了底层文件，受影响的区域（或整张地图）会回退为原版样式，避免显示误导性颜色。
@@ -64,7 +66,7 @@
 
 1. 退出《银松镇》。
 2. 安装 **BepInEx 6（Unity IL2CPP x64）** 至游戏根目录，先启动一次游戏再退出以完成初始化。
-3. 将 [SilverPines-RoomClear-2.0.5.zip](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.5/SilverPines-RoomClear-2.0.5.zip) 解压至游戏根目录，保留包内 `BepInEx/` 目录结构。DLL 应位于：
+3. 将 [SilverPines-RoomClear-2.0.6.zip](https://github.com/ShiinaWhite/SilverPines-RoomClear/releases/download/v2.0.6/SilverPines-RoomClear-2.0.6.zip) 解压至游戏根目录，保留包内 `BepInEx/` 目录结构。DLL 应位于：
    ```text
    <游戏根目录>/BepInEx/plugins/SilverPines.RoomClear/SilverPines.RoomClear.dll
    ```

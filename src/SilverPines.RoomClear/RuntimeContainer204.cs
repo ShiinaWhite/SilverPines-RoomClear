@@ -28,7 +28,7 @@ internal sealed partial class RuntimeState
             return new(ContainerQuality204.ContainerData,d.m_generatedLoot,d.m_loot.m_amount,
                 (int)d.m_loot.m_lootItemType,d.m_loot.m_itemDefinition?.AssetGUID??"",d.m_loot.m_generateRandomAmount);
         }
-        catch(System.Exception){return new(ContainerQuality204.ReadFailure);}
+        catch(System.Exception ex){Plugin.Warn("read-02",ex);return new(ContainerQuality204.ReadFailure);}
     }
     public ContainerScene204 ReadContainerScene204()
     {
@@ -55,7 +55,7 @@ internal sealed partial class RuntimeState
                 return ContainerScene204.Unknown;
             return matches==1?ContainerScene204.Loaded:ContainerScene204.NotLoaded;
         }
-        catch(System.Exception){return ContainerScene204.Unknown;}
+        catch(System.Exception ex){Plugin.Warn("read-03",ex);return ContainerScene204.Unknown;}
     }
     internal const string Container204Id="Downtown_Cable_Car_Station_Exterior/1016/Container/0";
     internal const string Container204Scene="Downtown_Cable_Car_Station_Exterior";
@@ -88,7 +88,7 @@ internal sealed partial class RuntimeState
     }
     private void ResetContainerBindings(bool preserve)
     {
-        var current=GlobalReferences.Instance?.DataStore?.Data;
+        var current=preserve ? GlobalReferences.Instance?.DataStore?.Data : null;
         // RefreshSnapshot's initial Reset(true) may follow a binding from the same flush.
         // Explicit session replacement always calls Reset(false), even if pointers are reused.
         if(preserve && current!=null && current.Pointer==container204Data)return;

@@ -244,7 +244,7 @@ internal sealed partial class RuntimeState : IWorldState
             IEnumerable<string> objectiveReferences=Plugin.Catalog.AreaObjectiveRefs.TryGetValue(id,out var objectiveRefs)?objectiveRefs:Array.Empty<string>();
             result=ObjectiveEvaluator.Room(area,Plugin.Sources,Plugin.Unlocks,references,Plugin.Objectives,objectiveReferences,this,Plugin.IncludePermanentAccessUnlocks.Value,Plugin.IncludeSpecialExplorationObjectives.Value,unlockEvidence,objectiveEvidence);
             results.Set(id,visited,result);
-            if(Plugin.DebugLog.Value)Plugin.Logger.LogInfo($"RoomClear debug: status={result.Status}; reason={result.Reason}; revision={Revision}");
+            if(Plugin.DebugLog.Value)try { Plugin.Logger.LogInfo($"RoomClear debug: status={result.Status}; reason={result.Reason}; revision={Revision}"); } catch(Exception) { }
         }
         if(result.Status!=RoomStatus.Original && (!FileVerified(area.Bundle) || !FilesVerified(area.ResourceFiles.Keys))) return new(RoomStatus.Original,"resource changed");
         return result;

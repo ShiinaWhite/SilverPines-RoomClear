@@ -13,9 +13,9 @@ using UnityEngine;
 namespace RoomClear;
 
 [BepInPlugin(Id, "SilverPines RoomClear", Version)]
-public sealed class Plugin : BasePlugin
+public sealed partial class Plugin : BasePlugin
 {
-    public const string Id = "silverpines.roomclear", Version = "2.0.5";
+    public const string Id = "silverpines.roomclear", Version = "2.0.6";
     internal static Plugin? Instance;
     internal static ManualLogSource Logger = null!;
     internal static ConfigEntry<bool> Enabled = null!, DebugLog = null!, IncludePermanentAccessUnlocks = null!, IncludeSpecialExplorationObjectives = null!;
@@ -27,7 +27,6 @@ public sealed class Plugin : BasePlugin
     internal static readonly Dictionary<string, SourceSpec> Sources = new(StringComparer.Ordinal);
     internal static readonly Dictionary<string, UnlockSpec> Unlocks = new(StringComparer.Ordinal);
     internal static readonly Dictionary<string, ObjectiveSpec> Objectives = new(StringComparer.Ordinal);
-    internal static readonly HashSet<string> Warned = new();
     internal static string GameRoot = "";
     internal static bool Ready;
     internal static bool ResourcePrerequisitesReady;
@@ -36,11 +35,10 @@ public sealed class Plugin : BasePlugin
     private static readonly List<ResourceTicket> sharedTickets=new();
     internal static bool? ResourceVerified(string file)
     {
-        if(!resourceTickets.TryGetValue(file,out var ticket))return false;
+        if(!resourceTickets.TryGetValue(file,out var ticket)){MissingTicket(file);return false;}
         var status=ticket.Status;
         if(status==ResourceVerificationStatus.Verified)return true;
         if(status is ResourceVerificationStatus.Pending or ResourceVerificationStatus.Running)return null;
-        Warn("scene-resource",new InvalidDataException("An audited resource could not be verified; uncertain areas keep native styling"));
         return false;
     }
     internal static void PumpResources()
@@ -49,7 +47,7 @@ public sealed class Plugin : BasePlugin
         if(completed==null || completed.Count==0)return;
         bool previous=ResourcePrerequisitesReady;
         ResourcePrerequisitesReady=sharedTickets.All(t=>t.Status==ResourceVerificationStatus.Verified);
-        if(!ResourcePrerequisitesReady)Warn("shared-resource",new InvalidDataException("A required shared resource could not be verified; the map keeps native styling"));
+        ReportBatch(completed);
         State?.ResourcesChanged(completed.Select(t=>t.Descriptor.Name),previous!=ResourcePrerequisitesReady);
     }
     internal static void StopResources()=>verifier?.Dispose();
@@ -71,20 +69,22 @@ public sealed class Plugin : BasePlugin
         RemainingColor.SettingChanged+=(_,_)=>Dirty();
         CompleteColor.SettingChanged+=(_,_)=>Dirty();
         Strength.SettingChanged+=(_,_)=>Dirty();
+        bool checkingCatalog=true,formatMismatch=false;
         try
         {
             GameRoot = Paths.GameRootPath;
             using var input = Assembly.GetExecutingAssembly().GetManifestResourceStream("RoomClear.catalog.json.gz") ?? throw new InvalidDataException("Missing catalog");
             using var gzip = new GZipStream(input, CompressionMode.Decompress);
             Catalog = JsonSerializer.Deserialize<Catalog>(gzip) ?? throw new InvalidDataException("Empty catalog");
-            if(!PermissionCatalog.IsValid(Catalog)) throw new InvalidDataException("Invalid or incomplete permission catalog");
-            if (Catalog.Format != 10 || !HashMatches(Path.Combine(GameRoot,"GameAssembly.dll"),Catalog.GameAssemblyHash) ||
-                !HashMatches(Path.Combine(GameRoot,"Carpenter_Data","il2cpp_data","Metadata","global-metadata.dat"),Catalog.MetadataHash) ||
-                !HashMatches(Path.Combine(GameRoot,"Carpenter_Data","StreamingAssets","aa","catalog.bin"),Catalog.AddressablesHash))
+            if(!PermissionCatalog.IsValid(Catalog))
             {
-                Log.LogWarning("Unsupported/changed game build or Addressables catalog. RoomClear leaves the map unchanged.");
-                return;
+                formatMismatch=Catalog.Format!=10;
+                throw new InvalidDataException("Invalid or incomplete permission catalog");
             }
+            if (Catalog.Format != 10 || !CheckStartup("GameAssembly.dll",Path.Combine(GameRoot,"GameAssembly.dll"),Catalog.GameAssemblyHash) ||
+                !CheckStartup("global-metadata.dat",Path.Combine(GameRoot,"Carpenter_Data","il2cpp_data","Metadata","global-metadata.dat"),Catalog.MetadataHash) ||
+                !CheckStartup("catalog.bin",Path.Combine(GameRoot,"Carpenter_Data","StreamingAssets","aa","catalog.bin"),Catalog.AddressablesHash))
+                return;
             foreach (var a in Catalog.Areas) Areas.Add(a.Id,a);
             foreach (var s in Catalog.Sources) Sources.Add(s.Id,s);
             foreach (var u in Catalog.Unlocks) Unlocks.Add(u.Id,u);
@@ -92,6 +92,7 @@ public sealed class Plugin : BasePlugin
             foreach(var reference in Catalog.AreaUnlockRefs)
                 if(!Areas.ContainsKey(reference.Key) || reference.Value.Distinct().Count()!=reference.Value.Count || reference.Value.Any(id=>!Unlocks.ContainsKey(id) || !Unlocks[id].AreaRefs.Contains(reference.Key)))
                     throw new InvalidDataException("Invalid permission reference graph");
+            checkingCatalog=false;
             // One process-wide finite file-only batch. No map callback hashes files.
             verifier=new ResourceVerifier(maximumResources:Catalog.Files.Count+Catalog.SharedFiles.Count);
             resourceTickets.Clear();sharedTickets.Clear();ResourcePrerequisitesReady=false;
@@ -107,18 +108,29 @@ public sealed class Plugin : BasePlugin
             ClassInjector.RegisterTypeInIl2Cpp<RoomClearBehaviour>();
             AddComponent<RoomClearBehaviour>();
             Ready = true;
-            Log.LogInfo($"RoomClear {Version} loaded; {Areas.Count} indexed areas, {Sources.Count} collection sources. Event-driven, no save writes.");
+            try { Log.LogInfo($"RoomClear {Version} loaded; {Areas.Count} indexed areas, {Sources.Count} collection sources. Event-driven, no save writes."); } catch(Exception) { }
         }
-        catch (Exception ex) { Warn("startup", ex); Ready = false; verifier?.Dispose(); harmony?.UnpatchSelf(); }
+        catch (Exception ex)
+        {
+            if(checkingCatalog)StartupFailure("embedded-catalog","load",formatMismatch ? "format-mismatch" : ex is JsonException or InvalidDataException ? "catalog-invalid" : ResourceFailure.Category(ex));
+            else Warn("startup",ex);
+            Ready = false; verifier?.Dispose(); harmony?.UnpatchSelf();
+        }
     }
-    internal static bool HashMatches(string path, string hash)
+    private static bool CheckStartup(string id,string path,string hash)
     {
-        using var stream = File.OpenRead(path); using var sha = SHA256.Create();
-        return Convert.ToHexString(sha.ComputeHash(stream)).Equals(hash,StringComparison.OrdinalIgnoreCase);
-    }
-    internal static void Warn(string key, Exception ex)
-    {
-        if (Warned.Add(key)) Logger.LogWarning($"{key}: {ex.GetType().Name}: {ex.Message}. Uncertain areas keep original styling.");
+        string stage="open";
+        try
+        {
+            using var stream = File.OpenRead(path);
+            stage="read";
+            using var sha = SHA256.Create();
+            var actual=Convert.ToHexString(sha.ComputeHash(stream));
+            if(actual.Equals(hash,StringComparison.OrdinalIgnoreCase))return true;
+            StartupFailure(id,"compare","sha256-mismatch",hash,actual);
+        }
+        catch(Exception ex){StartupFailure(id,stage,ResourceFailure.Category(ex),hash);}
+        return false;
     }
     internal static void Dirty() { State?.ObjectivesChanged(); }
     internal static Color ParseColor(string text,bool remaining)
@@ -132,7 +144,7 @@ public sealed class Plugin : BasePlugin
     internal static void ResetState() { State?.Reset(); TintRenderer.RestoreAll(); }
     public override bool Unload()
     {
-        Ready = false; verifier?.Dispose(); harmony?.UnpatchSelf(); TintRenderer.RestoreAll(); State?.Reset(); return true;
+        Ready = false; verifier?.Dispose(); harmony?.UnpatchSelf(); TintRenderer.RestoreAll(); State?.Reset(); FlushWarnings(); return true;
     }
 }
 

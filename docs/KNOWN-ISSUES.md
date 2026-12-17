@@ -50,3 +50,9 @@ All three scoped map-color fixes passed player validation. Missing data is not a
 灯塔右侧的例外仅适用于这一个经过核对的来源。日常路线缺少有效获取入口时，不把它当作待办；这不意味着已经拾取，也不表示所有可能路线都已穷尽。实际可操作时仍可重新提示，证据冲突时保留保守判定。
 
 This single lighthouse exception is a judgment about ordinary routes, not proof that every possible approach is blocked. It does not credit a pickup. A confirmed, actionable selection can restore the reminder. Conflicting evidence still blocks completion.
+
+## 2.0.6 支持边界 / Compatibility
+
+游戏更新后，旧存档中的地图标记可能无法确认当前探索状态。证据不足时区域会保留原色。若遇到显示异常，请重新打开地图或重新进入区域。若问题持续，请附上版本和复现步骤。
+
+After a game update, map markers in older saves may no longer confirm the current status. Areas with insufficient information can retain their original color. If a tint looks wrong, try reopening the map or revisiting the area. Please report persistent issues with your versions and steps to reproduce.
